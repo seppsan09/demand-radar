@@ -1,152 +1,192 @@
-date,niche,term,recent,baseline,ratio,source,status
-2026-10-25,KI,KI Richtlinie,67.0,66.1,1.01,trendspyg,ok
-2026-10-25,KI,Schatten KI,35.5,55.2,0.64,trendspyg,ok
-2026-10-25,KI,Vibe Coding,42.5,67.5,0.63,trendspyg,ok
-2026-10-25,V,Kurtaxe,27.5,32.5,0.85,trendspyg,ok
-2026-10-25,V,Ferienwohnung Steuer,0.0,22.1,0.0,trendspyg,verdaechtig
-2026-10-25,R,Pflegekräfte Ausland,0.0,1.9,0.0,trendspyg,ok
-2026-10-25,A,BFSG,35.5,62.8,0.57,trendspyg,ok
-2026-10-25,A,Barrierefreiheit Website,33.5,40.6,0.82,trendspyg,ok
-2026-10-25,WEG,WEG Verwaltung,38.0,43.5,0.87,trendspyg,ok
-2026-10-25,WEG,Hausverwaltung wechseln,,,,,fehler
-2026-10-25,E,Sanierungsfahrplan,,,,,uebersprungen
-2026-10-25,E,Heizlastberechnung,,,,,uebersprungen
-2026-10-25,W,Handwerker finden,,,,,uebersprungen
-2026-10-25,P,Pflegeheim finden,,,,,uebersprungen
-2026-10-25,I,Sonderumlage,,,,,uebersprungen
-2026-10-25,D,Denkmal AfA,,,,,uebersprungen
-2026-10-25,PV,Zählerwechsel PV,,,,,uebersprungen
-2026-10-25,EA,Dienstwagen laden zuhause,,,,,uebersprungen
-2026-10-25,WS,Mieterselbstauskunft,,,,,uebersprungen
-2026-10-25,GEO,GEO Optimierung,,,,,uebersprungen
-2026-11-01,KI,KI Richtlinie,29.0,66.6,0.44,trendspyg,ok
-2026-11-01,KI,Schatten KI,0.0,40.8,0.0,trendspyg,verdaechtig
-2026-11-01,KI,Vibe Coding,39.0,44.1,0.88,trendspyg,ok
-2026-11-01,V,Kurtaxe,24.0,28.0,0.86,trendspyg,ok
-2026-11-01,V,Ferienwohnung Steuer,3.5,2.8,1.27,trendspyg,ok
-2026-11-01,R,Pflegekräfte Ausland,0.0,34.5,0.0,trendspyg,verdaechtig
-2026-11-01,A,BFSG,,,,,fehler
-2026-11-01,A,Barrierefreiheit Website,,,,,uebersprungen
-2026-11-01,WEG,WEG Verwaltung,,,,,uebersprungen
-2026-11-01,WEG,Hausverwaltung wechseln,,,,,uebersprungen
-2026-11-01,E,Energieberater,,,,,uebersprungen
-2026-11-01,E,Wärmepumpe Angebot,,,,,uebersprungen
-2026-11-01,P,Pflegeplatz,,,,,uebersprungen
-2026-11-01,I,Teilungserklärung,,,,,uebersprungen
-2026-11-01,PV,Balkonkraftwerk anmelden,,,,,uebersprungen
-2026-11-01,EA,Wallbox WEG,,,,,uebersprungen
-2026-11-01,WS,Wohnungsbewerbung,,,,,uebersprungen
-2026-11-01,D3,KI Rendering,,,,,uebersprungen
-2026-11-01,MB,digitaler Produktpass,,,,,uebersprungen
-2026-11-01,GEO,ChatGPT Shopping,,,,,uebersprungen
-2026-11-08,KI,KI Richtlinie,37.5,65.9,0.57,trendspyg,ok
-2026-11-08,KI,Schatten KI,50.0,45.4,1.1,trendspyg,ok
-2026-11-08,KI,Vibe Coding,43.0,53.2,0.81,trendspyg,ok
-2026-11-08,V,Kurtaxe,18.0,24.8,0.73,trendspyg,ok
-2026-11-08,V,Ferienwohnung Steuer,0.0,3.0,0.0,trendspyg,ok
-2026-11-08,R,Pflegekräfte Ausland,0.0,0.0,,trendspyg,ok
-2026-11-08,A,BFSG,,,,,fehler
-2026-11-08,A,Barrierefreiheit Website,,,,,uebersprungen
-2026-11-08,WEG,WEG Verwaltung,,,,,uebersprungen
-2026-11-08,WEG,Hausverwaltung wechseln,,,,,uebersprungen
-2026-11-08,E,Sanierungsfahrplan,,,,,uebersprungen
-2026-11-08,E,Heizlastberechnung,,,,,uebersprungen
-2026-11-08,W,Handwerker finden,,,,,uebersprungen
-2026-11-08,P,Pflegeheim finden,,,,,uebersprungen
-2026-11-08,I,Sonderumlage,,,,,uebersprungen
-2026-11-08,D,Denkmal AfA,,,,,uebersprungen
-2026-11-08,PV,Zählerwechsel PV,,,,,uebersprungen
-2026-11-08,EA,Dienstwagen laden zuhause,,,,,uebersprungen
-2026-11-08,WS,Mieterselbstauskunft,,,,,uebersprungen
-2026-11-08,GEO,GEO Optimierung,,,,,uebersprungen
-2026-11-15,SB,Umsatzsteuervoranmeldung,18.5,43.5,0.43,trendspyg,ok
-2026-11-15,SB,Kleinunternehmerregelung,47.5,65.8,0.72,trendspyg,ok
-2026-11-15,SB,Zusammenfassende Meldung,14.5,47.0,0.31,trendspyg,ok
-2026-11-15,SB,Umsatzsteuererklärung,22.5,36.4,0.62,trendspyg,ok
-2026-11-15,SB,Einkommensteuererklärung,35.5,48.4,0.73,trendspyg,ok
-2026-11-15,SB,Buchhaltung Excel,1.5,3.4,0.44,trendspyg,ok
-2026-11-15,AP,Abrechnung Pflegedienst,32.0,46.9,0.68,trendspyg,ok
-2026-11-15,AP,Telematikinfrastruktur Pflege,,,,,fehler
-2026-11-15,AP,Tourenplanung Pflegedienst,,,,,uebersprungen
-2026-11-15,BW,Betreutes Wohnen Anbieter,,,,,uebersprungen
-2026-11-15,BW,Servicewohnen,,,,,uebersprungen
-2026-11-15,BF,Betreutes Wohnen Kosten,,,,,uebersprungen
-2026-11-15,BF,Betreutes Wohnen finden,,,,,uebersprungen
-2026-11-15,BF,Seniorenwohnung mieten,,,,,uebersprungen
-2026-11-15,PA,Pflegefachkraft Gehalt,,,,,uebersprungen
-2026-11-15,PA,Ausbildung Pflegefachkraft,,,,,uebersprungen
-2026-11-15,PA,Quereinstieg Pflege,,,,,uebersprungen
-2026-11-15,AW,Architektenwettbewerb,,,,,uebersprungen
-2026-11-15,AW,VgV Verfahren,,,,,uebersprungen
-2026-11-15,AW,Ausschreibung Architektur,,,,,uebersprungen
-2026-11-15,FM,Fördermittel beantragen,,,,,uebersprungen
-2026-11-15,FM,BAFA Antrag,,,,,uebersprungen
-2026-11-15,FM,KfW Förderung Antrag,,,,,uebersprungen
-2026-11-15,SP,Pflegeschlüssel,,,,,uebersprungen
-2026-11-15,SP,Heimaufsicht,,,,,uebersprungen
-2026-11-15,SP,Pflegeheim Insolvenz,,,,,uebersprungen
-2026-11-15,SP,Eigenanteil Pflegeheim,,,,,uebersprungen
-2026-11-15,SP,Pflegeimmobilie,,,,,uebersprungen
-2026-11-15,SP,barrierefreies Bauen,,,,,uebersprungen
-2026-11-15,KI,KI Richtlinie,,,,,uebersprungen
-2026-11-15,KI,Schatten KI,,,,,uebersprungen
-2026-11-15,KI,Vibe Coding,,,,,uebersprungen
-2026-11-15,V,Kurtaxe,,,,,uebersprungen
-2026-11-15,V,Ferienwohnung Steuer,,,,,uebersprungen
-2026-11-15,R,Pflegekräfte Ausland,,,,,uebersprungen
-2026-11-15,A,BFSG,,,,,uebersprungen
-2026-11-15,A,Barrierefreiheit Website,,,,,uebersprungen
-2026-11-15,WEG,WEG Verwaltung,,,,,uebersprungen
-2026-11-15,WEG,Hausverwaltung wechseln,,,,,uebersprungen
-2026-11-15,E,Energieberater,,,,,uebersprungen
-2026-11-15,E,Wärmepumpe Angebot,,,,,uebersprungen
-2026-11-15,P,Pflegeheim finden,,,,,uebersprungen
-2026-11-15,P,Pflegeplatz,,,,,uebersprungen
-2026-11-15,I,Teilungserklärung,,,,,uebersprungen
-2026-11-15,PV,Balkonkraftwerk anmelden,,,,,uebersprungen
-2026-11-15,EA,Wallbox WEG,,,,,uebersprungen
-2026-11-15,WS,Wohnungsbewerbung,,,,,uebersprungen
-2026-11-15,WS,Mieterauswahl,,,,,uebersprungen
-2026-11-15,D3,KI Rendering,,,,,uebersprungen
-2026-11-15,MB,digitaler Produktpass,,,,,uebersprungen
-2026-11-15,GEO,ChatGPT Shopping,,,,,uebersprungen
-2026-11-17,SB,Umsatzsteuervoranmeldung,20.5,40.4,0.51,serpapi,ok
-2026-11-17,SB,Kleinunternehmerregelung,54.5,54.9,0.99,serpapi,ok
-2026-11-17,SB,Zusammenfassende Meldung,3.5,7.2,0.48,serpapi,ok
-2026-11-17,SB,Umsatzsteuererklärung,23.0,23.0,1.0,serpapi,ok
-2026-11-17,SB,Einkommensteuererklärung,51.0,52.8,0.97,serpapi,ok
-2026-11-17,SB,Buchhaltung Excel,29.5,45.4,0.65,serpapi,ok
-2026-11-17,AP,Telematikinfrastruktur Pflege,0.0,0.0,,serpapi,ok
-2026-11-17,BW,Servicewohnen,6.0,7.0,0.86,serpapi,ok
-2026-11-17,BF,Betreutes Wohnen finden,0.0,1.1,0.0,serpapi,ok
-2026-11-17,PA,Pflegefachkraft Gehalt,25.5,30.0,0.85,serpapi,ok
-2026-11-17,PA,Ausbildung Pflegefachkraft,50.5,50.9,0.99,serpapi,ok
-2026-11-17,PA,Quereinstieg Pflege,0.0,10.1,0.0,serpapi,verdaechtig
-2026-11-17,AW,VgV Verfahren,44.5,53.4,0.83,serpapi,ok
-2026-11-17,FM,Fördermittel beantragen,88.0,45.2,1.94,serpapi,ok
-2026-11-17,FM,BAFA Antrag,28.5,27.8,1.03,serpapi,ok
-2026-11-17,FM,KfW Förderung Antrag,15.0,15.6,0.96,serpapi,ok
-2026-11-17,SP,Heimaufsicht,10.0,9.8,1.03,serpapi,ok
-2026-11-17,SP,Eigenanteil Pflegeheim,16.5,16.4,1.01,serpapi,ok
-2026-11-17,SP,barrierefreies Bauen,49.0,38.0,1.29,serpapi,ok
-2026-11-17,KI,KI Richtlinie,61.0,61.2,1.0,serpapi,ok
-2026-11-17,KI,Schatten KI,0.0,27.8,0.0,serpapi,verdaechtig
-2026-11-17,KI,Vibe Coding,33.5,41.0,0.82,serpapi,ok
-2026-11-17,V,Kurtaxe,30.5,26.9,1.13,serpapi,ok
-2026-11-17,V,Ferienwohnung Steuer,0.0,43.1,0.0,serpapi,verdaechtig
-2026-11-17,R,Pflegekräfte Ausland,50.0,19.5,2.56,serpapi,ok
-2026-11-17,A,BFSG,6.5,10.6,0.61,serpapi,ok
-2026-11-17,A,Barrierefreiheit Website,8.5,7.8,1.1,serpapi,ok
-2026-11-17,WEG,WEG Verwaltung,30.5,28.9,1.06,serpapi,ok
-2026-11-17,E,Sanierungsfahrplan,24.0,24.0,1.0,serpapi,ok
-2026-11-17,E,Heizlastberechnung,60.5,51.4,1.18,serpapi,ok
-2026-11-17,W,Handwerker finden,23.0,22.5,1.02,serpapi,ok
-2026-11-17,P,Pflegeheim finden,34.5,29.0,1.19,serpapi,ok
-2026-11-17,P,Pflegeplatz,17.5,20.2,0.86,serpapi,ok
-2026-11-17,I,Sonderumlage,9.0,12.9,0.7,serpapi,ok
-2026-11-17,D,Denkmal AfA,0.0,0.5,0.0,serpapi,ok
-2026-11-17,PV,Zählerwechsel PV,,,,,fehler
-2026-11-17,EA,Dienstwagen laden zuhause,,,,,fehler
-2026-11-17,WS,Mieterselbstauskunft,57.0,55.2,1.03,serpapi,ok
-2026-11-17,D3,KI Rendering,0.0,29.2,0.0,serpapi,verdaechtig
-2026-11-17,GEO,GEO Optimierung,22.0,54.2,0.41,serpapi,ok
+date,niche,term,recent,baseline,ratio,punkte,raster,source,status
+2026-10-25,KI,KI Richtlinie,67.0,66.1,1.01,,,trendspyg,ok
+2026-10-25,KI,Schatten KI,35.5,55.2,0.64,,,trendspyg,ok
+2026-10-25,KI,Vibe Coding,42.5,67.5,0.63,,,trendspyg,ok
+2026-10-25,V,Kurtaxe,27.5,32.5,0.85,,,trendspyg,ok
+2026-10-25,V,Ferienwohnung Steuer,0.0,22.1,0.0,,,trendspyg,verdaechtig
+2026-10-25,R,Pflegekräfte Ausland,0.0,1.9,0.0,,,trendspyg,ok
+2026-10-25,A,BFSG,35.5,62.8,0.57,,,trendspyg,ok
+2026-10-25,A,Barrierefreiheit Website,33.5,40.6,0.82,,,trendspyg,ok
+2026-10-25,WEG,WEG Verwaltung,38.0,43.5,0.87,,,trendspyg,ok
+2026-10-25,WEG,Hausverwaltung wechseln,,,,,,,fehler
+2026-10-25,E,Sanierungsfahrplan,,,,,,,uebersprungen
+2026-10-25,E,Heizlastberechnung,,,,,,,uebersprungen
+2026-10-25,W,Handwerker finden,,,,,,,uebersprungen
+2026-10-25,P,Pflegeheim finden,,,,,,,uebersprungen
+2026-10-25,I,Sonderumlage,,,,,,,uebersprungen
+2026-10-25,D,Denkmal AfA,,,,,,,uebersprungen
+2026-10-25,PV,Zählerwechsel PV,,,,,,,uebersprungen
+2026-10-25,EA,Dienstwagen laden zuhause,,,,,,,uebersprungen
+2026-10-25,WS,Mieterselbstauskunft,,,,,,,uebersprungen
+2026-10-25,GEO,GEO Optimierung,,,,,,,uebersprungen
+2026-11-01,KI,KI Richtlinie,29.0,66.6,0.44,,,trendspyg,ok
+2026-11-01,KI,Schatten KI,0.0,40.8,0.0,,,trendspyg,verdaechtig
+2026-11-01,KI,Vibe Coding,39.0,44.1,0.88,,,trendspyg,ok
+2026-11-01,V,Kurtaxe,24.0,28.0,0.86,,,trendspyg,ok
+2026-11-01,V,Ferienwohnung Steuer,3.5,2.8,1.27,,,trendspyg,ok
+2026-11-01,R,Pflegekräfte Ausland,0.0,34.5,0.0,,,trendspyg,verdaechtig
+2026-11-01,A,BFSG,,,,,,,fehler
+2026-11-01,A,Barrierefreiheit Website,,,,,,,uebersprungen
+2026-11-01,WEG,WEG Verwaltung,,,,,,,uebersprungen
+2026-11-01,WEG,Hausverwaltung wechseln,,,,,,,uebersprungen
+2026-11-01,E,Energieberater,,,,,,,uebersprungen
+2026-11-01,E,Wärmepumpe Angebot,,,,,,,uebersprungen
+2026-11-01,P,Pflegeplatz,,,,,,,uebersprungen
+2026-11-01,I,Teilungserklärung,,,,,,,uebersprungen
+2026-11-01,PV,Balkonkraftwerk anmelden,,,,,,,uebersprungen
+2026-11-01,EA,Wallbox WEG,,,,,,,uebersprungen
+2026-11-01,WS,Wohnungsbewerbung,,,,,,,uebersprungen
+2026-11-01,D3,KI Rendering,,,,,,,uebersprungen
+2026-11-01,MB,digitaler Produktpass,,,,,,,uebersprungen
+2026-11-01,GEO,ChatGPT Shopping,,,,,,,uebersprungen
+2026-11-08,KI,KI Richtlinie,37.5,65.9,0.57,,,trendspyg,ok
+2026-11-08,KI,Schatten KI,50.0,45.4,1.1,,,trendspyg,ok
+2026-11-08,KI,Vibe Coding,43.0,53.2,0.81,,,trendspyg,ok
+2026-11-08,V,Kurtaxe,18.0,24.8,0.73,,,trendspyg,ok
+2026-11-08,V,Ferienwohnung Steuer,0.0,3.0,0.0,,,trendspyg,ok
+2026-11-08,R,Pflegekräfte Ausland,0.0,0.0,,,,trendspyg,ok
+2026-11-08,A,BFSG,,,,,,,fehler
+2026-11-08,A,Barrierefreiheit Website,,,,,,,uebersprungen
+2026-11-08,WEG,WEG Verwaltung,,,,,,,uebersprungen
+2026-11-08,WEG,Hausverwaltung wechseln,,,,,,,uebersprungen
+2026-11-08,E,Sanierungsfahrplan,,,,,,,uebersprungen
+2026-11-08,E,Heizlastberechnung,,,,,,,uebersprungen
+2026-11-08,W,Handwerker finden,,,,,,,uebersprungen
+2026-11-08,P,Pflegeheim finden,,,,,,,uebersprungen
+2026-11-08,I,Sonderumlage,,,,,,,uebersprungen
+2026-11-08,D,Denkmal AfA,,,,,,,uebersprungen
+2026-11-08,PV,Zählerwechsel PV,,,,,,,uebersprungen
+2026-11-08,EA,Dienstwagen laden zuhause,,,,,,,uebersprungen
+2026-11-08,WS,Mieterselbstauskunft,,,,,,,uebersprungen
+2026-11-08,GEO,GEO Optimierung,,,,,,,uebersprungen
+2026-11-15,SB,Umsatzsteuervoranmeldung,18.5,43.5,0.43,,,trendspyg,ok
+2026-11-15,SB,Kleinunternehmerregelung,47.5,65.8,0.72,,,trendspyg,ok
+2026-11-15,SB,Zusammenfassende Meldung,14.5,47.0,0.31,,,trendspyg,ok
+2026-11-15,SB,Umsatzsteuererklärung,22.5,36.4,0.62,,,trendspyg,ok
+2026-11-15,SB,Einkommensteuererklärung,35.5,48.4,0.73,,,trendspyg,ok
+2026-11-15,SB,Buchhaltung Excel,1.5,3.4,0.44,,,trendspyg,ok
+2026-11-15,AP,Abrechnung Pflegedienst,32.0,46.9,0.68,,,trendspyg,ok
+2026-11-15,AP,Telematikinfrastruktur Pflege,,,,,,,fehler
+2026-11-15,AP,Tourenplanung Pflegedienst,,,,,,,uebersprungen
+2026-11-15,BW,Betreutes Wohnen Anbieter,,,,,,,uebersprungen
+2026-11-15,BW,Servicewohnen,,,,,,,uebersprungen
+2026-11-15,BF,Betreutes Wohnen Kosten,,,,,,,uebersprungen
+2026-11-15,BF,Betreutes Wohnen finden,,,,,,,uebersprungen
+2026-11-15,BF,Seniorenwohnung mieten,,,,,,,uebersprungen
+2026-11-15,PA,Pflegefachkraft Gehalt,,,,,,,uebersprungen
+2026-11-15,PA,Ausbildung Pflegefachkraft,,,,,,,uebersprungen
+2026-11-15,PA,Quereinstieg Pflege,,,,,,,uebersprungen
+2026-11-15,AW,Architektenwettbewerb,,,,,,,uebersprungen
+2026-11-15,AW,VgV Verfahren,,,,,,,uebersprungen
+2026-11-15,AW,Ausschreibung Architektur,,,,,,,uebersprungen
+2026-11-15,FM,Fördermittel beantragen,,,,,,,uebersprungen
+2026-11-15,FM,BAFA Antrag,,,,,,,uebersprungen
+2026-11-15,FM,KfW Förderung Antrag,,,,,,,uebersprungen
+2026-11-15,SP,Pflegeschlüssel,,,,,,,uebersprungen
+2026-11-15,SP,Heimaufsicht,,,,,,,uebersprungen
+2026-11-15,SP,Pflegeheim Insolvenz,,,,,,,uebersprungen
+2026-11-15,SP,Eigenanteil Pflegeheim,,,,,,,uebersprungen
+2026-11-15,SP,Pflegeimmobilie,,,,,,,uebersprungen
+2026-11-15,SP,barrierefreies Bauen,,,,,,,uebersprungen
+2026-11-15,KI,KI Richtlinie,,,,,,,uebersprungen
+2026-11-15,KI,Schatten KI,,,,,,,uebersprungen
+2026-11-15,KI,Vibe Coding,,,,,,,uebersprungen
+2026-11-15,V,Kurtaxe,,,,,,,uebersprungen
+2026-11-15,V,Ferienwohnung Steuer,,,,,,,uebersprungen
+2026-11-15,R,Pflegekräfte Ausland,,,,,,,uebersprungen
+2026-11-15,A,BFSG,,,,,,,uebersprungen
+2026-11-15,A,Barrierefreiheit Website,,,,,,,uebersprungen
+2026-11-15,WEG,WEG Verwaltung,,,,,,,uebersprungen
+2026-11-15,WEG,Hausverwaltung wechseln,,,,,,,uebersprungen
+2026-11-15,E,Energieberater,,,,,,,uebersprungen
+2026-11-15,E,Wärmepumpe Angebot,,,,,,,uebersprungen
+2026-11-15,P,Pflegeheim finden,,,,,,,uebersprungen
+2026-11-15,P,Pflegeplatz,,,,,,,uebersprungen
+2026-11-15,I,Teilungserklärung,,,,,,,uebersprungen
+2026-11-15,PV,Balkonkraftwerk anmelden,,,,,,,uebersprungen
+2026-11-15,EA,Wallbox WEG,,,,,,,uebersprungen
+2026-11-15,WS,Wohnungsbewerbung,,,,,,,uebersprungen
+2026-11-15,WS,Mieterauswahl,,,,,,,uebersprungen
+2026-11-15,D3,KI Rendering,,,,,,,uebersprungen
+2026-11-15,MB,digitaler Produktpass,,,,,,,uebersprungen
+2026-11-15,GEO,ChatGPT Shopping,,,,,,,uebersprungen
+2026-11-17,SB,Umsatzsteuervoranmeldung,20.5,40.4,0.51,,,serpapi,ok
+2026-11-17,SB,Kleinunternehmerregelung,54.5,54.9,0.99,,,serpapi,ok
+2026-11-17,SB,Zusammenfassende Meldung,3.5,7.2,0.48,,,serpapi,ok
+2026-11-17,SB,Umsatzsteuererklärung,23.0,23.0,1.0,,,serpapi,ok
+2026-11-17,SB,Einkommensteuererklärung,51.0,52.8,0.97,,,serpapi,ok
+2026-11-17,SB,Buchhaltung Excel,29.5,45.4,0.65,,,serpapi,ok
+2026-11-17,AP,Telematikinfrastruktur Pflege,0.0,0.0,,,,serpapi,ok
+2026-11-17,BW,Servicewohnen,6.0,7.0,0.86,,,serpapi,ok
+2026-11-17,BF,Betreutes Wohnen finden,0.0,1.1,0.0,,,serpapi,ok
+2026-11-17,PA,Pflegefachkraft Gehalt,25.5,30.0,0.85,,,serpapi,ok
+2026-11-17,PA,Ausbildung Pflegefachkraft,50.5,50.9,0.99,,,serpapi,ok
+2026-11-17,PA,Quereinstieg Pflege,0.0,10.1,0.0,,,serpapi,verdaechtig
+2026-11-17,AW,VgV Verfahren,44.5,53.4,0.83,,,serpapi,ok
+2026-11-17,FM,Fördermittel beantragen,88.0,45.2,1.94,,,serpapi,ok
+2026-11-17,FM,BAFA Antrag,28.5,27.8,1.03,,,serpapi,ok
+2026-11-17,FM,KfW Förderung Antrag,15.0,15.6,0.96,,,serpapi,ok
+2026-11-17,SP,Heimaufsicht,10.0,9.8,1.03,,,serpapi,ok
+2026-11-17,SP,Eigenanteil Pflegeheim,16.5,16.4,1.01,,,serpapi,ok
+2026-11-17,SP,barrierefreies Bauen,49.0,38.0,1.29,,,serpapi,ok
+2026-11-17,KI,KI Richtlinie,61.0,61.2,1.0,,,serpapi,ok
+2026-11-17,KI,Schatten KI,0.0,27.8,0.0,,,serpapi,verdaechtig
+2026-11-17,KI,Vibe Coding,33.5,41.0,0.82,,,serpapi,ok
+2026-11-17,V,Kurtaxe,30.5,26.9,1.13,,,serpapi,ok
+2026-11-17,V,Ferienwohnung Steuer,0.0,43.1,0.0,,,serpapi,verdaechtig
+2026-11-17,R,Pflegekräfte Ausland,50.0,19.5,2.56,,,serpapi,ok
+2026-11-17,A,BFSG,6.5,10.6,0.61,,,serpapi,ok
+2026-11-17,A,Barrierefreiheit Website,8.5,7.8,1.1,,,serpapi,ok
+2026-11-17,WEG,WEG Verwaltung,30.5,28.9,1.06,,,serpapi,ok
+2026-11-17,E,Sanierungsfahrplan,24.0,24.0,1.0,,,serpapi,ok
+2026-11-17,E,Heizlastberechnung,60.5,51.4,1.18,,,serpapi,ok
+2026-11-17,W,Handwerker finden,23.0,22.5,1.02,,,serpapi,ok
+2026-11-17,P,Pflegeheim finden,34.5,29.0,1.19,,,serpapi,ok
+2026-11-17,P,Pflegeplatz,17.5,20.2,0.86,,,serpapi,ok
+2026-11-17,I,Sonderumlage,9.0,12.9,0.7,,,serpapi,ok
+2026-11-17,D,Denkmal AfA,0.0,0.5,0.0,,,serpapi,ok
+2026-11-17,PV,Zählerwechsel PV,,,,,,,fehler
+2026-11-17,EA,Dienstwagen laden zuhause,,,,,,,fehler
+2026-11-17,WS,Mieterselbstauskunft,57.0,55.2,1.03,,,serpapi,ok
+2026-11-17,D3,KI Rendering,0.0,29.2,0.0,,,serpapi,verdaechtig
+2026-11-17,GEO,GEO Optimierung,22.0,54.2,0.41,,,serpapi,ok
+2026-11-22,SB,Umsatzsteuervoranmeldung,35.4,23.7,1.49,93,taeglich,serpapi,ok
+2026-11-22,SB,Kleinunternehmerregelung,53.7,46.9,1.15,93,taeglich,serpapi,ok
+2026-11-22,SB,Zusammenfassende Meldung,35.0,0.0,,93,taeglich,serpapi,ok
+2026-11-22,SB,Umsatzsteuererklärung,43.4,25.8,1.68,93,taeglich,serpapi,ok
+2026-11-22,SB,Einkommensteuererklärung,47.9,51.9,0.92,93,taeglich,serpapi,ok
+2026-11-22,SB,Buchhaltung Excel,4.2,0.0,,93,taeglich,serpapi,ok
+2026-11-22,AP,Telematikinfrastruktur Pflege,,,,,,,fehler
+2026-11-22,BW,Servicewohnen,9.9,0.0,,93,taeglich,serpapi,ok
+2026-11-22,BF,Betreutes Wohnen finden,0.0,1.8,0.0,93,taeglich,serpapi,ok
+2026-11-22,PA,Pflegefachkraft Gehalt,26.6,6.2,4.29,93,taeglich,serpapi,ok
+2026-11-22,PA,Ausbildung Pflegefachkraft,47.9,37.4,1.28,93,taeglich,serpapi,ok
+2026-11-22,PA,Quereinstieg Pflege,18.5,0.0,,93,taeglich,serpapi,ok
+2026-11-22,AW,VgV Verfahren,14.0,1.8,7.84,93,taeglich,serpapi,ok
+2026-11-22,FM,Fördermittel beantragen,3.9,0.0,,93,taeglich,serpapi,ok
+2026-11-22,FM,BAFA Antrag,26.4,3.1,8.41,93,taeglich,serpapi,ok
+2026-11-22,FM,KfW Förderung Antrag,20.1,3.4,5.92,93,taeglich,serpapi,ok
+2026-11-22,SP,Heimaufsicht,11.1,5.9,1.88,93,taeglich,serpapi,ok
+2026-11-22,SP,Eigenanteil Pflegeheim,22.6,1.8,12.68,93,taeglich,serpapi,ok
+2026-11-22,SP,barrierefreies Bauen,9.1,1.8,5.08,93,taeglich,serpapi,ok
+2026-11-22,KI,KI Richtlinie,69.0,0.0,,93,taeglich,serpapi,ok
+2026-11-22,KI,Schatten KI,6.7,0.0,,93,taeglich,serpapi,ok
+2026-11-22,KI,Vibe Coding,42.4,37.7,1.12,93,taeglich,serpapi,ok
+2026-11-22,V,Kurtaxe,26.4,49.3,0.54,93,taeglich,serpapi,ok
+2026-11-22,V,Ferienwohnung Steuer,0.9,2.8,0.31,93,taeglich,serpapi,ok
+2026-11-22,R,Pflegekräfte Ausland,13.8,0.0,,93,taeglich,serpapi,ok
+2026-11-22,A,BFSG,10.8,1.8,6.04,93,taeglich,serpapi,ok
+2026-11-22,A,Barrierefreiheit Website,56.6,0.0,,93,taeglich,serpapi,ok
+2026-11-22,WEG,WEG Verwaltung,42.8,10.8,3.96,93,taeglich,serpapi,ok
+2026-11-22,E,Sanierungsfahrplan,23.1,1.8,12.96,93,taeglich,serpapi,ok
+2026-11-22,E,Heizlastberechnung,32.4,17.8,1.81,93,taeglich,serpapi,ok
+2026-11-22,W,Handwerker finden,18.9,1.8,10.56,93,taeglich,serpapi,ok
+2026-11-22,P,Pflegeheim finden,0.7,1.8,0.4,93,taeglich,serpapi,ok
+2026-11-22,P,Pflegeplatz,16.5,2.8,5.85,93,taeglich,serpapi,ok
+2026-11-22,I,Sonderumlage,72.4,0.0,,93,taeglich,serpapi,ok
+2026-11-22,D,Denkmal AfA,2.3,1.8,1.28,93,taeglich,serpapi,ok
+2026-11-22,PV,Einspeisevergütung,23.5,8.6,2.73,93,taeglich,serpapi,ok
+2026-11-22,EA,Elektroauto laden Kosten,2.1,1.8,1.2,93,taeglich,serpapi,ok
+2026-11-22,WS,Mieterselbstauskunft,59.6,56.0,1.06,93,taeglich,serpapi,ok
+2026-11-22,D3,KI Rendering,20.9,0.0,,93,taeglich,serpapi,ok
+2026-11-22,GEO,GEO Optimierung,66.0,0.0,,93,taeglich,serpapi,ok
