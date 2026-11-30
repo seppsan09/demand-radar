@@ -47,7 +47,7 @@ Schlüssel hinterlegen:
 gh secret set SERPAPI_KEY
 ```
 
-Der kostenlose Tarif umfasst 250 Abfragen im Monat bei einer Durchsatzgrenze von 50 pro Stunde. Die Begriffe pro Woche sind darauf ausgelegt: rund 40, also höchstens 215 in einem Monat mit fünf Sonntagen. Ein manuell gestarteter Lauf zählt mit. Die Pause ergibt sich aus dem Stundendurchsatz (siehe oben), eine eigene `TRENDS_PAUSE` ist dafür nicht nötig.
+Der kostenlose Tarif umfasst 250 Abfragen im Monat bei einer Durchsatzgrenze von 50 pro Stunde. Seit SB, AP, BW, BF, PA, AW, FM, SP und WEG aktiv beobachtet werden, laufen rund 51 Begriffe pro Woche: etwa 204 Abfragen in einem Monat mit vier Sonntagen, aber rund 255 in einem Monat mit fünf Sonntagen — der nächste ist Januar 2027. Das liegt über dem kostenlosen Kontingent; entweder muss der Tarif hoch (`SERPAPI_THROUGHPUT`) oder es müssen etwa zehn Begriffe weg. Ein manuell gestarteter Lauf zählt mit. Die Pause ergibt sich aus dem Stundendurchsatz (siehe oben), eine eigene `TRENDS_PAUSE` ist dafür nicht nötig.
 
 Verwandte Suchanfragen sind über SerpApi eine **zweite** Abfrage je Begriff und verdoppeln damit den Verbrauch. Sie sind deshalb abgeschaltet, bis die Repository-Variable `SERPAPI_RELATED` auf `1` steht:
 
