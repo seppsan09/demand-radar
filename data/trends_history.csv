@@ -190,3 +190,46 @@ date,niche,term,recent,baseline,ratio,punkte,raster,source,status
 2026-11-22,WS,Mieterselbstauskunft,59.6,56.0,1.06,93,taeglich,serpapi,ok
 2026-11-22,D3,KI Rendering,20.9,0.0,,93,taeglich,serpapi,ok
 2026-11-22,GEO,GEO Optimierung,66.0,0.0,,93,taeglich,serpapi,ok
+2026-11-29,SB,Umsatzsteuervoranmeldung,22.8,26.9,0.85,93,taeglich,serpapi,ok
+2026-11-29,SB,Kleinunternehmerregelung,51.8,50.1,1.03,93,taeglich,serpapi,ok
+2026-11-29,SB,Zusammenfassende Meldung,13.0,1.4,9.45,93,taeglich,serpapi,ok
+2026-11-29,SB,Umsatzsteuererklärung,21.3,15.0,1.42,93,taeglich,serpapi,ok
+2026-11-29,SB,Einkommensteuererklärung,52.6,60.7,0.87,93,taeglich,serpapi,ok
+2026-11-29,SB,Buchhaltung Excel,4.0,1.8,2.24,93,taeglich,serpapi,ok
+2026-11-29,AP,Abrechnung Pflegedienst,3.1,1.8,1.76,93,taeglich,serpapi,ok
+2026-11-29,AP,Tourenplanung Pflegedienst,,,,,,,fehler
+2026-11-29,BW,Betreutes Wohnen Anbieter,0.0,0.0,,93,taeglich,serpapi,ok
+2026-11-29,BF,Betreutes Wohnen Kosten,80.4,0.0,,93,taeglich,serpapi,ok
+2026-11-29,BF,Seniorenwohnung mieten,73.1,0.0,,93,taeglich,serpapi,ok
+2026-11-29,PA,Pflegefachkraft Gehalt,29.6,1.8,16.6,93,taeglich,serpapi,ok
+2026-11-29,PA,Ausbildung Pflegefachkraft,30.7,21.1,1.46,93,taeglich,serpapi,ok
+2026-11-29,PA,Quereinstieg Pflege,,,,,,,fehler
+2026-11-29,AW,Architektenwettbewerb,13.4,0.0,,93,taeglich,serpapi,ok
+2026-11-29,AW,Ausschreibung Architektur,,,,,,,fehler
+2026-11-29,FM,Fördermittel beantragen,35.6,0.0,,93,taeglich,serpapi,ok
+2026-11-29,FM,BAFA Antrag,26.2,4.8,5.48,93,taeglich,serpapi,ok
+2026-11-29,FM,KfW Förderung Antrag,73.5,0.0,,93,taeglich,serpapi,ok
+2026-11-29,SP,Pflegeschlüssel,13.6,0.0,,93,taeglich,serpapi,ok
+2026-11-29,SP,Pflegeheim Insolvenz,,,,,,,fehler
+2026-11-29,SP,Pflegeimmobilie,1.8,1.8,1.0,93,taeglich,serpapi,ok
+2026-11-29,KI,KI Richtlinie,11.1,1.8,6.24,92,taeglich,serpapi,ok
+2026-11-29,KI,Schatten KI,36.2,0.0,,92,taeglich,serpapi,ok
+2026-11-29,KI,Vibe Coding,44.5,39.9,1.12,93,taeglich,serpapi,ok
+2026-11-29,V,Kurtaxe,22.3,41.4,0.54,93,taeglich,serpapi,ok
+2026-11-29,V,Ferienwohnung Steuer,19.4,0.0,,93,taeglich,serpapi,ok
+2026-11-29,R,Pflegekräfte Ausland,0.4,1.8,0.24,93,taeglich,serpapi,ok
+2026-11-29,A,BFSG,63.1,0.0,,93,taeglich,serpapi,ok
+2026-11-29,A,Barrierefreiheit Website,4.5,1.8,2.52,93,taeglich,serpapi,ok
+2026-11-29,WEG,Hausverwaltung wechseln,11.2,0.0,,93,taeglich,serpapi,ok
+2026-11-29,E,Energieberater,54.9,57.3,0.96,93,taeglich,serpapi,ok
+2026-11-29,E,Wärmepumpe Angebot,26.2,4.9,5.4,93,taeglich,serpapi,ok
+2026-11-29,P,Pflegeheim finden,20.1,0.0,,93,taeglich,serpapi,ok
+2026-11-29,P,Pflegeplatz,22.7,3.2,6.99,93,taeglich,serpapi,ok
+2026-11-29,I,Teilungserklärung,45.1,27.2,1.66,93,taeglich,serpapi,ok
+2026-11-29,PV,Balkonkraftwerk anmelden,35.6,17.8,2.0,93,taeglich,serpapi,ok
+2026-11-29,EA,Wallbox WEG,34.9,0.0,,93,taeglich,serpapi,ok
+2026-11-29,WS,Wohnungsbewerbung,14.8,0.0,,93,taeglich,serpapi,ok
+2026-11-29,WS,Mieterauswahl,,,,,,,fehler
+2026-11-29,D3,KI Rendering,0.0,0.0,,93,taeglich,serpapi,ok
+2026-11-29,MB,digitaler Produktpass,38.8,0.0,,93,taeglich,serpapi,ok
+2026-11-29,GEO,ChatGPT Shopping,3.5,1.8,1.96,93,taeglich,serpapi,ok
