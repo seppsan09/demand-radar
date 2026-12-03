@@ -1,6 +1,6 @@
 # demand-radar
 
-Datensammlung für das Bedarfsradar: Jeden Sonntag holt ein GitHub-Workflow Zahlen zu Stellenanzeigen, Projektausschreibungen und Google-Suchtrends für die Begriffe in `config.json`. Der Montagslauf des Bedarfsradars liest `data/latest.json` und trägt auffällige Veränderungen als Fundstellen ein.
+Datensammlung für das Bedarfsradar: Jeden Sonntag holt ein GitHub-Workflow Zahlen zu Stellenanzeigen, Projektausschreibungen, öffentlichen Bekanntmachungen und Google-Suchtrends für die Begriffe in `config.json`. Der Montagslauf des Bedarfsradars liest `data/latest.json` und trägt auffällige Veränderungen als Fundstellen ein.
 
 ## Was gesammelt wird
 
@@ -25,6 +25,18 @@ Die Suche dort ist unscharf — „Bauleitung“ trifft auch „Construction Man
 freelancermap ist IT- und ingenieurlastig. Für die Pflege-, Wohn- und Vermieter-Nischen gibt es dort nichts zu holen (gemessen: 0 Treffer für „Abrechnung Pflegedienst“, „Servicewohnen“, „Pflegedokumentation“, „Immobilienverwalter“, „Ferienwohnung“, „Denkmalpflege“). Diese Nischen haben deshalb keine `fm`-Liste und bleiben bei Stellenanzeigen und Trends. Belegt sind derzeit zwölf Nischen mit 18 Begriffen.
 
 Es gibt keine Schnittstelle und keinen Feed je Suchbegriff, gelesen wird die Trefferseite. `robots.txt` gibt sie für gewöhnliche Abrufer frei; gesperrt sind dort nur namentlich genannte SEO-, Archiv- und KI-Bots. Ein Abruf sind rund ein Megabyte und eine halbe Sekunde, dazwischen liegen drei Sekunden Pause — die ganze Phase dauert etwa eine Minute und kostet nichts. Der Seitenaufbau kann sich jederzeit ändern; findet das Skript die Trefferzahl nicht, steht eine Zeile in der Fehlerliste und der Lauf geht weiter.
+
+**Bekanntmachungen öffentlicher Auftraggeber** aus dem [Bekanntmachungsservice des Bundes](https://oeffentlichevergabe.de), für die Begriffe unter `bk`:
+- `count`: Verfahren der letzten sieben Tage, deren Titel oder Beschreibung den Begriff enthält
+- `top_auftraggeber`: häufigste Vergabestellen
+- `cpv`: häufigste CPV-Hauptgruppen der Treffer (45 Bau, 71 Architektur und Ingenieurwesen, 72 IT, 79 Unternehmensdienste, 85 Gesundheit und Soziales)
+- `beispiel`, `fundstelle`: ein getroffener Verfahrenstitel und die Textstelle, an der der Begriff stand. Der Titel allein genügt nicht — der Begriff steckt meist in der Beschreibung, und dann sieht der Titel aus, als hätte er nichts mit dem Begriff zu tun.
+
+Hier steht, was die öffentliche Hand einkauft — und zwar in genau den Nischen, für die die Projektbörse nichts hergibt: Pflege, Betreutes Wohnen, Denkmalpflege, Barrierefreiheit, Architektenleistungen. Gezählt werden nur Auftragsbekanntmachungen (`cn-`) und Vorinformationen (`pin-`), keine Zuschläge (`can-`): Zuschläge sagen, wer gewonnen hat, nicht was gebraucht wird. Nachträge tragen dieselbe `ContractFolderID` wie das Original, gezählt wird je Verfahren nur die höchste Fassung.
+
+Die Schnittstelle ist offen und braucht keinen Schlüssel: `GET https://oeffentlichevergabe.de/api/notice-exports?pubDay=2026-12-02` liefert ein ZIP mit allen Bekanntmachungen eines Tages als eForms-XML, unter CC0. Geholt werden die sieben vollen Tage vor dem Lauf, rund 1300 Bekanntmachungen und 5 MB je Tag. Danach wird lokal gesucht — **weitere `bk`-Begriffe kosten deshalb keine einzige Abfrage.** Sie sollten aber eng genug sein: gesucht wird in Titel und Beschreibung des Verfahrens, nicht im ganzen Dokument (sonst trifft „3D“ Kennungen und Anhänge), und ein kurzer Stamm wie „Pflege“ trifft auch Grünpflege und Gewässerpflege.
+
+Anders als die übrigen Quellen deckt diese nur öffentliche Auftraggeber ab. Unterschwellige Vergaben sind enthalten, anders als bei der EU-Datenbank TED.
 
 **Google Trends** für Deutschland, Zeitraum 3 Monate, pro Begriff:
 - `recent`: Mittel der letzten zwei vollen Wochen
@@ -72,12 +84,12 @@ gh variable set SERPAPI_RELATED --body 1
 
 ## Dateien
 
-- `config.json`: Begriffe pro Nische, frei änderbar (`jobs`, `fm`, `trends`)
+- `config.json`: Begriffe pro Nische, frei änderbar (`jobs`, `fm`, `bk`, `trends`)
 - `scripts/collect.py`: Sammelskript
 - `.github/workflows/collect.yml`: Zeitplan (Sonntag 18:00 UTC) und manueller Start
-- `data/jobs_history.csv`, `data/fm_history.csv`, `data/trends_history.csv`, `data/related_history.csv`: Verlauf
+- `data/jobs_history.csv`, `data/fm_history.csv`, `data/bk_history.csv`, `data/trends_history.csv`, `data/related_history.csv`: Verlauf
 - `data/latest.json`: letzter Lauf mit Veränderung gegenüber der Vorwoche und einer Fehlerliste
 
 ## Manuell starten
 
-Unter **Actions → Wöchentliche Datensammlung → Run workflow**. Mit der Option „Google Trends überspringen“ laufen nur die Stellen- und Projektabfragen, das dauert wenige Minuten.
+Unter **Actions → Wöchentliche Datensammlung → Run workflow**. Mit der Option „Google Trends überspringen“ laufen nur die Stellen-, Projekt- und Bekanntmachungsabfragen, das dauert wenige Minuten.

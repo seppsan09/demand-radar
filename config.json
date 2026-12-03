@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Begriffe pro Nische. 'jobs' wird in der Jobsuche der Bundesagentur gesucht (jede Woche, alle Nischen), 'trends' in Google Trends (Deutschland), 'fm' in der Projektboerse von freelancermap (jede Woche, nur Nischen mit einer fm-Liste). freelancermap ist IT- und ingenieurlastig; fuer die Pflege- und Wohn-Nischen gibt es dort keine Treffer, darum haben sie keine fm-Liste. status wie im Bedarfsradar: fokus und kandidat jede Woche, beobachten im Zweiwochenwechsel, pausiert ohne Trends. Seit dem aktiven Monitoring der Nischen SB, AP, BW, BF, PA, AW, FM, SP und WEG sind es rund 51 Trends-Begriffe pro Woche: etwa 204 Abfragen in einem Monat mit vier Sonntagen, aber rund 255 in einem Monat mit fuenf Sonntagen (erstmals Januar 2027) und damit ueber dem kostenlosen SerpApi-Kontingent von 250. Entweder SERPAPI_THROUGHPUT/Tarif anheben oder etwa zehn Begriffe streichen.",
+  "_hinweis": "Begriffe pro Nische. 'jobs' wird in der Jobsuche der Bundesagentur gesucht (jede Woche, alle Nischen), 'trends' in Google Trends (Deutschland), 'fm' in der Projektboerse von freelancermap (jede Woche, nur Nischen mit einer fm-Liste), 'bk' in den Bekanntmachungen oeffentlicher Auftraggeber (jede Woche, nur Nischen mit einer bk-Liste). Zusaetzliche bk-Begriffe kosten nichts, weil der Wochenexport ohnehin einmal heruntergeladen und lokal durchsucht wird; sie sollten aber eng genug sein, um nicht in fremden Zusammenhaengen zu treffen. freelancermap ist IT- und ingenieurlastig; fuer die Pflege- und Wohn-Nischen gibt es dort keine Treffer, darum haben sie keine fm-Liste. status wie im Bedarfsradar: fokus und kandidat jede Woche, beobachten im Zweiwochenwechsel, pausiert ohne Trends. Seit dem aktiven Monitoring der Nischen SB, AP, BW, BF, PA, AW, FM, SP und WEG sind es rund 51 Trends-Begriffe pro Woche: etwa 204 Abfragen in einem Monat mit vier Sonntagen, aber rund 255 in einem Monat mit fuenf Sonntagen (erstmals Januar 2027) und damit ueber dem kostenlosen SerpApi-Kontingent von 250. Entweder SERPAPI_THROUGHPUT/Tarif anheben oder etwa zehn Begriffe streichen.",
   "nischen": {
     "SB": {
       "label": "Steuererklärung & Buchhaltung in Eigenregie",
@@ -17,6 +17,10 @@
         "Umsatzsteuererklärung",
         "Einkommensteuererklärung",
         "Buchhaltung Excel"
+      ],
+      "bk": [
+        "Finanzbuchhaltung",
+        "Jahresabschluss"
       ],
       "fm": [
         "Finanzbuchhaltung",
@@ -37,6 +41,11 @@
         "Telematikinfrastruktur Pflege",
         "Tourenplanung Pflegedienst"
       ],
+      "bk": [
+        "ambulante Pflege",
+        "Pflegedienst",
+        "häusliche Krankenpflege"
+      ],
       "status": "kandidat"
     },
     "BW": {
@@ -48,6 +57,10 @@
       ],
       "trends": [
         "Betreutes Wohnen Anbieter",
+        "Servicewohnen"
+      ],
+      "bk": [
+        "Betreutes Wohnen",
         "Servicewohnen"
       ],
       "status": "kandidat"
@@ -64,6 +77,10 @@
         "Betreutes Wohnen finden",
         "Seniorenwohnung mieten"
       ],
+      "bk": [
+        "Pflegeberatung",
+        "Seniorenberatung"
+      ],
       "status": "kandidat"
     },
     "PA": {
@@ -79,6 +96,11 @@
         "Ausbildung Pflegefachkraft",
         "Quereinstieg Pflege"
       ],
+      "bk": [
+        "Pflegefachkraft",
+        "Pflegeausbildung",
+        "Pflegeschule"
+      ],
       "status": "kandidat"
     },
     "AW": {
@@ -93,6 +115,11 @@
         "Architektenwettbewerb",
         "VgV Verfahren",
         "Ausschreibung Architektur"
+      ],
+      "bk": [
+        "Architektenleistungen",
+        "Objektplanung",
+        "Planungswettbewerb"
       ],
       "fm": [
         "BIM",
@@ -111,6 +138,11 @@
         "Fördermittel beantragen",
         "BAFA Antrag",
         "KfW Förderung Antrag"
+      ],
+      "bk": [
+        "Fördermittel",
+        "Fördermittelmanagement",
+        "Zuwendungsrecht"
       ],
       "status": "kandidat"
     },
@@ -133,6 +165,11 @@
         "Pflegeimmobilie",
         "barrierefreies Bauen"
       ],
+      "bk": [
+        "Pflegeheim",
+        "Pflegeeinrichtung",
+        "stationäre Pflege"
+      ],
       "status": "kandidat"
     },
     "KI": {
@@ -148,6 +185,11 @@
         "KI Richtlinie",
         "Schatten KI",
         "Vibe Coding"
+      ],
+      "bk": [
+        "Künstliche Intelligenz",
+        "Low-Code",
+        "Prozessautomatisierung"
       ],
       "fm": [
         "KI Governance",
@@ -179,6 +221,10 @@
       "trends": [
         "Pflegekräfte Ausland"
       ],
+      "bk": [
+        "Personalvermittlung",
+        "Personalgewinnung"
+      ],
       "fm": [
         "Personalberatung"
       ],
@@ -193,6 +239,11 @@
       "trends": [
         "BFSG",
         "Barrierefreiheit Website"
+      ],
+      "bk": [
+        "Barrierefreiheit",
+        "BITV",
+        "WCAG"
       ],
       "fm": [
         "Barrierefreiheit",
@@ -209,6 +260,10 @@
       "trends": [
         "WEG Verwaltung",
         "Hausverwaltung wechseln"
+      ],
+      "bk": [
+        "Hausverwaltung",
+        "Mietverwaltung"
       ],
       "fm": [
         "Immobilienverwaltung"
@@ -229,6 +284,11 @@
         "Heizlastberechnung",
         "Wärmepumpe Angebot"
       ],
+      "bk": [
+        "Energieberatung",
+        "Sanierungsfahrplan",
+        "Wärmepumpe"
+      ],
       "status": "beobachten"
     },
     "W": {
@@ -240,6 +300,11 @@
       ],
       "trends": [
         "Handwerker finden"
+      ],
+      "bk": [
+        "Bauleitung",
+        "Bauüberwachung",
+        "Altbausanierung"
       ],
       "fm": [
         "Bauleitung"
@@ -255,6 +320,10 @@
       "trends": [
         "Pflegeheim finden",
         "Pflegeplatz"
+      ],
+      "bk": [
+        "Pflegedokumentation",
+        "Pflegesoftware"
       ],
       "status": "fokus"
     },
@@ -278,6 +347,11 @@
       "trends": [
         "Denkmal AfA"
       ],
+      "bk": [
+        "Denkmalpflege",
+        "Denkmalschutz",
+        "Restaurierung"
+      ],
       "status": "beobachten"
     },
     "PV": {
@@ -289,6 +363,10 @@
       "trends": [
         "Balkonkraftwerk anmelden",
         "Einspeisevergütung"
+      ],
+      "bk": [
+        "Photovoltaik",
+        "PV-Anlage"
       ],
       "fm": [
         "Photovoltaik"
@@ -304,6 +382,11 @@
       "trends": [
         "Wallbox WEG",
         "Elektroauto laden Kosten"
+      ],
+      "bk": [
+        "Ladeinfrastruktur",
+        "Ladesäulen",
+        "Elektromobilität"
       ],
       "fm": [
         "Ladeinfrastruktur"
@@ -332,6 +415,9 @@
       "trends": [
         "KI Rendering"
       ],
+      "bk": [
+        "3D-Visualisierung"
+      ],
       "fm": [
         "3D Visualisierung"
       ],
@@ -345,6 +431,9 @@
       ],
       "trends": [
         "digitaler Produktpass"
+      ],
+      "bk": [
+        "Produktdatenmanagement"
       ],
       "fm": [
         "PIM"
@@ -360,6 +449,9 @@
       "trends": [
         "GEO Optimierung",
         "ChatGPT Shopping"
+      ],
+      "bk": [
+        "Suchmaschinenoptimierung"
       ],
       "fm": [
         "SEO"

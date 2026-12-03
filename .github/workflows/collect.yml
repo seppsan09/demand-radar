@@ -14,6 +14,10 @@ on:
         description: "freelancermap überspringen"
         type: boolean
         default: false
+      skip_bk:
+        description: "Bekanntmachungen überspringen"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -51,6 +55,7 @@ jobs:
           SERPAPI_THROUGHPUT: ${{ vars.SERPAPI_THROUGHPUT }}
           SKIP_TRENDS: ${{ inputs.skip_trends && '1' || '0' }}
           SKIP_FM: ${{ inputs.skip_fm && '1' || '0' }}
+          SKIP_BK: ${{ inputs.skip_bk && '1' || '0' }}
         run: python scripts/collect.py
 
       - name: Ergebnisse speichern

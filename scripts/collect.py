@@ -1,11 +1,13 @@
 """Sammelt wöchentlich Stellenanzeigen (Jobsuche der Bundesagentur),
-Google-Trends-Verläufe und Projektausschreibungen (freelancermap) für die
-Begriffe in config.json.
+Google-Trends-Verläufe, Projektausschreibungen (freelancermap) und
+Bekanntmachungen öffentlicher Auftraggeber (Bekanntmachungsservice des
+Bundes) für die Begriffe in config.json.
 
 Ausgaben (alle unter data/):
   jobs_history.csv    eine Zeile pro Lauf und Begriff
   trends_history.csv  eine Zeile pro Lauf und Begriff
   fm_history.csv      eine Zeile pro Lauf und fm-Begriff
+  bk_history.csv      eine Zeile pro Lauf und bk-Begriff
   latest.json         Zusammenfassung des letzten Laufs mit Veränderungen
 
 Fehler bei einzelnen Begriffen brechen den Lauf nicht ab; sie stehen in
@@ -15,13 +17,16 @@ from __future__ import annotations
 
 import csv
 import html
+import io
 import json
 import os
 import re
 import statistics
 import sys
 import time
-from datetime import date, datetime
+import xml.etree.ElementTree as ET
+import zipfile
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 import requests
@@ -45,6 +50,17 @@ FM_HEADERS = {"User-Agent": "demand-radar/1.0"}
 FM_SAMPLE_MAX = 20
 FM_COUNT = r'class="[^"]*\bresult\b[^"]*">\s*([0-9][0-9.]*)\s*Projekte'
 
+# Bekanntmachungsservice des Bundes: offene Schnittstelle ohne Schluessel, je
+# Tag ein ZIP mit allen Bekanntmachungen als eForms-XML (CC0). Ein Tag sind
+# rund 1300 Bekanntmachungen und 5 MB.
+BK_URL = "https://oeffentlichevergabe.de/api/notice-exports"
+BK_HEADERS = {"User-Agent": "demand-radar/1.0"}
+# Sieben volle Tage, der Tag des Laufs ist noch unvollstaendig.
+BK_TAGE = 7
+# Gezaehlt wird, was Bedarf ankuendigt: Auftragsbekanntmachungen (cn-) und
+# Vorinformationen (pin-). Zuschlaege (can-) sagen nur, wer gewonnen hat.
+BK_TYPEN = ("cn", "pin")
+
 
 DEBUG: dict = {}
 
@@ -53,6 +69,7 @@ TRENDS_FIELDS = ["date", "niche", "term", "recent", "baseline", "ratio", "punkte
 RELATED_FIELDS = ["date", "niche", "term", "related", "kind", "value", "formatted"]
 FM_FIELDS = ["date", "niche", "term", "count", "sample", "neu_7d", "gesaettigt",
              "anteil_remote", "anteil_freiberuflich", "top_auftraggeber"]
+BK_FIELDS = ["date", "niche", "term", "count", "top_auftraggeber", "cpv", "beispiel", "fundstelle"]
 
 # Google liefert bis zu 25 verwandte Anfragen je Art. Gespeichert wird nur die Spitze:
 # "rising" zeigt, woran das Interesse gerade waechst, "top" den stabilen Kern.
@@ -242,6 +259,138 @@ def fetch_fm(term: str, session: requests.Session) -> dict:
     return parse_fm(r.text)
 
 
+# ---------- Bekanntmachungen oeffentlicher Auftraggeber ----------
+
+def bk_local(tag: str) -> str:
+    """Lokaler Name eines XML-Tags, ohne Namensraum."""
+    return tag.rsplit("}", 1)[-1]
+
+
+def bk_notice(raw: bytes) -> dict | None:
+    """Die paar Felder einer eForms-Bekanntmachung, die hier zaehlen.
+
+    Gelesen werden nur Titel und Beschreibung des Verfahrens, nicht das ganze
+    Dokument: ein Begriff wie "3D" trifft sonst Kennungen und Anhaenge.
+    """
+    try:
+        root = ET.fromstring(raw)
+    except ET.ParseError:
+        return None
+    out = {"typ": "", "folder": "", "version": "", "titel": "", "beschreibung": "",
+           "kaeufer": "", "cpv": []}
+    for el in root.iter():
+        name = bk_local(el.tag)
+        text = (el.text or "").strip()
+        if name == "NoticeTypeCode" and not out["typ"]:
+            out["typ"] = text
+        elif name == "ContractFolderID" and not out["folder"]:
+            out["folder"] = text
+        elif name == "VersionID" and not out["version"]:
+            out["version"] = text
+        elif name == "ProcurementProject" and not out["titel"]:
+            # Das erste ProcurementProject ist das Verfahren selbst, die
+            # spaeteren gehoeren zu einzelnen Losen.
+            for kind in el:
+                k = bk_local(kind.tag)
+                if k == "Name" and not out["titel"]:
+                    out["titel"] = (kind.text or "").strip()
+                elif k == "Description" and not out["beschreibung"]:
+                    out["beschreibung"] = (kind.text or "").strip()
+        elif name == "PartyName" and not out["kaeufer"]:
+            for kind in el:
+                if bk_local(kind.tag) == "Name":
+                    out["kaeufer"] = (kind.text or "").strip()
+        elif name == "ItemClassificationCode" and text:
+            out["cpv"].append(text)
+    return out
+
+
+def fetch_bk_tag(tag: str, session: requests.Session) -> list[dict]:
+    """Alle Bekanntmachungen eines Tages, die Bedarf ankuendigen."""
+    r = session.get(BK_URL, params={"pubDay": tag}, headers=BK_HEADERS, timeout=180)
+    if r.status_code != 200:
+        raise RuntimeError(f"HTTP {r.status_code}")
+    try:
+        archiv = zipfile.ZipFile(io.BytesIO(r.content))
+    except zipfile.BadZipFile:
+        raise RuntimeError("kein ZIP erhalten") from None
+    notices = []
+    for name in archiv.namelist():
+        if not name.lower().endswith(".xml"):
+            continue
+        n = bk_notice(archiv.read(name))
+        if n and n["typ"].split("-")[0] in BK_TYPEN:
+            notices.append(n)
+    return notices
+
+
+def collect_bk(cfg: dict, session: requests.Session) -> tuple[list[dict], list[str], dict]:
+    """Eine Zeile je bk-Begriff, aus dem Export der letzten sieben Tage.
+
+    Der Export wird einmal je Tag geholt und dann lokal durchsucht - weitere
+    Begriffe kosten deshalb keine Abfrage.
+    """
+    begriffe = [(niche, term) for niche, c in cfg.items()
+                if c.get("status") != "pausiert" for term in c.get("bk", [])]
+    if not begriffe:
+        return [], [], {}
+    heute = date.fromisoformat(TODAY)
+    tage = [(heute - timedelta(days=i)).isoformat() for i in range(BK_TAGE, 0, -1)]
+    errors: list[str] = []
+    # Nachtraege tragen dieselbe ContractFolderID wie das Original; gezaehlt
+    # wird je Verfahren nur die hoechste Fassung.
+    verfahren: dict[str, dict] = {}
+    geholt = []
+    for tag in tage:
+        try:
+            for n in fetch_bk_tag(tag, session):
+                key = n["folder"] or f"{tag}/{len(verfahren)}"
+                alt = verfahren.get(key)
+                if alt is None or n["version"] >= alt["version"]:
+                    verfahren[key] = n
+            geholt.append(tag)
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"Bekanntmachungen {tag}: {str(e).splitlines()[0][:200]}")
+        time.sleep(2)
+    if not geholt:
+        return [], errors, {}
+
+    treffer: dict[tuple[str, str], dict] = {
+        k: {"count": 0, "kaeufer": {}, "cpv": {}, "beispiel": "", "fundstelle": ""}
+        for k in begriffe}
+    for n in verfahren.values():
+        heu = " ".join(f"{n['titel']} {n['beschreibung']}".split())
+        klein = heu.lower()
+        for key in begriffe:
+            term = key[1].lower()
+            i = klein.find(term)
+            if i < 0:
+                continue
+            t = treffer[key]
+            t["count"] += 1
+            if n["kaeufer"]:
+                t["kaeufer"][n["kaeufer"]] = t["kaeufer"].get(n["kaeufer"], 0) + 1
+            for c in set(n["cpv"]):
+                gruppe = c[:2]
+                t["cpv"][gruppe] = t["cpv"].get(gruppe, 0) + 1
+            if not t["beispiel"]:
+                t["beispiel"] = n["titel"][:120]
+                # Der Titel allein laesst oft nicht erkennen, warum ein Verfahren
+                # getroffen wurde - der Begriff steht meist in der Beschreibung.
+                t["fundstelle"] = ("..." if i > 40 else "") + heu[max(0, i - 40):i + len(term) + 60]
+
+    rows = []
+    for (niche, term), t in treffer.items():
+        top = sorted(t["kaeufer"].items(), key=lambda kv: -kv[1])[:3]
+        cpv = sorted(t["cpv"].items(), key=lambda kv: -kv[1])[:3]
+        rows.append({"date": TODAY, "niche": niche, "term": term, "count": t["count"],
+                     "top_auftraggeber": "; ".join(f"{k} ({v})" for k, v in top),
+                     "cpv": "; ".join(f"{k} ({v})" for k, v in cpv),
+                     "beispiel": t["beispiel"], "fundstelle": t["fundstelle"]})
+    debug = {"tage": geholt, "verfahren": len(verfahren)}
+    return rows, errors, debug
+
+
 # ---------- Google Trends ----------
 
 def summarize_series(values: list[float]) -> tuple[float, float, float | None, str]:
@@ -349,15 +498,19 @@ def main() -> int:
     DATA.mkdir(exist_ok=True)
     jobs_path, trends_path = DATA / "jobs_history.csv", DATA / "trends_history.csv"
     related_path = DATA / "related_history.csv"
-    fm_path = DATA / "fm_history.csv"
+    fm_path, bk_path = DATA / "fm_history.csv", DATA / "bk_history.csv"
     jobs_hist, trends_hist = read_csv(jobs_path), read_csv(trends_path)
     related_hist, fm_hist = read_csv(related_path), read_csv(fm_path)
+    bk_hist = read_csv(bk_path)
     session = requests.Session()
     errors: list[str] = []
     skip_trends = os.environ.get("SKIP_TRENDS") == "1"
     skip_fm = os.environ.get("SKIP_FM") == "1"
+    skip_bk = os.environ.get("SKIP_BK") == "1"
 
     job_rows, trend_rows, related_rows, fm_rows = [], [], [], []
+    bk_rows: list[dict] = []
+    bk_debug: dict = {}
     for niche, c in cfg.items():
         for term in c.get("jobs", []):
             try:
@@ -381,6 +534,11 @@ def main() -> int:
                 except Exception as e:  # noqa: BLE001
                     errors.append(f"freelancermap '{term}': {str(e).splitlines()[0][:200]}")
                 time.sleep(3)
+
+    # Bekanntmachungen: sieben Tagesexporte, danach lokale Suche.
+    if not skip_bk:
+        bk_rows, bk_errors, bk_debug = collect_bk(cfg, session)
+        errors.extend(bk_errors)
 
     if not skip_trends:
         week = date.fromisoformat(TODAY).isocalendar()[1]
@@ -449,15 +607,17 @@ def main() -> int:
                           "(bei trendspyg oft Folge der Bremse durch Google)")
 
     # Heutige Zeilen nicht doppelt schreiben, falls der Lauf wiederholt wird.
-    if any(r["date"] == TODAY for r in jobs_hist + trends_hist + related_hist + fm_hist):
+    if any(r["date"] == TODAY for r in jobs_hist + trends_hist + related_hist + fm_hist + bk_hist):
         jobs_hist = [r for r in jobs_hist if r["date"] != TODAY]
         trends_hist = [r for r in trends_hist if r["date"] != TODAY]
         related_hist = [r for r in related_hist if r["date"] != TODAY]
         fm_hist = [r for r in fm_hist if r["date"] != TODAY]
+        bk_hist = [r for r in bk_hist if r["date"] != TODAY]
         for path, fields, rows in ((jobs_path, JOBS_FIELDS, jobs_hist),
                                    (trends_path, TRENDS_FIELDS, trends_hist),
                                    (related_path, RELATED_FIELDS, related_hist),
-                                   (fm_path, FM_FIELDS, fm_hist)):
+                                   (fm_path, FM_FIELDS, fm_hist),
+                                   (bk_path, BK_FIELDS, bk_hist)):
             path.unlink(missing_ok=True)
             append_csv(path, fields, rows)
     append_csv(jobs_path, JOBS_FIELDS, job_rows)
@@ -466,6 +626,8 @@ def main() -> int:
         append_csv(related_path, RELATED_FIELDS, related_rows)
     if fm_rows:
         append_csv(fm_path, FM_FIELDS, fm_rows)
+    if bk_rows:
+        append_csv(bk_path, BK_FIELDS, bk_rows)
 
     # Verwandte Anfragen fuer latest.json: wachsende Formulierungen, neue zuerst.
     bekannt = {(r["niche"], r["term"], r["related"]) for r in related_hist if r["date"] < TODAY}
@@ -484,13 +646,17 @@ def main() -> int:
 
     latest = {
         "date": TODAY,
-        "hinweis": "fm = Projektausschreibungen bei freelancermap: count = Treffer der ganzen Suche, alle weiteren Felder aus den rund 20 neuesten Karten; neu_7d = Zufluss der letzten Woche, bei gesaettigt=1 nur eine Untergrenze. Die Suche dort ist unscharf (ein Begriff trifft auch Umschreibungen), Absolutwerte sind deshalb zwischen Begriffen nicht vergleichbar - aussagekraeftig ist die Veraenderung je Begriff. count = Treffer in der Jobsuche der Bundesagentur; median_age_days und share_older_60d aus einer Stichprobe der ersten 100 Anzeigen. Trends: recent = Mittel der letzten 2 vollen Wochen, baseline = 8 Wochen davor, ratio = recent/baseline (Werte relativ, 0–100 je Begriff). related_rising = Suchanfragen, die rund um einen Begriff wachsen; 'neu' heisst, dass die Anfrage in keinem frueheren Lauf auftauchte.",
+        "hinweis": "bk = Bekanntmachungen oeffentlicher Auftraggeber der letzten sieben Tage (Auftragsbekanntmachungen und Vorinformationen, keine Zuschlaege); count = Verfahren, deren Titel oder Beschreibung den Begriff enthaelt, cpv = haeufigste CPV-Hauptgruppen. fm = Projektausschreibungen bei freelancermap: count = Treffer der ganzen Suche, alle weiteren Felder aus den rund 20 neuesten Karten; neu_7d = Zufluss der letzten Woche, bei gesaettigt=1 nur eine Untergrenze. Die Suche dort ist unscharf (ein Begriff trifft auch Umschreibungen), Absolutwerte sind deshalb zwischen Begriffen nicht vergleichbar - aussagekraeftig ist die Veraenderung je Begriff. count = Treffer in der Jobsuche der Bundesagentur; median_age_days und share_older_60d aus einer Stichprobe der ersten 100 Anzeigen. Trends: recent = Mittel der letzten 2 vollen Wochen, baseline = 8 Wochen davor, ratio = recent/baseline (Werte relativ, 0–100 je Begriff). related_rising = Suchanfragen, die rund um einen Begriff wachsen; 'neu' heisst, dass die Anfrage in keinem frueheren Lauf auftauchte.",
         "jobs": [{**r, "prev_count": last_value(jobs_hist, r["niche"], r["term"], "count"),
                   "change_pct": pct_change(float(r["count"]), last_value(jobs_hist, r["niche"], r["term"], "count"))}
                  for r in job_rows],
         "fm": [{**r, "prev_count": last_value(fm_hist, r["niche"], r["term"], "count"),
                 "change_pct": pct_change(float(r["count"]), last_value(fm_hist, r["niche"], r["term"], "count"))}
                for r in fm_rows],
+        "bk": [{**r, "prev_count": last_value(bk_hist, r["niche"], r["term"], "count"),
+                "change_pct": pct_change(float(r["count"]), last_value(bk_hist, r["niche"], r["term"], "count"))}
+               for r in bk_rows],
+        "bk_umfang": bk_debug,
         "trends": [r for r in trend_rows if r.get("status") == "ok"],
         "trends_status": {k: sum(1 for r in trend_rows if r.get("status") == k) for k in ("ok", "verdaechtig", "fehler", "uebersprungen")},
         "related_rising": rising[:60],
@@ -498,12 +664,13 @@ def main() -> int:
         "jobsuche_endpunkt": DEBUG.get("endpunkt"),
     }
     (DATA / "latest.json").write_text(json.dumps(latest, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"{len(job_rows)} Jobbegriffe, {len(fm_rows)} fm-Begriffe, {len(latest['trends'])} Trendbegriffe, "
+    print(f"{len(job_rows)} Jobbegriffe, {len(fm_rows)} fm-Begriffe, "
+          f"{len(bk_rows)} bk-Begriffe aus {bk_debug.get('verfahren', 0)} Verfahren, {len(latest['trends'])} Trendbegriffe, "
           f"{len(related_rows)} verwandte Anfragen ({sum(1 for r in rising if r['neu'])} neu), {len(errors)} Fehler")
     for e in errors:
         print("  -", e)
     # Nur scheitern, wenn gar nichts ankam.
-    return 0 if job_rows or latest["trends"] or fm_rows else 1
+    return 0 if job_rows or latest["trends"] or fm_rows or bk_rows else 1
 
 
 if __name__ == "__main__":
