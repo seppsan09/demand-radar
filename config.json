@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Begriffe pro Nische. 'jobs' wird in der Jobsuche der Bundesagentur gesucht (jede Woche, alle Nischen), 'trends' in Google Trends (Deutschland). status wie im Bedarfsradar: fokus und kandidat jede Woche, beobachten im Zweiwochenwechsel, pausiert ohne Trends. Seit dem aktiven Monitoring der Nischen SB, AP, BW, BF, PA, AW, FM, SP und WEG sind es rund 51 Trends-Begriffe pro Woche: etwa 204 Abfragen in einem Monat mit vier Sonntagen, aber rund 255 in einem Monat mit fuenf Sonntagen (erstmals Januar 2027) und damit ueber dem kostenlosen SerpApi-Kontingent von 250. Entweder SERPAPI_THROUGHPUT/Tarif anheben oder etwa zehn Begriffe streichen.",
+  "_hinweis": "Begriffe pro Nische. 'jobs' wird in der Jobsuche der Bundesagentur gesucht (jede Woche, alle Nischen), 'trends' in Google Trends (Deutschland), 'fm' in der Projektboerse von freelancermap (jede Woche, nur Nischen mit einer fm-Liste). freelancermap ist IT- und ingenieurlastig; fuer die Pflege- und Wohn-Nischen gibt es dort keine Treffer, darum haben sie keine fm-Liste. status wie im Bedarfsradar: fokus und kandidat jede Woche, beobachten im Zweiwochenwechsel, pausiert ohne Trends. Seit dem aktiven Monitoring der Nischen SB, AP, BW, BF, PA, AW, FM, SP und WEG sind es rund 51 Trends-Begriffe pro Woche: etwa 204 Abfragen in einem Monat mit vier Sonntagen, aber rund 255 in einem Monat mit fuenf Sonntagen (erstmals Januar 2027) und damit ueber dem kostenlosen SerpApi-Kontingent von 250. Entweder SERPAPI_THROUGHPUT/Tarif anheben oder etwa zehn Begriffe streichen.",
   "nischen": {
     "SB": {
       "label": "Steuererklärung & Buchhaltung in Eigenregie",
@@ -17,6 +17,10 @@
         "Umsatzsteuererklärung",
         "Einkommensteuererklärung",
         "Buchhaltung Excel"
+      ],
+      "fm": [
+        "Finanzbuchhaltung",
+        "Umsatzsteuer"
       ],
       "status": "kandidat"
     },
@@ -90,6 +94,10 @@
         "VgV Verfahren",
         "Ausschreibung Architektur"
       ],
+      "fm": [
+        "BIM",
+        "Bauherrenvertretung"
+      ],
       "status": "kandidat"
     },
     "FM": {
@@ -141,6 +149,12 @@
         "Schatten KI",
         "Vibe Coding"
       ],
+      "fm": [
+        "KI Governance",
+        "KI Agenten",
+        "Prozessautomatisierung",
+        "Low Code"
+      ],
       "status": "fokus"
     },
     "V": {
@@ -165,6 +179,9 @@
       "trends": [
         "Pflegekräfte Ausland"
       ],
+      "fm": [
+        "Personalberatung"
+      ],
       "status": "fokus"
     },
     "A": {
@@ -177,6 +194,10 @@
         "BFSG",
         "Barrierefreiheit Website"
       ],
+      "fm": [
+        "Barrierefreiheit",
+        "WCAG"
+      ],
       "status": "fokus"
     },
     "WEG": {
@@ -188,6 +209,9 @@
       "trends": [
         "WEG Verwaltung",
         "Hausverwaltung wechseln"
+      ],
+      "fm": [
+        "Immobilienverwaltung"
       ],
       "status": "kandidat"
     },
@@ -216,6 +240,9 @@
       ],
       "trends": [
         "Handwerker finden"
+      ],
+      "fm": [
+        "Bauleitung"
       ],
       "status": "beobachten"
     },
@@ -263,6 +290,9 @@
         "Balkonkraftwerk anmelden",
         "Einspeisevergütung"
       ],
+      "fm": [
+        "Photovoltaik"
+      ],
       "status": "beobachten"
     },
     "EA": {
@@ -274,6 +304,9 @@
       "trends": [
         "Wallbox WEG",
         "Elektroauto laden Kosten"
+      ],
+      "fm": [
+        "Ladeinfrastruktur"
       ],
       "status": "beobachten"
     },
@@ -299,6 +332,9 @@
       "trends": [
         "KI Rendering"
       ],
+      "fm": [
+        "3D Visualisierung"
+      ],
       "status": "fokus"
     },
     "MB": {
@@ -309,6 +345,9 @@
       ],
       "trends": [
         "digitaler Produktpass"
+      ],
+      "fm": [
+        "PIM"
       ],
       "status": "beobachten"
     },
@@ -321,6 +360,9 @@
       "trends": [
         "GEO Optimierung",
         "ChatGPT Shopping"
+      ],
+      "fm": [
+        "SEO"
       ],
       "status": "beobachten"
     },

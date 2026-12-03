@@ -1,9 +1,11 @@
-"""Sammelt wöchentlich Stellenanzeigen (Jobsuche der Bundesagentur) und
-Google-Trends-Verläufe für die Begriffe in config.json.
+"""Sammelt wöchentlich Stellenanzeigen (Jobsuche der Bundesagentur),
+Google-Trends-Verläufe und Projektausschreibungen (freelancermap) für die
+Begriffe in config.json.
 
 Ausgaben (alle unter data/):
   jobs_history.csv    eine Zeile pro Lauf und Begriff
   trends_history.csv  eine Zeile pro Lauf und Begriff
+  fm_history.csv      eine Zeile pro Lauf und fm-Begriff
   latest.json         Zusammenfassung des letzten Laufs mit Veränderungen
 
 Fehler bei einzelnen Begriffen brechen den Lauf nicht ab; sie stehen in
@@ -12,8 +14,10 @@ latest.json unter "fehler".
 from __future__ import annotations
 
 import csv
+import html
 import json
 import os
+import re
 import statistics
 import sys
 import time
@@ -32,11 +36,23 @@ BA_URLS = [
 ]
 BA_HEADERS = {"X-API-Key": "jobboerse-jobsuche", "User-Agent": "demand-radar/1.0"}
 
+# freelancermap hat keine Schnittstelle und keinen Feed je Suchbegriff; gelesen
+# wird die Trefferseite, die robots.txt fuer gewoehnliche Abrufer freigibt.
+FM_URL = "https://www.freelancermap.de/projekte"
+FM_HEADERS = {"User-Agent": "demand-radar/1.0"}
+# Die Trefferseite liefert serverseitig nur die erste Seite, rund 20 Karten,
+# und zwar die neuesten (sort=1).
+FM_SAMPLE_MAX = 20
+FM_COUNT = r'class="[^"]*\bresult\b[^"]*">\s*([0-9][0-9.]*)\s*Projekte'
+
+
 DEBUG: dict = {}
 
 JOBS_FIELDS = ["date", "niche", "term", "count", "sample", "median_age_days", "share_older_60d", "top_employers"]
 TRENDS_FIELDS = ["date", "niche", "term", "recent", "baseline", "ratio", "punkte", "raster", "source", "status"]
 RELATED_FIELDS = ["date", "niche", "term", "related", "kind", "value", "formatted"]
+FM_FIELDS = ["date", "niche", "term", "count", "sample", "neu_7d", "gesaettigt",
+             "anteil_remote", "anteil_freiberuflich", "top_auftraggeber"]
 
 # Google liefert bis zu 25 verwandte Anfragen je Art. Gespeichert wird nur die Spitze:
 # "rising" zeigt, woran das Interesse gerade waechst, "top" den stabilen Kern.
@@ -148,6 +164,84 @@ def fetch_jobs(term: str, session: requests.Session) -> dict:
     raise RuntimeError(last_err or "unbekannter Fehler")
 
 
+# ---------- Projektausschreibungen (freelancermap) ----------
+
+def fm_text(block: str, testid: str) -> str:
+    """Text eines Karten-Feldes. Die Felder sind geschachtelt - Remote steht als
+    '<span>100% </span><a>Remote</a>' -, darum erst der ganze Block, dann ohne Tags.
+    """
+    m = re.search(r'data-testid="%s"[^>]*>(.*?)</div>' % testid, block, re.S)
+    if not m:
+        return ""
+    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", m.group(1))).split())
+
+
+def fm_age_days(created: str) -> int | None:
+    """'11:47' heisst heute, '01.12.2026' ein Datum."""
+    created = created.strip()
+    if ":" in created:
+        return 0
+    try:
+        d = datetime.strptime(created, "%d.%m.%Y").date()
+    except ValueError:
+        return None
+    return (date.fromisoformat(TODAY) - d).days
+
+
+def parse_fm(page: str) -> dict:
+    """Trefferzahl und die Angaben der Karten auf der ersten Seite.
+
+    Die Trefferzahl gilt fuer die ganze Suche, alles andere nur fuer die rund
+    20 neuesten Ausschreibungen - mehr gibt die Seite ohne Javascript nicht her.
+    neu_7d ist damit der Zufluss der letzten Woche, aber nach oben begrenzt:
+    sind alle Karten juenger als sieben Tage, ist der echte Zufluss groesser
+    und gesaettigt steht auf 1.
+    """
+    m = re.search(FM_COUNT, page)
+    count = int(m.group(1).replace(".", "")) if m else 0
+    cards = page.split('class="project-card"')[1:]
+    ages, remote, frei = [], 0, 0
+    employers: dict[str, int] = {}
+    for card in cards:
+        a = fm_age_days(fm_text(card, "created"))
+        if a is not None and a >= 0:
+            ages.append(a)
+        if "remote" in fm_text(card, "remoteInPercent").lower():
+            remote += 1
+        if "freiberuflich" in fm_text(card, "type").lower():
+            frei += 1
+        e = re.search(r'class="project-card-company[^"]*"[^>]*>(.*?)</div>', card, re.S)
+        if e:
+            name = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", e.group(1))).split())
+            if name:
+                employers[name] = employers.get(name, 0) + 1
+    n = len(cards)
+    neu_7d = sum(a <= 7 for a in ages)
+    top = sorted(employers.items(), key=lambda kv: -kv[1])[:3]
+    return {
+        "count": count,
+        "sample": n,
+        "neu_7d": neu_7d if ages else "",
+        "gesaettigt": 1 if n and neu_7d >= min(n, FM_SAMPLE_MAX) and count > n else 0,
+        "anteil_remote": round(remote / n, 2) if n else "",
+        "anteil_freiberuflich": round(frei / n, 2) if n else "",
+        "top_auftraggeber": "; ".join(f"{k} ({v})" for k, v in top),
+    }
+
+
+def fetch_fm(term: str, session: requests.Session) -> dict:
+    """Eine Suche, Deutschland, neueste zuerst."""
+    r = session.get(FM_URL, params={"query": term, "countryCode[]": "1", "sort": "1"},
+                    headers=FM_HEADERS, timeout=30)
+    if r.status_code != 200:
+        raise RuntimeError(f"HTTP {r.status_code}")
+    # Eine Suche ohne Treffer schreibt "0 Projekte"; fehlt die Zeile ganz, hat
+    # sich der Seitenaufbau geaendert - das ist ein Fehler, keine Null.
+    if not re.search(FM_COUNT, r.text):
+        raise RuntimeError("Trefferzahl nicht gefunden (Seitenaufbau geaendert?)")
+    return parse_fm(r.text)
+
+
 # ---------- Google Trends ----------
 
 def summarize_series(values: list[float]) -> tuple[float, float, float | None, str]:
@@ -255,13 +349,15 @@ def main() -> int:
     DATA.mkdir(exist_ok=True)
     jobs_path, trends_path = DATA / "jobs_history.csv", DATA / "trends_history.csv"
     related_path = DATA / "related_history.csv"
+    fm_path = DATA / "fm_history.csv"
     jobs_hist, trends_hist = read_csv(jobs_path), read_csv(trends_path)
-    related_hist = read_csv(related_path)
+    related_hist, fm_hist = read_csv(related_path), read_csv(fm_path)
     session = requests.Session()
     errors: list[str] = []
     skip_trends = os.environ.get("SKIP_TRENDS") == "1"
+    skip_fm = os.environ.get("SKIP_FM") == "1"
 
-    job_rows, trend_rows, related_rows = [], [], []
+    job_rows, trend_rows, related_rows, fm_rows = [], [], [], []
     for niche, c in cfg.items():
         for term in c.get("jobs", []):
             try:
@@ -270,6 +366,21 @@ def main() -> int:
             except Exception as e:  # noqa: BLE001
                 errors.append(f"Jobs '{term}': {e}")
             time.sleep(1)
+
+    # freelancermap: nur Nischen mit eigener fm-Liste, pausierte gar nicht.
+    # Jede Suche ist ein Seitenabruf von rund einem Megabyte, darum eine kurze
+    # Hoeflichkeitspause.
+    if not skip_fm:
+        for niche, c in cfg.items():
+            if c.get("status") == "pausiert":
+                continue
+            for term in c.get("fm", []):
+                try:
+                    res = fetch_fm(term, session)
+                    fm_rows.append({"date": TODAY, "niche": niche, "term": term, **res})
+                except Exception as e:  # noqa: BLE001
+                    errors.append(f"freelancermap '{term}': {str(e).splitlines()[0][:200]}")
+                time.sleep(3)
 
     if not skip_trends:
         week = date.fromisoformat(TODAY).isocalendar()[1]
@@ -338,19 +449,23 @@ def main() -> int:
                           "(bei trendspyg oft Folge der Bremse durch Google)")
 
     # Heutige Zeilen nicht doppelt schreiben, falls der Lauf wiederholt wird.
-    if any(r["date"] == TODAY for r in jobs_hist + trends_hist + related_hist):
+    if any(r["date"] == TODAY for r in jobs_hist + trends_hist + related_hist + fm_hist):
         jobs_hist = [r for r in jobs_hist if r["date"] != TODAY]
         trends_hist = [r for r in trends_hist if r["date"] != TODAY]
         related_hist = [r for r in related_hist if r["date"] != TODAY]
+        fm_hist = [r for r in fm_hist if r["date"] != TODAY]
         for path, fields, rows in ((jobs_path, JOBS_FIELDS, jobs_hist),
                                    (trends_path, TRENDS_FIELDS, trends_hist),
-                                   (related_path, RELATED_FIELDS, related_hist)):
+                                   (related_path, RELATED_FIELDS, related_hist),
+                                   (fm_path, FM_FIELDS, fm_hist)):
             path.unlink(missing_ok=True)
             append_csv(path, fields, rows)
     append_csv(jobs_path, JOBS_FIELDS, job_rows)
     append_csv(trends_path, TRENDS_FIELDS, trend_rows)
     if related_rows:
         append_csv(related_path, RELATED_FIELDS, related_rows)
+    if fm_rows:
+        append_csv(fm_path, FM_FIELDS, fm_rows)
 
     # Verwandte Anfragen fuer latest.json: wachsende Formulierungen, neue zuerst.
     bekannt = {(r["niche"], r["term"], r["related"]) for r in related_hist if r["date"] < TODAY}
@@ -369,10 +484,13 @@ def main() -> int:
 
     latest = {
         "date": TODAY,
-        "hinweis": "count = Treffer in der Jobsuche der Bundesagentur; median_age_days und share_older_60d aus einer Stichprobe der ersten 100 Anzeigen. Trends: recent = Mittel der letzten 2 vollen Wochen, baseline = 8 Wochen davor, ratio = recent/baseline (Werte relativ, 0–100 je Begriff). related_rising = Suchanfragen, die rund um einen Begriff wachsen; 'neu' heisst, dass die Anfrage in keinem frueheren Lauf auftauchte.",
+        "hinweis": "fm = Projektausschreibungen bei freelancermap: count = Treffer der ganzen Suche, alle weiteren Felder aus den rund 20 neuesten Karten; neu_7d = Zufluss der letzten Woche, bei gesaettigt=1 nur eine Untergrenze. Die Suche dort ist unscharf (ein Begriff trifft auch Umschreibungen), Absolutwerte sind deshalb zwischen Begriffen nicht vergleichbar - aussagekraeftig ist die Veraenderung je Begriff. count = Treffer in der Jobsuche der Bundesagentur; median_age_days und share_older_60d aus einer Stichprobe der ersten 100 Anzeigen. Trends: recent = Mittel der letzten 2 vollen Wochen, baseline = 8 Wochen davor, ratio = recent/baseline (Werte relativ, 0–100 je Begriff). related_rising = Suchanfragen, die rund um einen Begriff wachsen; 'neu' heisst, dass die Anfrage in keinem frueheren Lauf auftauchte.",
         "jobs": [{**r, "prev_count": last_value(jobs_hist, r["niche"], r["term"], "count"),
                   "change_pct": pct_change(float(r["count"]), last_value(jobs_hist, r["niche"], r["term"], "count"))}
                  for r in job_rows],
+        "fm": [{**r, "prev_count": last_value(fm_hist, r["niche"], r["term"], "count"),
+                "change_pct": pct_change(float(r["count"]), last_value(fm_hist, r["niche"], r["term"], "count"))}
+               for r in fm_rows],
         "trends": [r for r in trend_rows if r.get("status") == "ok"],
         "trends_status": {k: sum(1 for r in trend_rows if r.get("status") == k) for k in ("ok", "verdaechtig", "fehler", "uebersprungen")},
         "related_rising": rising[:60],
@@ -380,12 +498,12 @@ def main() -> int:
         "jobsuche_endpunkt": DEBUG.get("endpunkt"),
     }
     (DATA / "latest.json").write_text(json.dumps(latest, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"{len(job_rows)} Jobbegriffe, {len(latest['trends'])} Trendbegriffe, "
+    print(f"{len(job_rows)} Jobbegriffe, {len(fm_rows)} fm-Begriffe, {len(latest['trends'])} Trendbegriffe, "
           f"{len(related_rows)} verwandte Anfragen ({sum(1 for r in rising if r['neu'])} neu), {len(errors)} Fehler")
     for e in errors:
         print("  -", e)
     # Nur scheitern, wenn gar nichts ankam.
-    return 0 if job_rows or latest["trends"] else 1
+    return 0 if job_rows or latest["trends"] or fm_rows else 1
 
 
 if __name__ == "__main__":

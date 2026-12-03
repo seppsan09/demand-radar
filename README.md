@@ -1,6 +1,6 @@
 # demand-radar
 
-Datensammlung für das Bedarfsradar: Jeden Sonntag holt ein GitHub-Workflow Zahlen zu Stellenanzeigen und Google-Suchtrends für die Begriffe in `config.json`. Der Montagslauf des Bedarfsradars liest `data/latest.json` und trägt auffällige Veränderungen als Fundstellen ein.
+Datensammlung für das Bedarfsradar: Jeden Sonntag holt ein GitHub-Workflow Zahlen zu Stellenanzeigen, Projektausschreibungen und Google-Suchtrends für die Begriffe in `config.json`. Der Montagslauf des Bedarfsradars liest `data/latest.json` und trägt auffällige Veränderungen als Fundstellen ein.
 
 ## Was gesammelt wird
 
@@ -10,6 +10,21 @@ Datensammlung für das Bedarfsradar: Jeden Sonntag holt ein GitHub-Workflow Zahl
 - `top_employers`: häufigste Arbeitgeber in der Stichprobe
 
 Die Jobsuche hat keine offizielle, dokumentierte Schnittstelle. Genutzt wird der öffentliche Zugang, den auch die Website verwendet ([Dokumentation der Community](https://github.com/bundesAPI/jobsuche-api)). Er kann sich ohne Vorwarnung ändern.
+
+**Projektausschreibungen** aus der Projektbörse von [freelancermap](https://www.freelancermap.de/projekte), Deutschland, für die Begriffe unter `fm`:
+- `count`: Treffer der ganzen Suche
+- `sample`: Zahl der ausgewerteten Karten — die Trefferseite liefert ohne Javascript nur die erste Seite, also die rund 20 neuesten Ausschreibungen
+- `neu_7d`: wie viele davon aus den letzten sieben Tagen stammen, also der Zufluss der Woche. Sind alle Karten jünger als sieben Tage und gibt es mehr Treffer als Karten, steht `gesaettigt` auf 1 und `neu_7d` ist nur eine Untergrenze.
+- `anteil_remote`, `anteil_freiberuflich`: Anteil der Karten mit Remote-Angabe bzw. mit Vertragsart „Freiberuflich“ (es stehen auch Festanstellungen und Arbeitnehmerüberlassung dort)
+- `top_auftraggeber`: häufigste Auftraggeber oder Vermittler in der Stichprobe
+
+Diese Zahlen sagen etwas anderes als die Stellenanzeigen: Hier steht Bedarf, den Unternehmen einkaufen statt anstellen.
+
+Die Suche dort ist unscharf — „Bauleitung“ trifft auch „Construction Manager“, „Architekt“ mischt Software- und Bauarchitekten. Absolutwerte sind deshalb zwischen Begriffen nicht vergleichbar; aussagekräftig ist die Veränderung je Begriff von Woche zu Woche.
+
+freelancermap ist IT- und ingenieurlastig. Für die Pflege-, Wohn- und Vermieter-Nischen gibt es dort nichts zu holen (gemessen: 0 Treffer für „Abrechnung Pflegedienst“, „Servicewohnen“, „Pflegedokumentation“, „Immobilienverwalter“, „Ferienwohnung“, „Denkmalpflege“). Diese Nischen haben deshalb keine `fm`-Liste und bleiben bei Stellenanzeigen und Trends. Belegt sind derzeit zwölf Nischen mit 18 Begriffen.
+
+Es gibt keine Schnittstelle und keinen Feed je Suchbegriff, gelesen wird die Trefferseite. `robots.txt` gibt sie für gewöhnliche Abrufer frei; gesperrt sind dort nur namentlich genannte SEO-, Archiv- und KI-Bots. Ein Abruf sind rund ein Megabyte und eine halbe Sekunde, dazwischen liegen drei Sekunden Pause — die ganze Phase dauert etwa eine Minute und kostet nichts. Der Seitenaufbau kann sich jederzeit ändern; findet das Skript die Trefferzahl nicht, steht eine Zeile in der Fehlerliste und der Lauf geht weiter.
 
 **Google Trends** für Deutschland, Zeitraum 3 Monate, pro Begriff:
 - `recent`: Mittel der letzten zwei vollen Wochen
@@ -57,12 +72,12 @@ gh variable set SERPAPI_RELATED --body 1
 
 ## Dateien
 
-- `config.json`: Begriffe pro Nische, frei änderbar
+- `config.json`: Begriffe pro Nische, frei änderbar (`jobs`, `fm`, `trends`)
 - `scripts/collect.py`: Sammelskript
 - `.github/workflows/collect.yml`: Zeitplan (Sonntag 18:00 UTC) und manueller Start
-- `data/jobs_history.csv`, `data/trends_history.csv`, `data/related_history.csv`: Verlauf
+- `data/jobs_history.csv`, `data/fm_history.csv`, `data/trends_history.csv`, `data/related_history.csv`: Verlauf
 - `data/latest.json`: letzter Lauf mit Veränderung gegenüber der Vorwoche und einer Fehlerliste
 
 ## Manuell starten
 
-Unter **Actions → Wöchentliche Datensammlung → Run workflow**. Mit der Option „Google Trends überspringen“ läuft nur die Stellenabfrage, das dauert wenige Minuten.
+Unter **Actions → Wöchentliche Datensammlung → Run workflow**. Mit der Option „Google Trends überspringen“ laufen nur die Stellen- und Projektabfragen, das dauert wenige Minuten.

@@ -7,7 +7,11 @@ on:
   workflow_dispatch:
     inputs:
       skip_trends:
-        description: "Google Trends überspringen (nur Stellenanzeigen)"
+        description: "Google Trends überspringen (nur Stellen- und Projektabfrage)"
+        type: boolean
+        default: false
+      skip_fm:
+        description: "freelancermap überspringen"
         type: boolean
         default: false
 
@@ -46,6 +50,7 @@ jobs:
           # kostenlose Tarif mit 50 angenommen.
           SERPAPI_THROUGHPUT: ${{ vars.SERPAPI_THROUGHPUT }}
           SKIP_TRENDS: ${{ inputs.skip_trends && '1' || '0' }}
+          SKIP_FM: ${{ inputs.skip_fm && '1' || '0' }}
         run: python scripts/collect.py
 
       - name: Ergebnisse speichern
