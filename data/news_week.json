@@ -1,0 +1,2609 @@
+{
+ "stand": "2026-12-04",
+ "zeitraum": [
+  "2026-11-27",
+  "2026-12-04"
+ ],
+ "anzahl": 366,
+ "mit_ausloeser": 95,
+ "quellen": {
+  "heise": 150,
+  "Golem": 39,
+  "t3n": 20,
+  "netzpolitik.org": 25,
+  "Spiegel Netzwelt": 20,
+  "Spiegel Wirtschaft": 20,
+  "Zeit Digital": 15,
+  "tagesschau Wirtschaft": 36,
+  "tagesschau Inland": 49
+ },
+ "fehler": [],
+ "meldungen": [
+  {
+   "titel": "Dieser Mann steuert seinen Jeep aus den 90er-Jahren per ChatGPT – so ging er dabei vor",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/mann-steuert-seinen-jeep-per-ki-1777107",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Einen Jeep aus den 1990er-Jahren per KI steuern? Ein Softwareentwickler hat dieses futuristisch anmutende Szenario in die Realität umgesetzt. weiterlesen auf t3n.de"
+  },
+  {
+   "titel": "19.830 Euro Schaden: DSGVO-Urteil zu E-Mail-Verschlüsselung bei Rechnungen",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/19-830-Euro-Schadenersatz-wegen-reiner-TLS-Verschluesselung-bei-Rechnungs-E-Mail-11550243.html",
+   "ausloeser": [
+    "Recht"
+   ],
+   "anriss": "Das Landgericht Frankenthal hat entschieden, dass TLS-Verschlüsselung bei fünfstelligen Rechnungsbeträgen nicht ausreicht. Das Unternehmen haftet."
+  },
+  {
+   "titel": "Hells-Angels-Rocker wegen Mordes an V-Mann schuldig gesprochen",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/inland/schuldspruch-mord-v-mann-100.html",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "In Spanien ist ein deutscher Hells-Angels-Rocker wegen des Mordes an einem Mann aus Hessen schuldig gesprochen worden. Das Opfer war ein V-Mann der Frankfurter Polizei, der im Kokain-Geschäft eingesetzt wurde. Von F. …"
+  },
+  {
+   "titel": "Melde-Mechanismen: Meta bessert oberflächlich nach",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-04",
+   "link": "https://netzpolitik.org/2026/melde-mechanismen-meta-bessert-oberflaechlich-nach",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Ein dünner Anstrich reicht nicht aus. – Gemeinfrei-ähnlich freigegeben durch unsplash.com: Beca Pérez Mit ihrem Gesetz über digitale Dienste hat die EU-Kommission bewirkt, dass sich Inhalte auf Facebook und Instagram …"
+  },
+  {
+   "titel": "EU-Kommission will Zölle auf E-Autos im Handel mit Großbritannien abwenden",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/EU-Kommission-will-Zoelle-auf-E-Autos-im-Handel-mit-Grossbritannien-abwenden-11550124.html",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Ab Januar drohen zehn Prozent Zoll auf E-Autos zwischen EU und UK. Die Kommission will Herstellern den Nachweis der Batterieherkunft befristet erleichtern."
+  },
+  {
+   "titel": "Innenminister fassen Beschlüsse zu Drohnenabwehr und Schutzräumen",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html",
+   "ausloeser": [
+    "Recht"
+   ],
+   "anriss": "Bund und Länder sollen künftig bei der Drohnenabwehr zusammenarbeiten. Das beschlossen die Innenminister auf ihrer Herbsttagung. Uneinig blieben sie hingegen beim Thema Böllerverbot."
+  },
+  {
+   "titel": "Cyberangriffe: Britischer KI-Minister schlägt Zweitkonto vor",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/cyberangriffe-britischer-ki-minister-schlaegt-zweitkonto-vor-2612-216031.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Fällt die Bank aus, kann laut dem britischen KI-Minister ein Zweitkonto helfen. Die Regierung rät hingegen zu Bargeld. ( Onlinebanking , Cyberwar )"
+  },
+  {
+   "titel": "Speicherkrise: Smartphones und PCs werden 2027 laut IDC noch teurer",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Speicherkrise-Smartphones-und-PCs-werden-2027-laut-IDC-noch-teurer-11549946.html",
+   "ausloeser": [
+    "Geld"
+   ],
+   "anriss": "Die Speicherkrise soll den PC- und Smartphonemarkt auch im nächsten Jahr fest im Griff haben. IDC prognostiziert zweistellige Rückgänge und höhere Preise."
+  },
+  {
+   "titel": "OECD warnt vor KI-Risiken für Weltwirtschaft",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/oecd-konjunkturprognose-ki-gefahr-weltwirtschaft-100.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Künstlichen Intelligenz berge erhebliche Risiken und könne \"realen Schaden\" anrichten, warnt die Industrieländer-Organisation OECD - auch wenn sie gleichzeitig zu Wirtschaftswachstum führe."
+  },
+  {
+   "titel": "Autobahn GmbH: Wissenschaftlicher Dienst äußert Zweifel an Schuldenkonstrukt",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.spiegel.de/wirtschaft/autobahn-gmbh-wissenschaftlicher-dienst-aeussert-zweifel-schuldenkonstrukt-a-d8d87c05-463d-4272-99c3-6d7ea65ea241",
+   "ausloeser": [
+    "Umbruch"
+   ],
+   "anriss": "Die Kritik an der geplanten Finanzreform für die Autobahn GmbH reißt nicht ab. Nach SPIEGEL-Informationen äußert nun auch der Wissenschaftliche Dienst des Bundestages Zweifel daran, dass die geplanten Schulden nicht dem …"
+  },
+  {
+   "titel": "Datenabfluss bei Verivox: Persönliche Daten und IBANs entwendet",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Cyberangriff-auf-Verivox-Angreifer-erbeuten-auch-Bankverbindungen-11549882.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Bei einem Cyberangriff auf Verivox haben Unbekannte auch Bankverbindungen entwendet. Wie viele Kunden betroffen sind, lässt das Unternehmen offen."
+  },
+  {
+   "titel": "E-Autos: Ministerium widerspricht Bericht über Kfz-Steuerreform",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/e-autos-ministerium-widerspricht-bericht-ueber-kfz-steuerreform-2612-216015.html",
+   "ausloeser": [
+    "Umbruch"
+   ],
+   "anriss": "Kommt die Kfz-Steuer für E-Autos? Das Finanzministerium widerspricht einem Bericht: Entscheidungen stünden derzeit nicht an. ( Elektroauto , Politik )"
+  },
+  {
+   "titel": "heise-Angebot: iX-Workshop: Industrial Security nach IEC 62443 – Ein Praxisleitfaden",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/iX-Workshop-Industrial-Security-nach-IEC-62443-Ein-Praxisleitfaden-11533426.html",
+   "ausloeser": [
+    "Umbruch"
+   ],
+   "anriss": "IEC 62443 für industrielle Automatisierungs- und Steuerungssysteme – Wie Sie Ihre Produktentwicklung von Anfang an sicher und normenkonform gestalten."
+  },
+  {
+   "titel": "Bitcoin unter Druck: Warum Sicherheitsängste jetzt Anleger beunruhigen",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/bitcoin-unter-druck-warum-sicherheitsaengste-jetzt-anleger-beunruhigen-1776987",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Warnungen vor Sicherheitslücken setzen Bitcoin zu, der Kurs fällt auf den tiefsten Stand seit zwei Jahren. Zwar ist die Gefahr durch Quantencomputer nicht akut. Doch der Markt steht ohnehin schon unter Druck. …"
+  },
+  {
+   "titel": "Koalition einigt sich auf Änderungen an Pflegereform",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html",
+   "ausloeser": [
+    "Umbruch"
+   ],
+   "anriss": "Die Pflegeversicherung ist in der Krise - und die Regierung sucht nach Lösungen. Nach Protesten gegen erste Sparpläne haben die Fraktionen nachgebessert: Die Verhinderungspflege bleibt, wird aber begrenzt. Für den …"
+  },
+  {
+   "titel": "Wohnungsbau bekommt bundesweit Vorrang – auch vor Naturschutz",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.spiegel.de/wirtschaft/wohnungsbau-bekommt-bundesweit-vorrang-auch-vor-naturschutz-a-ededdea0-5a9d-46d8-ae41-92a27cd955f5",
+   "ausloeser": [
+    "Umbruch"
+   ],
+   "anriss": "Die Fraktionen von Union und SPD haben sich auf einen Entwurf für eine Baurechtsreform verständigt. Künftig sollen neue Wohnungen schneller entstehen – und Schrottimmobilien enteignet werden können."
+  },
+  {
+   "titel": "Zimbra: Kritische Lücke bleibt offen, Nginx-Lücken mit Update geschlossen",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Zimbra-Update-stopft-Nginx-Sicherheitslecks-laesst-kritische-Luecke-offen-11549549.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "In der Zimbra Collaboration Suite klaffen teils kritische Sicherheitslücken. Ein Update schließt zumindest Nginx-Schwachstellen."
+  },
+  {
+   "titel": "Kids-Act-Verhandlungen: Irland will Sperrstunde im Netz einführen",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-04",
+   "link": "https://netzpolitik.org/2026/kids-act-verhandlungen-irland-will-sperrstunde-im-netz-einfuehren",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Nächtliche Sperrstunde: Bleib in deinem Zimmer, geh nicht auf TikTok. (Symbolbild) – Gemeinfrei-ähnlich freigegeben durch unsplash.com: Ivan Baton; Bearbeitung: netzpolitik.org Wer sein Alter nicht nachweisen kann, soll …"
+  },
+  {
+   "titel": "225.000 Personen betroffen: Riesiger Patientendatenklau in Bayern",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/225-000-personen-betroffen-riesiger-patientendatenklau-in-bayern-2612-216023.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Ein Cyberangriff auf das Münchener Sonnen-Gesundheitszentrum betrifft fast eine Viertelmillion Menschen. Medizinische Unterlagen sind abgeflossen. ( Datenleck , Cyberwar )"
+  },
+  {
+   "titel": "SSDs: Chinas YMTC arbeitet am stärksten gegen den Speichermangel",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Speicher-fuer-SSDs-Flash-Hersteller-setzen-erstmals-100-Milliarden-US-Dollar-um-11549565.html",
+   "ausloeser": [
+    "Knappheit"
+   ],
+   "anriss": "Gut für Samsung, SK Hynix & Co., schlecht für Endkunden: Preiserhöhungen sorgen für Rekordumsätze mit NAND-Flash-Speicher."
+  },
+  {
+   "titel": "Ransomware: Großbritannien plant Lösegeldverbot und neue Meldepflichten",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Ransomware-Grossbritannien-plant-Loesegeldverbot-und-neue-Meldepflichten-11549483.html",
+   "ausloeser": [
+    "Regulierung",
+    "Recht",
+    "Sicherheit"
+   ],
+   "anriss": "Großbritannien will Schulen, Krankenhäusern und Betreibern kritischer Infrastruktur Lösegeldzahlungen verbieten. Zudem sind neue Meldepflichten geplant."
+  },
+  {
+   "titel": "heise-Angebot: Nur im Dezember: Das heise security Webinar-Bundle zu „KI & Security“",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Nur-im-Dezember-Das-heise-security-Webinar-Bundle-zu-KI-Security-11547834.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Zwei werbefreie heise security Webinare zeigen, wie KI-Angriffe ablaufen und wie IT-Verteidiger KI effektiv nutzen können. Jetzt zum reduzierten Jahresendpreis."
+  },
+  {
+   "titel": "Facharzttermin in sieben Tagen - was ist geplant?",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/facharzttermine-garantie-plaene-linnemann-100.html",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Gesundheitsminister Linnemann plant eine gesetzliche Garantie für einen dringenden Facharzttermin binnen sieben Tagen. Wie soll das Ganze funktionieren, welche Rolle käme den Hausärzten zu - und ab wann könnte die …"
+  },
+  {
+   "titel": "Passwortmanager selbst hosten: So geht’s einfach und sicher",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/passwortmanager-selbst-hosten-so-gehts-einfach-und-sicher-1776093",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Gerade Passwortdienste, denen wir unsere eigenen Zugangsdaten anvertrauen, sind immer wieder Ziel von Cyberangriffen. Wer seinen Passwortmanager selbst betreibt weiterlesen auf t3n.de"
+  },
+  {
+   "titel": "Deutschland schickt weitere Flugabwehrraketen in die Ukraine",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/iris-t-lieferung-ukraine-100.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "25 Tote, viele Verletzte - und ein Einschlag nahe der deutschen Botschaft in Kiew: Nach massiven russischen Angriffen stellt Deutschland weitere Iris-T-Raketen bereit. Präsident Selenskyj kritisiert ausbleibende …"
+  },
+  {
+   "titel": "Pegasus-Skandal in Polen: Ehemalige Minister für Überwachung verantwortlich",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-04",
+   "link": "https://netzpolitik.org/2026/pegasus-skandal-in-polen-ehemalige-minister-fuer-ueberwachung-verantwortlich",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Hat sich in die USA abgesetzt: Der ehemalige polnische Justizminister Zbigniew Ziobro. – Alle Rechte vorbehalten: newspix Der polnische Premierminister Donald Tusk beschuldigt die rechte Vorgänger-Regierung, ihn mit dem …"
+  },
+  {
+   "titel": "Über IPv6: 21 Jahre alte Linux-Lücke erlaubt Umgehung von Firewall-Regeln",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/ueber-ipv6-21-jahre-alte-linux-luecke-erlaubt-umgehung-von-firewall-regeln-2612-216013.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "In der Netfilter-Komponente des Linux-Kernels klafft seit 2006 ein gefährlicher Bug. Speziell gestaltete IPv6-Pakete können damit Firewalls überlisten. ( Sicherheitslücke , Ubuntu )"
+  },
+  {
+   "titel": "Angriffe auf Acronis Backup für cPanel/WHM und Plesk",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Angriffe-auf-Acronis-Backup-fuer-cPanel-WHM-und-Plesk-11549272.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Acronis und die CISA warnen vor beobachteten Angriffen auf eine Sicherheitslücke in Acronis Backup für cPanel & WHM und Plesk."
+  },
+  {
+   "titel": "Pflege, Kinderbetreuung, Intimität: Warum China seinen Robotern jetzt Regeln für Gefühle verpasst",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/pflege-kinderbetreuung-intimitaet-warum-china-seinen-robotern-jetzt-regeln-fuer-gefuehle-verpasst-1776930",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Menschenähnliche Roboter dringen in immer mehr Alltagsbereiche in China vor. Peking sieht darin eine Gefahr. Die Regierung will den Roboterfirmen nun neue Richtlinien vorgeben. weiterlesen auf t3n.de"
+  },
+  {
+   "titel": "Einspeisevergütung: Was der Förder-Erhalt für private Photovoltaik bedeutet",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.spiegel.de/wirtschaft/einspeiseverguetung-was-der-foerder-erhalt-fuer-private-photovoltaik-bedeutet-a-4e870891-8630-498f-98f0-4c33d0f019b1",
+   "ausloeser": [
+    "Geld"
+   ],
+   "anriss": "Erst sollte die Einspeisevergütung für private Photovoltaikanlagen wegfallen, nun bleibt sie vorerst doch. Ein Solarhändler erklärt, wie Verbraucher mit solchen Wendungen klarkommen."
+  },
+  {
+   "titel": "Nach 60-jähriger Praxis: Russland meldet Militärsatelliten nicht mehr an UN",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Nach-60-jaehriger-Praxis-Russland-meldet-Militaersatelliten-nicht-mehr-an-UN-11549122.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Russland hat aufgehört, den Vereinten Nationen gestartete Militärsatelliten zu melden. Dazu ist es nicht einmal im Kalten Krieg gekommen, warnt ein Experte."
+  },
+  {
+   "titel": "Retouren im Onlinehandel: Warum die virtuelle Anprobe jetzt wichtiger wird",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/retouren-im-onlinehandel-warum-die-virtuelle-anprobe-jetzt-wichtiger-wird-1774317",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Weniger ist mehr: Händler versuchen, die Zahl der Retouren zu senken, auch weil der Gesetzgeber Druck macht. Doch die Verbraucher tun sich schwer, von liebgewon weiterlesen auf t3n.de"
+  },
+  {
+   "titel": "Nvidia: Ransomware-Gang will Geschäftsgeheimnisse abgezogen haben",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Ransomware-Bande-behauptet-Datenklau-bei-Nvidia-11548968.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Die Cybergang INC Ransom behauptet auf ihrer Leaksite im Darknet, große Mengen an vertraulichen Daten bei Nvidia kopiert zu haben."
+  },
+  {
+   "titel": "Heimnetz: Speicherkrise macht Fritzboxen noch teurer",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/heimnetz-speicherkrise-macht-fritzboxen-noch-teurer-2612-216003.html",
+   "ausloeser": [
+    "Geld"
+   ],
+   "anriss": "Sieben Fritzboxen und weitere Geräte erhalten höhere Preisempfehlungen. Fritz verweist auf teuren Arbeitsspeicher. ( Fritzbox , Netzwerk )"
+  },
+  {
+   "titel": "Anzeige: Mit der E-Rechnung Effizienz gewinnen",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/anzeige-mit-der-e-rechnung-effizienz-gewinnen-2612-215997.html",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "E-Rechnung? Klingt erst einmal nach Pflicht und kompliziert. Tatsächlich punktet sie mit Effizienz, wenn man etwa mit DATEV Unternehmen online E-Rechnungen verarbeitet und in die eigenen Prozesse integriert. Ihre …"
+  },
+  {
+   "titel": "Bankenverband warnt: KI macht Online-Betrüger schneller und gefährlicher",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/bankenverband-warnt-ki-macht-online-betrueger-schneller-und-gefaehrlicher-1776903",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Mehr als ein Drittel der Befragten hatte in den vergangenen ein bis zwei Jahren mit Online-Betrug zu tun. Der Bankenverband warnt vor einer neuen Dynamik durch KI – was das für Verbraucher bedeutet. weiterlesen auf …"
+  },
+  {
+   "titel": "heise-Angebot: iX-Workshop: Effizienter programmieren mit Claude Code",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/iX-Workshop-Claude-Code-in-der-Praxis-effizienter-entwickeln-mit-KI-Agenten-11533414.html",
+   "ausloeser": [
+    "Umbruch"
+   ],
+   "anriss": "Erfahren Sie, wie Sie Ihre Entwicklungsaufgaben mit Claude Code autonom bearbeiten lassen und Ihre Workflows mit KI-Agenten spürbar beschleunigen können."
+  },
+  {
+   "titel": "You Can See Everything: Dokumentarfilm über Elizabeth Holmes zeigt, wie leicht wir uns täuschen lassen",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/you-can-see-everything-dokumentarfilm-ueber-elizabeth-holmes-zeigt-wie-leicht-wir-uns-taeuschen-lassen-1776810",
+   "ausloeser": [
+    "Recht"
+   ],
+   "anriss": "Die Dokumentation You can see everything ist jetzt in den Kinos in Deutschland. Der Fall über die verurteilte Startup-Gründerin Elizabeth Holmes wird nicht zum weiterlesen auf t3n.de"
+  },
+  {
+   "titel": "Bankenverband warnt: KI macht Betrüger schneller",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Bankenverband-warnt-KI-macht-Betrueger-schneller-11548782.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Laut einer Umfrage des Bundesverbands deutscher Banken war mehr als ein Drittel der Deutschen schon mit Online-Betrug konfrontiert. KI beschleunige Angriffe."
+  },
+  {
+   "titel": "Katherina Reiche: Streit um EEG – Union stellt eben erst gefundenen Kompromiss infrage",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-03",
+   "link": "https://www.spiegel.de/wirtschaft/soziales/streit-ueber-eeg-und-netzpaket-energie-chaostage-in-der-union-a-e612175e-f632-4634-a9b6-60ddb4c6dc4f",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Das Energie-Gesetzespaket der schwarz-roten Koalition droht auf den letzten Metern zu scheitern: Die Union stellt den eben erst gefundenen Kompromiss mit der SPD infrage. Einige wollen gleich alles zurückdrehen."
+  },
+  {
+   "titel": "KI-Rechenzentren in Deutschland: Greenpeace-Liste schreckt Betreiber auf",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/KI-Rechenzentren-in-Deutschland-Greenpeace-Liste-schreckt-Betreiber-auf-11548495.html",
+   "ausloeser": [
+    "Knappheit"
+   ],
+   "anriss": "Greenpeace bewertet 22 von 33 Projekten für KI-Rechenzentren als „mangelhaft“ oder „untragbar“. Branchenverbände halten dagegen, fordern aber auch Transparenz."
+  },
+  {
+   "titel": "ZVEI-Studie: Elektroindustrie braucht bis 2035 deutlich mehr Rohstoffe",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/ZVEI-Studie-Elektroindustrie-braucht-bis-2035-deutlich-mehr-Rohstoffe-11548407.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Die Elektrifizierung wird den Rohstoffbedarf der deutschen Elektro- und Digitalindustrie bis 2035 deutlich ansteigen lassen. Der ZVEI warnt vor Engpässen."
+  },
+  {
+   "titel": "Von Kindeswohlgefährdung bis Gefahrenlagen: KI darf in Bayern jetzt entscheiden",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Bayern-erlaubt-KI-auch-fuer-Entscheidungen-wie-Kindeswohlgefaehrdung-11531630.html",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "In Bayern darf KI künftig auch Entscheidungen in der Verwaltung treffen, bei denen es keine eindeutige Antwort gibt. Der Landtag hat das Gesetz verabschiedet."
+  },
+  {
+   "titel": "Medizinischer Dienst kritisiert fragwürdiges Geschäft mit IGeL-Leistungen",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-03",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/umstrittene-igel-leistungen-gesundheit-100.html",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Das Geschäft mit Selbstzahlerleistungen in Arztpraxen boomt. Gesetzlich Versicherte geben jährlich Milliarden Euro für IGeL-Leistungen aus. Doch viele sind mehr als fragwürdig, so der Medizinische Dienst. Von Andre …"
+  },
+  {
+   "titel": "Strompreise: Fast ein Euro pro Kilowattstunde – Strom so teuer wie fast noch nie",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-03",
+   "link": "https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie-a-b09beb3d-7f8e-40a2-a8ec-609def0b220e",
+   "ausloeser": [
+    "Geld"
+   ],
+   "anriss": "An diesem Donnerstag um 16.45 Uhr kostet eine Kilowattstunde Strom im Großhandel rund 99,4 Cent. Teurer war sie bisher nur bei technischen Störungen. Ein Grund dafür ist die deutsche Energiepolitik."
+  },
+  {
+   "titel": "Regierung plant \"Sieben-Tage-Garantie\" für Facharzttermine",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-03",
+   "link": "https://www.tagesschau.de/inland/gesundheitsministerium-facharzt-termin-garantie-100.html",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Gesetzlich Versicherte sollen künftig schneller dringende Facharzttermine bekommen. Eine geplante \"Sieben-Tage-Garantie\" des Gesundheitsministeriums soll das ermöglichen. Bis die bundesweit kommt, dürfte es jedoch …"
+  },
+  {
+   "titel": "Fritzboxen und Repeater werden ab Januar teurer",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Fritzboxen-und-Repeater-werden-ab-Januar-teurer-11547896.html",
+   "ausloeser": [
+    "Geld"
+   ],
+   "anriss": "Die Preisempfehlungen zahlreicher Fritz-Produkte steigen. Der Hersteller begründet das mit Speicherpreisen."
+  },
+  {
+   "titel": "\"Im Interesse der Wirtschaft\": Bundesregierung will Länder beim Datenschutz entmachten",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-03",
+   "link": "https://netzpolitik.org/2026/im-interesse-der-wirtschaft-bundesregierung-will-laender-beim-datenschutz-entmachten",
+   "ausloeser": [
+    "Umbruch"
+   ],
+   "anriss": "Die Pläne für die Datenschutzaufsicht stammen von Innenminister Alexander Dobrindt. – Alle Rechte vorbehalten: dts Nachrichtenagentur Wir veröffentlichen das Eckpunktepapier der Bundesregierung zur Reform der …"
+  },
+  {
+   "titel": "KI-Agenten: Warum KI-Agenten draußen bleiben müssen",
+   "quelle": "Zeit Digital",
+   "datum": "2026-12-03",
+   "link": "https://www.zeit.de/digital/2026-12/ki-agenten-banken-haendler-black-friday-digitalpodcast",
+   "ausloeser": [
+    "Umbruch"
+   ],
+   "anriss": "Banken und Händler setzen KI-Agenten Grenzen. Was sie damit schützen wollen – und warum die KI-Branche auch beim Black Friday eine Rolle spielt. Der Digitalpodcast"
+  },
+  {
+   "titel": "AWS Continuum prüft Softwarepakete und erfasst KI-Agenten",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/AWS-Continuum-prueft-Softwarepakete-und-erfasst-KI-Agenten-11548121.html",
+   "ausloeser": [
+    "Umbruch"
+   ],
+   "anriss": "Lieferkette, eigener Code und KI-Agenten: AWS erweitert seinen Sicherheitsdienst Continuum und stellt mit Project C2 ein Werkzeug zur Fehlersuche vor."
+  },
+  {
+   "titel": "JetBrains TeamCity: Angreifer können durch Lücke Builds manipulieren",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/JetBrains-TeamCity-Angreifer-koennen-durch-Luecke-Builds-manipulieren-11547802.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "JetBrains warnt vor einer Lücke in TeamCity On-Premises. Angreifer aus dem Netz können Build-Bots imitieren und etwa Secrets abgreifen."
+  },
+  {
+   "titel": "„Ältere Versionen“: Auch Telegram-Chef warnte vor iOS-Malware",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Aeltere-Versionen-Auch-Telegram-Chef-warnte-vor-iOS-Malware-11547732.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "WhatsApp-Boss Kunal Shah warnt vor einer schwerwiegenden iOS-Lücke, Telegram-Chef Pavel Durov auch. Beide nennen wenig Details."
+  },
+  {
+   "titel": "Tiefster Stand seit über zwei Jahren: Bitcoin fällt in Stunden um 10 Prozent",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Unter-53-000-Dollar-Sorge-um-Verschluesselung-drueckt-Bitcoin-auf-Zweijahrestief-11547671.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Nach einer NSA-Warnung und vagen Andeutungen im Netz ist der Bitcoin-Kurs am Donnerstag abgesackt. Aktuell steht er bei rund 53.000 US-Dollar."
+  },
+  {
+   "titel": "Meta: EU-Kommission droht Meta mit Strafe wegen betrügerischer Werbung",
+   "quelle": "Zeit Digital",
+   "datum": "2026-12-03",
+   "link": "https://www.zeit.de/digital/2026-12/meta-eu-kommission-facebook-instagram-werbung-gxe",
+   "ausloeser": [
+    "Recht"
+   ],
+   "anriss": "Der Facebook-Mutterkonzern Meta tut nach Ansicht der EU-Kommission nicht genug gegen betrügerische Anzeigen. Falls sich das nicht ändert, droht dem Konzern ein Bußgeld."
+  },
+  {
+   "titel": "Fritz: KI liefert 5000 Funde in FritzOS",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Fritz-KI-liefert-5000-Funde-in-FritzOS-11547647.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Fritz setzt in der Entwicklung KI zur Schwachstellensuche ein. 5000 Funde gab es schon, nicht alle sind Sicherheitslücken."
+  },
+  {
+   "titel": "AWS erweitert Tools für agentische Entwicklung: Kiro Crew, Project C2, Amplify",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/AWS-erweitert-Tools-fuer-agentische-Entwicklung-Kiro-Crew-Project-C2-Amplify-11547276.html",
+   "ausloeser": [
+    "Umbruch"
+   ],
+   "anriss": "Geteilte Agenten-Crews, Fehlersuche per Beweisverfahren und ein neues Amplify: Mit drei Werkzeugen zielt AWS auf Entwickler, die mit KI-Agenten arbeiten."
+  },
+  {
+   "titel": "Böllern - Kulturgut oder Stress für Mensch und Umwelt?",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-03",
+   "link": "https://www.tagesschau.de/inland/boellerverbot-diskussion-100.html",
+   "ausloeser": [
+    "Recht"
+   ],
+   "anriss": "Die Innenminister der Länder tagen in Hamburg - und beraten auch über die Frage, ob die private Böllerei zu Silvester verboten werden sollte. Seit Jahren fordern breite gesellschaftliche Bündnisse ein Ende der …"
+  },
+  {
+   "titel": "Datenschutz: Landesbeauftragte kritisieren Bundesregierung scharf",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Datenschutz-Landesbeauftragte-kritisieren-Bundesregierung-scharf-11547350.html",
+   "ausloeser": [
+    "Umbruch"
+   ],
+   "anriss": "Digitalwirtschaft und Bundesbeauftragter begrüßen die Eckpunkte des Kabinetts zur Reform der Datenschutzaufsicht – die Landesbeauftragten sind sauer."
+  },
+  {
+   "titel": "Post-Quanten-Kryptografie: NSA und BSI drängen zum Umstieg",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html",
+   "ausloeser": [
+    "Sicherheit",
+    "Knappheit"
+   ],
+   "anriss": "Eine Warnung der NSA löst erneute Befürchtungen um wichtige kryptografische Verfahren aus. Mangels Details sind konkrete Risiken allerdings unklar."
+  },
+  {
+   "titel": "Kommunen im Visier von Cyberattacken – Lage bleibt angespannt",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Cyberangriffe-auf-Kommunen-Wie-Staedte-ihre-IT-schuetzen-11547314.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Cyberangriffe auf Parteien und Hochschulen machten Schlagzeilen. Aber auch kommunale Verwaltungen werden Opfer von IT-Attacken: Wie sind sie gewappnet?"
+  },
+  {
+   "titel": "heise-Angebot: iX-Workshop: IT-Umgebungen mit Microsoft Defender XDR vor Angriffen schützen",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/iX-Workshop-IT-Umgebungen-mit-Microsoft-Defender-XDR-vor-Angriffen-schuetzen-11533410.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "XDR ist ein unverzichtbarer Bestandteil moderner Sicherheitsstrategien ‒ Prävention, Erkennung und Abwehr von Cyberangriffen mit Microsoft Defender XDR."
+  },
+  {
+   "titel": "Synology stopft Lücken in Central Management System und Secure SignIn",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Synology-stopft-Luecken-in-Central-Management-System-und-Secure-SignIn-11547178.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Synology weist auf Updates hin, die teils kritische Sicherheitslücken in Central Management System und Secure SignIn Service schließen."
+  },
+  {
+   "titel": "Internetsicherheit: NSA warnt vor »erheblicher Bedrohung für Kryptografie-Systeme«",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-12-03",
+   "link": "https://www.spiegel.de/netzwelt/web/internetsicherheit-nsa-warnt-vor-erheblicher-bedrohung-fuer-kryptografie-systeme-a-d977eb3a-bd92-40c1-9cd6-2ae5662a3179",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Mehrere US-Behörden, die sich mit Cybersicherheit beschäftigen, rufen dazu auf, zeitnah auf sogenannte Post-Quanten-Verschlüsselung umzusteigen. Techfirmen wie Apple, Google, OpenAI und Anthropic unterstützen den Appell."
+  },
+  {
+   "titel": "Merkel warnt vor Wahl von AfD-Politiker Siegmund",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-03",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/merkel-sachsen-anhalt-100.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Es wäre ein \"Einschnitt\": Ex-Kanzlerin Merkel hat eindringlich davor gewarnt, dem AfD-Politiker Siegmund in Sachsen-Anhalt bei der Ministerpräsidentenwahl zum Sieg zu verhelfen - auch ihre eigene Partei."
+  },
+  {
+   "titel": "15,6 Millionen Tonnen Altbatterien – wo bleiben sie?",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Wo-sind-Millionen-Tonnen-Batterien-UN-sehen-Risiken-und-Potenzial-11547075.html",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Weltweit fielen 2024 rund 15,6 Millionen Tonnen Altbatterien an, doch nur ein Teil wurde nachweislich korrekt entsorgt. Der Verbleib des Rests ist unklar."
+  },
+  {
+   "titel": "Dobrindt sieht „Schattenfront“ mitten durch Deutschland und Europa",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Dobrindt-Staatliche-Akteure-hinter-Angriffen-auf-Supermaerkte-moeglich-11547067.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Angriffe auf Kühlanlagen trafen Supermärkte europaweit. Dobrindt ordnet sie in die Bedrohungslage ein – und warnt vor einer neuen Dimension."
+  },
+  {
+   "titel": "Donnerstag: Nvidia-Blamage im US-Parlament, Googles neue Echtzeit-Audiomodelle",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Donnerstag-Nvidia-Blamage-im-US-Parlament-Googles-neue-Echtzeit-Audiomodelle-11547057.html",
+   "ausloeser": [
+    "Recht"
+   ],
+   "anriss": "Jensen Huang ohne Antworten + Gemini 4 Live antwortet schneller + Deezer ändert Musikstreaming-Tantiemensystem + Nudifier-Verbot ohne Kontrolle + #heiseshow"
+  },
+  {
+   "titel": "Nudifier-Verbot startet – Kontrolle in vielen EU-Staaten fehlt",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/EU-Verbot-von-KI-Nacktbild-Apps-greift-nur-lueckenhaft-11546809.html",
+   "ausloeser": [
+    "Recht",
+    "Knappheit"
+   ],
+   "anriss": "Apps zum digitalen Entkleiden sind nun EU-weit untersagt. Trotz hoher Strafandrohungen mangelt es vielen Mitgliedstaaten noch an Kontrollinstanzen."
+  },
+  {
+   "titel": "CSA-Verordnung: Leak enthüllt Pläne des EU-Rats vor Trilog",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/Chatkontrolle-EU-Ratspraesidentschaft-will-Massenueberwachung-noch-ausweiten-11546831.html",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Kurz vor dem entscheidenden Trilog will der EU-Rat sein Mandat festzurren. Ein Leak zeigt Brisantes. Aktivisten fordern Widerstand von Justizministerin Hubig."
+  },
+  {
+   "titel": "Chatkontrolle-Verhandlungen: Zivilgesellschaft warnt vor Ausweitung der Überwachung",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-02",
+   "link": "https://netzpolitik.org/2026/chatkontrolle-verhandlungen-zivilgesellschaft-warnt-vor-ausweitung-der-ueberwachung",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Die Mitgliedstaaten der EU wollen bei der freiwilligen Chatkontrolle anlasslos überwachen. – Gemeinfrei-ähnlich freigegeben durch unsplash.com: Volodymyr Hryshchenko Am 8. Dezember sollen die Verhandlungen zur …"
+  },
+  {
+   "titel": "Umtauschfrist für Führerscheine, Batteriepass, Euro 7: Diese Fristen gelten 2027",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/HU-Plakette-Fuehrerschein-Euro-7-Das-aendert-sich-2027-fuer-Autofahrer-11546398.html",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Umtauschfrist für Führerscheine, Batteriepass für neue Akkus, Euro 7 für alle Neuwagen: 2027 bringt Autofahrern gleich mehrere Stichtage."
+  },
+  {
+   "titel": "ChatGPT: Persönliche KI-Agenten starten in Deutschland",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/ChatGPT-Persoenliche-KI-Agenten-starten-in-Deutschland-11545939.html",
+   "ausloeser": [
+    "Regulierung",
+    "Umbruch"
+   ],
+   "anriss": "OpenAI bringt seine persönlichen KI-Agenten nach Europa. Anders als ChatGPT sollen sie längerfristig Aufgaben verfolgen und proaktiv handeln."
+  },
+  {
+   "titel": "Verpackungsverordnung: EU entbindet kleine Versandhändler von Vertreter-Pflicht",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/Verpackungsverordnung-EU-entbindet-kleine-Versandhaendler-von-Vertreter-Pflicht-11546477.html",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Die Verhandler von Europäischem Parlament und Rat haben sich auf eine Änderung am Verpackungsregime geeinigt. Vor allem kleine Händler profitieren."
+  },
+  {
+   "titel": "Werben, Tricksen, Abkassieren: Fünf Gründe, warum der Digital Fairness Act ein Schluffi-Gesetz ist",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-02",
+   "link": "https://netzpolitik.org/2026/werben-tricksen-abkassieren-fuenf-gruende-warum-der-digital-fairness-act-ein-schluffi-gesetz-ist",
+   "ausloeser": [
+    "Regulierung",
+    "Geld"
+   ],
+   "anriss": "Nichts gegen Faultiere. Anders als Verbraucherschutz-Gesetze können die sich ruhig hängen lassen. – Alle Rechte vorbehalten: IMAGO / Steffen Schellhorn; Bearbeitung: netzpolitik.org Suchtfördernde Mechanismen, …"
+  },
+  {
+   "titel": "Widerstand gegen intransparentes KI-Rechenzentrum regt sich",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-02",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/widerstand-gegen-ki-rechenzentrum-100.html",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Deutschlandweit sind KI-Rechenzentren in Planung, so auch in Wenzenbach nahe Regensburg. Doch welche Auswirkungen das auf die Umwelt hat, bleibt meist geheim - trotz gesetzlicher Pflicht. Von Moritz Matzner."
+  },
+  {
+   "titel": "Nudifier-Verbot: Wie die EU sexualisierte Deepfakes eindämmen will",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-02",
+   "link": "https://netzpolitik.org/2026/nudifier-verbot-wie-die-eu-sexualisierte-deepfakes-eindaemmen-will",
+   "ausloeser": [
+    "Recht"
+   ],
+   "anriss": "Fast jedes beliebige Porträt aus dem Internet kann zur Vorlage für ein sexualisiertes Deepfake werden. – Gemeinfrei-ähnlich freigegeben durch unsplash.com: Gregor Komarov Software, die Menschen mit ein paar Klicks nackt …"
+  },
+  {
+   "titel": "heise-Angebot: iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrieren",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11533404.html",
+   "ausloeser": [
+    "Umbruch"
+   ],
+   "anriss": "Üben Sie direkt am Code, wie Sie aus spezialisierten KI-Agenten ein eigenes Multiagentensystem aufbauen, das komplexe Aufgaben automatisiert erledigen kann."
+  },
+  {
+   "titel": "OpenAI vs. Apple: Gegenklage eingereicht, Vorwürfe gegen Apple-Mitarbeiter",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/OpenAI-vs-Apple-Gegenklage-eingereicht-Vorwuerfe-gegen-Apple-Mitarbeiter-11544534.html",
+   "ausloeser": [
+    "Recht"
+   ],
+   "anriss": "Apple zufolge hat OpenAI Mitarbeiter abgeworben, von denen einige Geheiminfos mitgenommen haben sollen. Doch angeblich lief das auch umgekehrt, so OpenAI."
+  },
+  {
+   "titel": "Nach Cyberangriff: Ausfälle und Abschaltungen bei Ionos",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/Cyberangriff-auf-Ionos-Cloud-VPS-und-andere-Dienste-gestoert-11546123.html",
+   "ausloeser": [
+    "Sicherheit",
+    "Umbruch"
+   ],
+   "anriss": "Bereits seit der letzten Woche mehrten sich Hinweise auf Störungen und mögliche Sicherheitsvorfälle. Nun ist klar: Es gab einen Angriff auf die Public Cloud."
+  },
+  {
+   "titel": "„USB2SHELL“: Manipulierter USB-Stick führt zu Root-Rechten in Linux",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/USB2SHELL-Manipulierter-USB-Stick-fuehrt-zu-Root-Rechten-in-Linux-11545801.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Eine Sicherheitslücke im Linux-Kernel können Angreifer mit manipulierter USB-Hardware missbrauchen, um Root-Rechte zu erlangen."
+  },
+  {
+   "titel": "Kabinett billigt \"Gebäudetyp E\" - Bauen soll wieder billiger werden",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-02",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/kabinett-gebaeudetyp-e-100.html",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Wohnraum in Deutschland ist knapp und teuer. \"Gebäudetyp E\" soll das nun richten und Bauen wieder günstiger und rentabler machen. Das Bundeskabinett hat heute einen entsprechenden Gesetzentwurf auf den Weg gebracht."
+  },
+  {
+   "titel": "Deepfakes: EU-Verbot von sexualisierten Deepfakes tritt in Kraft",
+   "quelle": "Zeit Digital",
+   "datum": "2026-12-02",
+   "link": "https://www.zeit.de/digital/2026-12/deepfakes-internet-kuenstliche-intelligenz-eu-verbot-gxe",
+   "ausloeser": [
+    "Regulierung",
+    "Recht"
+   ],
+   "anriss": "KI-Anwendungen müssen Funktionen sperren, mit denen sich sexualisierte Deepfakes erstellen lassen. Deutschland will auch das Erstellen der Videos unter Strafe stellen."
+  },
+  {
+   "titel": "Innenminister Dobrindt rechnet nicht mit generellem Böllerverbot",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-02",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/innenminister-dobrindt-boellerverbot-100.html",
+   "ausloeser": [
+    "Recht",
+    "Sicherheit"
+   ],
+   "anriss": "\"Böller-Tourismus\" und Angriffe auf Rettungskräfte: Innenminister Dobrindt spricht von einer unerträglichen Situation zu Silvester - insbesondere in Berlin. Ein generelles Böllerverbot werde es aber wohl nicht geben."
+  },
+  {
+   "titel": "Was der Produktionsstopp bei Ford für Köln und die Region bedeutet",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-01",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "In Köln endet ein Stück Industriegeschichte: Ab 2028 will Ford dort keine Autos mehr produzieren. Etwa 2.300 Stellen fallen weg. Ein Schlag für die Belegschaft - und ein Problem für die ganze Stadt. Von Katharina …"
+  },
+  {
+   "titel": "Regierungskreise: Koalition wohl einig bei Frührente",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-01",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Die Koalition scheint sich bei der abschlagsfreien Frührente nach 45 Beitragsjahren einig zu sein. Sie soll bleiben. Doch langjährig Versicherte sollen ab 2047 nur noch ein Jahr früher in Rente gehen können."
+  },
+  {
+   "titel": "Lufthansa und Flugbegleitergewerkschaft UFO erzielen Tarifeinigung",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-01",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-tarifeinigung-102.html",
+   "ausloeser": [
+    "Umbruch"
+   ],
+   "anriss": "Mehrfach hatten Flugbegleiter gestreikt - nun konnten sie sich mit der Lufthansa einigen: Die Gewerkschaft UFO verkündete ein Ende des Tarifkonflikts. Das Kabinenpersonal soll mehr Lohn und mehr Schutz bekommen."
+  },
+  {
+   "titel": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-01",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html",
+   "ausloeser": [
+    "Recht"
+   ],
+   "anriss": "In der Schweiz ist eine Mehrheit für ein Verbot lauter Böller. Auch in Deutschland wird immer wieder über ein Böllerverbot diskutiert. Die Innenminister der Bundesländer konnten sich bislang aber nicht einigen. Nun …"
+  },
+  {
+   "titel": "Krankenkassen erneuern Klagen im Streit um Grundsicherung",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-01",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/krankenkasse-klagen-bund-100.html",
+   "ausloeser": [
+    "Regulierung",
+    "Recht"
+   ],
+   "anriss": "Wer soll die Gesundheitsversorgung von Grundsicherungsempfängern bezahlen? Die gesetzlichen Krankenkassen sagen: der Staat - und zwar komplett. Dafür ziehen sie nun zum zweiten Mal vor Gericht."
+  },
+  {
+   "titel": "Innenstadt von Trier: Stundenlange Gefährdungslage - Gesuchter festgenommen",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-11-30",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-102.html",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Die Gefahr in der Trierer Innenstadt ist vorüber: Nachdem über mehrere Stunden vor einer Bedrohung gewarnt wurde, hat die Polizei den Gesuchten nun festgenommen. Es handelt sich um einen 22-jährigen Studenten aus …"
+  },
+  {
+   "titel": "Warum der Bund für Corona-Impfschäden haftet",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-11-30",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/bgh-impfschaeden-haftung-100.html",
+   "ausloeser": [
+    "Recht"
+   ],
+   "anriss": "Vor rund einem Jahr entschied der Bundesgerichtshof: Wenn Ärzte während der Pandemie Fehler bei der Corona-Impfung gemacht haben, haftet der Staat. Doch wer genau? Der Bund oder die Länder? Darüber hat der BGH nun …"
+  },
+  {
+   "titel": "Nebenkostenabrechnung, Bahnfahren, Weihnachten - Das ändert sich im Dezember!",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-11-30",
+   "link": "https://www.mdr.de/ratgeber/neu-ab/vermieter-geschenke-heizung,aenderungen-dezember-100.html",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Für viele gilt: Die Nebenkostenabrechnung für 2025 muss bis zum 31. Dezember zugestellt sein. Damit Weihnachtspost pünktlich ankommt, sollten Fristen beachtet werden. Bei der DB gilt ab 13. Dezember ein neuer Fahrplan."
+  },
+  {
+   "titel": "Staatliche Werbung: Transparenz am unteren Limit",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-11-27",
+   "link": "https://netzpolitik.org/2026/staatliche-werbung-transparenz-am-unteren-limit",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Immer wieder schalten staatliche Stellen Werbung in Zeitungen und anderen Medien, wie hier die Bundesregierung in der Bild-Zeitung. Durch ein EU-Gesetz kann man jetzt recherchieren, wie viel Geld an wen fließt. – Alle …"
+  },
+  {
+   "titel": "Vodafone-Klausel unwirksam – 121.000 Kunden fordern Geld zurück",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-11-27",
+   "link": "https://www.spiegel.de/netzwelt/vodafone-klausel-unwirksam-121-000-kunden-fordern-geld-zurueck-a-055809e6-cc04-4e85-9e74-8dbc3f41882e",
+   "ausloeser": [
+    "Recht"
+   ],
+   "anriss": "Vodafone hat 2023 die Preise für zahlreiche Festnetzverträge erhöht. Ein Urteil zu einer AGB-Klausel gibt den Kunden nun eine neue Handhabe dagegen."
+  },
+  {
+   "titel": "SAP wird Opfer von Hackerangriff",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-11-26",
+   "link": "https://www.spiegel.de/netzwelt/sap-wird-opfer-von-hackerangriff-a-6648b5ce-5d74-48dc-86ea-9469705bb91d",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Die Serie spektakulärer Hackerangriffe reißt nicht ab: Nach SPIEGEL-Informationen kämpft nun der Softwarehersteller SAP mit einem Vorfall. Womöglich haben die Täter sich von KI-Systemen helfen lassen."
+  },
+  {
+   "titel": "Deichmann: Hacker erbeuten Kundendaten im Onlineshop",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-11-25",
+   "link": "https://www.spiegel.de/netzwelt/web/hacker-erbeuten-kundendaten-im-onlineshop-von-deichmann-a-99004b5b-1694-488f-8a55-1e30778dce82",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Der Schuhhändler Deichmann ist Ziel eines Hackerangriffs geworden. Die Angreifer erlangten Zugriff auf persönliche Daten von Kunden. Betroffene will das Unternehmen per Mail informieren."
+  },
+  {
+   "titel": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html"
+  },
+  {
+   "titel": "Ben Buchanan: »Wenn ein Mensch befiehlt, eine Biowaffe zu bauen, wollen wir, dass die Maschine sich weigert«",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.spiegel.de/wirtschaft/ben-buchanan-wenn-ein-mensch-befiehlt-eine-biowaffe-zu-bauen-wollen-wir-dass-die-maschine-sich-weigert-a-bcae5d0d-8de3-4825-a096-22fd9b11b9b7"
+  },
+  {
+   "titel": "Vögel beobachten vom Sofa: Die besten Futterhäuser & Nistkästen mit Kamera",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/bestenlisten/testsieger/voegel-beobachten-vom-sofa-die-besten-futterhaeuser-und-nistkaesten-mit-kamera/1zfv3b1"
+  },
+  {
+   "titel": "Wirtschaft vor acht vom 04.12.2026",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/video/video-1695394.html"
+  },
+  {
+   "titel": "Davos: Weltwirtschaftsforum wählt Christine Lagarde zur neuen Präsidentin",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.spiegel.de/wirtschaft/weltwirtschaftsforum-waehlt-christine-lagarde-zur-neuen-praesidentin-a-b92c84e3-7d50-4856-86d9-e902f1838768"
+  },
+  {
+   "titel": "Anzeige: Drehbarer Heizlüfter mit Fernbedienung zum Tiefstpreis bei Amazon",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/anzeige-drehbarer-heizluefter-mit-fernbedienung-zum-tiefstpreis-bei-amazon-2612-216039.html"
+  },
+  {
+   "titel": "Anzeige: Microsoft 365 Copilot sicher integrieren und administrieren",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/anzeige-microsoft-365-copilot-sicher-integrieren-und-administrieren-2612-215887.html"
+  },
+  {
+   "titel": "Anzeige: Starthilfe-Powerbank mit Kompressor reduziert bei Amazon",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/anzeige-starthilfe-powerbank-mit-kompressor-reduziert-bei-amazon-2612-216036.html"
+  },
+  {
+   "titel": "25 Jahre PiSA-Studie: Das Auf und Ab bei Deutschlands Bildung",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html"
+  },
+  {
+   "titel": "Marktbericht: Anleger wagen sich wieder vor",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html"
+  },
+  {
+   "titel": "Quantensichere Kryptografie: Projekte beschleunigen Umstieg",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html"
+  },
+  {
+   "titel": "(g+) KI: Die \"Intelligenzexplosion\" muss eingedämmt werden",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/ki-die-intelligenzexplosion-muss-eingedaemmt-werden-2612-216026.html"
+  },
+  {
+   "titel": "Ausfall bei Handyticket.de dauert an: Nun sollen PDFs verschickt werden",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Ausfall-bei-Handyticket-de-dauert-an-Nun-sollen-PDFs-verschickt-werden-11549653.html"
+  },
+  {
+   "titel": "Anzeige: ANC-Kopfhörer nie günstiger - Legendärer Sony WH-1000XM4 als neues C-Modell",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/anzeige-anc-kopfhoerer-nie-guenstiger-legendaerer-sony-wh-1000xm4-als-neues-c-modell-2612-216038.html"
+  },
+  {
+   "titel": "Autonomes Taxi: Cybercab-Start und Musks Wette mit MKBHD",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/autonomes-taxi-cybercab-start-und-musks-wette-mit-mkbhd-2612-216025.html"
+  },
+  {
+   "titel": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html"
+  },
+  {
+   "titel": "iPhone Duo: 400.000 optimierte Apps – kommt jetzt Bewegung rein?",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/iPhone-Duo-400-000-optimierte-Apps-kommt-jetzt-Bewegung-rein-11550120.html"
+  },
+  {
+   "titel": "Mitmach-Aktion: Ersetzt KI eure Arbeit?",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/mitmach-aktion-ersetzt-ki-eure-arbeit-2612-215988.html"
+  },
+  {
+   "titel": "Wie findet man das beste lokale KI-Modell? | c't 3003",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html"
+  },
+  {
+   "titel": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html"
+  },
+  {
+   "titel": "Nvidia-Skandal: Trump gibt Huang nur noch bedingt Rückendeckung",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/nvidia-skandal-trump-gibt-huang-nur-noch-bedingt-rueckendeckung-2612-216024.html"
+  },
+  {
+   "titel": "EU Kids Act: Irischer Kompromiss plant nächtliche Sperre für Jugendliche",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/EU-Kids-Act-Irischer-Kompromiss-plant-naechtliche-Sperre-fuer-Jugendliche-11550128.html"
+  },
+  {
+   "titel": "Ultranet: Deutschlands erste große Gleichstromtrasse geht in Betrieb",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/ultranet-deutschlands-erste-grosse-gleichstromtrasse-geht-in-betrieb-2612-216032.html"
+  },
+  {
+   "titel": "Anzeige: Revell F-14A Tomcat aus 2.687 Klemmbausteinen zum Black-Friday-Preis",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/anzeige-revell-f-14a-tomcat-aus-2-687-klemmbausteinen-zum-black-friday-preis-2612-216034.html"
+  },
+  {
+   "titel": "Microsoft: Directstorage 1.4 soll PC-Spiele schrumpfen lassen",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/microsoft-directstorage-1-4-soll-pc-spiele-schrumpfen-lassen-2612-216019.html"
+  },
+  {
+   "titel": "Stumme Sätze als KI-Text: Wie ein kleiner Adapter Hirndaten in das Sprachmodell Qwen leitet",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/hirndaten-sprachmodell-qwen-stumme-saetze-1777090"
+  },
+  {
+   "titel": "Motorola Edge 70 Plus im Test: 200-MP-Kamera und großer Akku für 399 Euro",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/bestenlisten/testbericht/motorola-edge-70-plus-im-test-200-mp-kamera-und-grosser-akku-fuer-399-euro/nkp27vd"
+  },
+  {
+   "titel": "Aufschub beim CO2-Faktor für PHEV könnte Marken aus Deutschland und China nützen",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Aufschub-beim-CO2-Faktor-fuer-PHEV-koennte-Marken-aus-Deutschland-und-China-nuetzen-11549928.html"
+  },
+  {
+   "titel": "Droht dem Bitcoin jetzt der Crash?",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html"
+  },
+  {
+   "titel": "Reaktion auf Kritik: Bei Amazon gibt es kein KI-Spielzeug mehr",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/reaktion-auf-kritik-bei-amazon-gibt-es-kein-ki-spielzeug-mehr-2612-216033.html"
+  },
+  {
+   "titel": "Amazon Echo Dot 2026 ausprobiert: Diese 3 Dinge hat er dem Homepod Mini 2 voraus",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/amazon-echo-doto-2026-test-review-1777056"
+  },
+  {
+   "titel": "Anzeige: Outdoor-Smartphone von Blackview mit riesigem Speicher für unter 200 Euro bei Amazon",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/anzeige-outdoor-smartphone-von-blackview-mit-riesigem-speicher-fuer-unter-200-euro-bei-amazon-2612-216035.html"
+  },
+  {
+   "titel": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html"
+  },
+  {
+   "titel": "KI-Brillen: Meta kooperiert mit deutschem Blindverband",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/KI-Brillen-Meta-kooperiert-mit-deutschem-Blindverband-11549987.html"
+  },
+  {
+   "titel": "Westwoods Retro-Strategiespiel: Fanprojekt macht Dune 2000 dreidimensional",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/westwoods-retro-strategiespiel-fanprojekt-macht-dune-2000-dreidimensional-2612-216022.html"
+  },
+  {
+   "titel": "KI-Update Deep-Dive: Lokale KI-Modelle selbst betreiben",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/KI-Update-Deep-Dive-Lokale-KI-Modelle-selbst-betreiben-11544266.html"
+  },
+  {
+   "titel": "Open Source in der Golem-Community: Ein Treffpunkt für Menschen, die freie Software voranbringen",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/open-source-in-der-golem-community-ein-treffpunkt-fuer-menschen-die-freie-software-voranbringen-2612-216012.html"
+  },
+  {
+   "titel": "111 Thesen: So könnte die digitale soziale Marktwirtschaft aussehen",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-04",
+   "link": "https://netzpolitik.org/2026/111-thesen-so-koennte-die-digitale-soziale-marktwirtschaft-aussehen"
+  },
+  {
+   "titel": "Grimm-Benne in Sachsen-Anhalt: \"AfD-Ministerpräsident ist verhinderbar\"",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-grimm-benne-100.html"
+  },
+  {
+   "titel": "Smartphones und Computer: Speicherkrise mit steigenden Preisen soll noch zwei Jahre anhalten",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/smartphones-und-computer-speicherkrise-mit-steigenden-preisen-soll-noch-zwei-jahre-anhalten-2612-216029.html"
+  },
+  {
+   "titel": "Schwungholen im Vorbeiflug: Warum die Nasa ihre Jupiter-Sonde noch einmal an der Erde vorbeischickte",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/schwungholen-vorbeiflug-nasa-jupiter-sonde-erde-1776907"
+  },
+  {
+   "titel": "Marktbericht: Anthropic steigt in den Nasdaq 100 auf",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html"
+  },
+  {
+   "titel": "Porsche: Vertriebsvorstand Matthias Becker muss Sportwagenhersteller verlassen",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.spiegel.de/wirtschaft/porsche-vertriebsvorstand-matthias-becker-muss-sportwagenhersteller-verlassen-a-a5514f98-a04f-4321-93de-0d4c18c8529f"
+  },
+  {
+   "titel": "»What if?«-Videos: Top of the Slops",
+   "quelle": "Zeit Digital",
+   "datum": "2026-12-04",
+   "link": "https://www.zeit.de/digital/internet/2026-12/giant-popstar-ki-slop-what-if-videos"
+  },
+  {
+   "titel": "Google Pillowfort: KI-Tool macht Spieleentwicklung zum Kinderspiel",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Google-Pillowfort-KI-Tool-macht-Spieleentwicklung-zum-Kinderspiel-11549866.html"
+  },
+  {
+   "titel": "Schnelle Fouriertransformation: WTF, FFT?! ... ...",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/schnelle-fouriertransformation-wtf-fft-oder-wie-gauss-das-nukleare-wettruesten-haette-verhindern-koennen-2612-215862.html"
+  },
+  {
+   "titel": "Anzeige: Gaming-Monitor mit 27'', WQHD, 144 Hz zum Tiefstpreis bei Amazon",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/anzeige-gaming-monitor-mit-27-wqhd-144-hz-zum-tiefstpreis-bei-amazon-2612-216030.html"
+  },
+  {
+   "titel": "#TGIQF: Das kleine Quiz rund um Nano",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/TGIQF-Das-kleine-Quiz-rund-um-Nano-11548011.html"
+  },
+  {
+   "titel": "Bahnreisen zu Gerichtsterminen: Anwälte müssen für Bahnfahrten ausreichend Zeitpuffer einplanen",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/bahnreisen-zu-gerichtsterminen-anwalt-muessen-fuer-bahnfahrten-ausreichend-zeitpuffer-einplanen-2612-216027.html"
+  },
+  {
+   "titel": "Ausprobiert: Das kann Apples HomeView – und das nicht",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Ausprobiert-Das-kann-Apples-HomeView-und-das-nicht-11539891.html"
+  },
+  {
+   "titel": "Proxmox Datacenter Manager 1.2 erweitert Verwaltung verteilter Infrastrukturen",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Proxmox-Datacenter-Manager-1-2-erweitert-Verwaltung-verteilter-Infrastrukturen-11549728.html"
+  },
+  {
+   "titel": "(g+) Zentralisiertes Logging: Mit Loki und SeaweedFS Logs ressourcenschonend verwalten",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/zentralisiertes-logging-mit-loki-und-seaweedfs-logs-ressourcenschonend-verwalten-2612-216016.html"
+  },
+  {
+   "titel": "Extremwetter 2026 in Europa: Forscher warnen vor Milliardenverlusten und steigenden Lebensmittelpreisen",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/extremwetter-2026-in-europa-forscher-warnen-vor-milliardenverlusten-und-steigenden-lebensmittelpreisen-1776950"
+  },
+  {
+   "titel": "Qwen4 öffnet sich: Alibaba veröffentlicht Modell mit offenen Gewichten",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Qwen4-oeffnet-sich-Alibaba-veroeffentlicht-Modell-mit-offenen-Gewichten-11549647.html"
+  },
+  {
+   "titel": "KI findet 5.000 Lücken in Fritzbox: So wichtig ist jetzt dein Update",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/fritzbox-sicherheitsluecken-ki-update-1776660"
+  },
+  {
+   "titel": "KI bei Apple: FileMaker mit Coding-Agenten, Online-Laden mit Agenten-Shopping",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/KI-bei-Apple-FileMaker-mit-Coding-Agenten-Online-Laden-mit-Agenten-Shopping-11547053.html"
+  },
+  {
+   "titel": "Nord-Süd-\"Stromautobahn\" Ultranet geht in Betrieb",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html"
+  },
+  {
+   "titel": "Apple Music: Neue Replay-Funktion – inklusive All-Time-Ansicht",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Apple-Music-Neue-Replay-Funktion-inklusive-All-Time-Ansicht-11544538.html"
+  },
+  {
+   "titel": "Der NASA gestohlen: Mann wollte Rad eines Mondrovers auf Facebook verkaufen",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Der-NASA-gestohlen-Mann-wollte-Rad-eines-Mondrovers-auf-Facebook-verkaufen-11549553.html"
+  },
+  {
+   "titel": "Rekordquartal: 65,4 Prozent des eingespeisten Stroms aus erneuerbaren Quellen",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Rekordquartal-65-4-Prozent-des-eingespeisten-Stroms-aus-erneuerbaren-Quellen-11549411.html"
+  },
+  {
+   "titel": "Keine Angst vor dem Scheitern: Warum Chefs mit KI experimentieren sollten",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/keine-angst-vor-dem-scheitern-warum-chefs-mit-ki-experimentieren-sollten-1774343"
+  },
+  {
+   "titel": "Ask Me Anything am 15. Dezember: Wer bestimmt unsere digitale Zukunft? Fragt Markus Beckedahl!",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/ask-me-anything-am-15-dezember-wer-bestimmt-unsere-digitale-zukunft-fragt-markus-beckedahl-2612-215974.html"
+  },
+  {
+   "titel": "EZB-Forschungschef bescheinigt Europas Techbranche gute Wettbewerbsfähigkeit",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.spiegel.de/wirtschaft/ezb-forschungschef-bescheinigt-europas-techbranche-gute-wettbewerbsfaehigkeit-a-a8d984b2-2732-4b5b-9cc9-5f0ee30a6e8c"
+  },
+  {
+   "titel": "Googlebook: Google verteilt großes Dezemberupdate mit neuen Funktionen",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Googlebook-Google-verteilt-grosses-Dezemberupdate-mit-neuen-Funktionen-11549533.html"
+  },
+  {
+   "titel": "iPhone 18 vs. 18e: Nutzerverwirrung im kommenden Frühjahr?",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/iPhone-18-vs-18e-Nutzerverwirrung-im-kommenden-Fruehjahr-11546933.html"
+  },
+  {
+   "titel": "Anzeige: Apple Macbook Neo günstig bei Back Market",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/anzeige-apple-macbook-neo-guenstig-bei-back-market-2612-216017.html"
+  },
+  {
+   "titel": "Beginn des Parteitags: Die Grünen wollen raus aus der Nische",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-banaszak-brantner-100.html"
+  },
+  {
+   "titel": "Selbstreparatur: Apple liefert Ersatzteile für das iPhone Duo",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Selbstreparatur-Apple-liefert-Ersatzteile-fuer-das-iPhone-Duo-11539867.html"
+  },
+  {
+   "titel": "Auto: KI macht aus 32 Jahre altem Jeep ein vernetztes Fahrzeug mit Remote-Steuerung",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/auto-ki-macht-aus-32-jahre-altem-jeep-ein-vernetztes-fahrzeug-mit-remote-steuerung-2612-216018.html"
+  },
+  {
+   "titel": "Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html"
+  },
+  {
+   "titel": "Anzeige: Roborocks neuer Saugroboter Qrevo 2 Pro erstmals für unter 400 Euro",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/anzeige-roborocks-neuer-saugroboter-qrevo-2-pro-erstmals-fuer-unter-400-euro-2612-216020.html"
+  },
+  {
+   "titel": "Halo: Unbekanntes Entwicklerstudio übernimmt den Master Chief",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/halo-unbekanntes-entwicklerstudio-uebernimmt-den-master-chief-2612-216014.html"
+  },
+  {
+   "titel": "OpenAI wächst offenbar deutlich langsamer als erwartet",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/OpenAI-waechst-offenbar-deutlich-langsamer-als-erwartet-11549441.html"
+  },
+  {
+   "titel": "Behörden könnten das verhindern: Elon Musk rechnet für 2027 mit weltweit autonom fahrenden Teslas",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/behoerden-koennten-das-verhindern-elon-musk-rechnet-fuer-2027-mit-weltweit-autonom-fahrenden-teslas-2612-216011.html"
+  },
+  {
+   "titel": "Ständig Spam-Anrufe? So erkennst und blockierst du sie effektiv",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/spam-anrufe-erkennen-blockieren-apps-1742349"
+  },
+  {
+   "titel": "Uno-Bericht: 32 Milliarden Dollar schlummern in Altbatterien",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.spiegel.de/wirtschaft/uno-bericht-32-milliarden-dollar-schlummern-in-altbatterien-a-9a15056c-e405-435c-8eca-8e98c88eb89b"
+  },
+  {
+   "titel": "Humanoider Roboter Digit soll Flugzeugwartungen bei U.S. Air Force durchführen",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Humanoider-Roboter-Digit-soll-Flugzeugwartungen-bei-U-S-Air-Force-durchfuehren-11549328.html"
+  },
+  {
+   "titel": "iOS: Malware für mehrere Monate im App Store",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/iOS-Malware-fuer-mehrere-Monate-im-App-Store-11545987.html"
+  },
+  {
+   "titel": "Kernwaffenforschung: Russland bestätigt Explosion in Forschungseinrichtung nahe Moskau",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/nuklearer-zwischenfall-vorfall-in-atomforschungszentrum-nahe-moskau-2612-216007.html"
+  },
+  {
+   "titel": "Einschlafen und am Ziel aufwachen: Musks nächstes Autonomie-Versprechen",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Tesla-Hauptversammlung-Musk-kuendigt-unbeaufsichtigtes-FSD-weltweit-fuer-2027-an-11549114.html"
+  },
+  {
+   "titel": "Ultranet : Erste Nord-Süd-Stromautobahn geht in Betrieb",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.spiegel.de/wirtschaft/ultranet-erste-nord-sued-stromautobahn-geht-in-betrieb-a-cbc8ed7a-3224-4444-9856-19b99ac23da1"
+  },
+  {
+   "titel": "Russisches Atominstitut: Tote nach „außerplanmäßiger Lage“",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Fuenf-Tote-bei-Zwischenfall-in-russischem-Atomforschungszentrum-Sarow-11549373.html"
+  },
+  {
+   "titel": "Update Wirtschaft vom 04.12.2026",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1694992.html"
+  },
+  {
+   "titel": "Treibersupport: Windows 11 leitet das Ende von Firewire ein",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/treibersupport-windows-11-laeutet-das-ende-von-firewire-ein-2612-216010.html"
+  },
+  {
+   "titel": "Für Custom ROMs: Android 17 QPR2 im AOSP veröffentlicht",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Fuer-Custom-ROMs-Android-17-QPR2-im-AOSP-veroeffentlicht-11549216.html"
+  },
+  {
+   "titel": "Nasa-Rover: Dieb wollte Mondrover-Rad bei Facebook verkaufen",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/nasa-rover-dieb-wollte-mondrover-rad-bei-facebook-verkaufen-2612-216009.html"
+  },
+  {
+   "titel": "heise-Angebot: Jetzt in der Make 7/26: ESP32 als Universal-Transceiver",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Jetzt-in-der-Make-7-26-ESP32-als-Universal-Transceiver-11547957.html"
+  },
+  {
+   "titel": "Großbritannien plant besseren Kündigungsschutz, Konzerne reagieren mit Entlassungen",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.spiegel.de/wirtschaft/grossbritannien-verschaerftes-kuendigungsschutzgesetz-befeuert-entlassungswelle-a-5c69b430-50db-44e4-9e0b-74764c08fbed"
+  },
+  {
+   "titel": "Trek Rail+ im Test: Das 8.000-Euro-E-Bike fährt sich anstrengender als gedacht - gut so!",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/trek-rail-im-test-auch-mit-750-watt-kommen-wir-ins-schwitzen-2612-215548.html"
+  },
+  {
+   "titel": "Roboterhund von Pudu Robotics unterstützt Forscher bei Gletscher-Expedition",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Roboterhund-von-Pudu-Robotics-unterstuetzt-Forscher-bei-Gletscher-Expedition-11548914.html"
+  },
+  {
+   "titel": "Seva: BKA zerschlägt Geldwäschedienst mit Milliardenumsatz",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/seva-bka-zerschlaegt-geldwaeschedienst-mit-milliardenumsatz-2612-216001.html"
+  },
+  {
+   "titel": "unkernel: Linux-Kernel als WebAssembly bootet im Browser in unter einer Sekunde",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/unkernel-Linux-Kernel-als-WebAssembly-bootet-im-Browser-in-unter-einer-Sekunde-11548239.html"
+  },
+  {
+   "titel": "Claude Coach: Wie ich mithilfe von KI meine Bestzeit im Halbmarathon schlagen wollte",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/claude-trainingsplan-halbmarathon-bestzeit-1776722"
+  },
+  {
+   "titel": "Extra Computer: So viel Europa passt derzeit in einen lautlosen Mini-PC",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/extra-computer-so-viel-europa-passt-derzeit-in-einen-lautlosen-mini-pc-2612-216002.html"
+  },
+  {
+   "titel": "software-architektur.tv: REST – Integration wie im Web",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/software-architektur-tv-REST-Integration-wie-im-Web-11547382.html"
+  },
+  {
+   "titel": "Luftfahrt: EU genehmigt Milliardenhilfe für synthetisches Kerosin",
+   "quelle": "Golem",
+   "datum": "2026-12-04",
+   "link": "https://www.golem.de/news/luftfahrt-eu-genehmigt-milliardenhilfe-fuer-synthetisches-kerosin-2612-216000.html"
+  },
+  {
+   "titel": "Affäre mit Chip-Kundin: Nvidia-Chef Huang gerät im US-Senat unter Druck",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/nvidia-chef-huang-us-senat-1776896"
+  },
+  {
+   "titel": "Tesla und SpaceX: Bislang keine Einigung auf eine Fusion",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Tesla-und-SpaceX-Bislang-keine-Einigung-auf-eine-Fusion-11548794.html"
+  },
+  {
+   "titel": "Flugtickets: Fliegen geht immer noch billig – trotz hoher Treibstoffpreise",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.spiegel.de/wirtschaft/service/trotz-hoher-treibstoffpreise-fliegen-geht-immer-noch-billig-a-3c99c3a3-0d4a-4bd9-9683-751d6f350e90"
+  },
+  {
+   "titel": "Kfz-Steuer: Finanzministerium denkt über Abschaffung des Steuerprivilegs für E-Autos nach",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.spiegel.de/wirtschaft/kfz-steuer-finanzministerium-denkt-ueber-abschaffung-des-steuerprivilegs-fuer-e-autos-nach-a-6459a820-63f6-42e4-99b5-ff118170cf60"
+  },
+  {
+   "titel": "„Halo“: Activision kauft Methodical Games für das nächste Spiel der Reihe",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Halo-Activision-kauft-Methodical-Games-fuer-das-naechste-Spiel-der-Reihe-11548804.html"
+  },
+  {
+   "titel": "heise+ | E-Motorrad Zero XE im Test: Elektroantrieb rettet Enduros",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/tests/E-Motorrad-Zero-XE-im-Test-Elektroantrieb-rettet-Enduros-11530902.html"
+  },
+  {
+   "titel": "iPhone Duo wieder verfügbar: Was ihr vor dem Kauf wissen müsst",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/iphone-duo-kaufen-1768383"
+  },
+  {
+   "titel": "KI-Forschung an Kryptografie: NSA hat OpenAI und Anthropic um Pause gebeten",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html"
+  },
+  {
+   "titel": "Rente: Dachdecker wehren sich gegen Rolle in Rentendebatte",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.spiegel.de/wirtschaft/soziales/rente-dachdecker-wehren-sich-gegen-rolle-in-rentendebatte-a-c38dfd76-72d5-4c2a-9b7f-915e54757182"
+  },
+  {
+   "titel": "Kampf gegen Russlands Schattenflotte: Warum die Ölpreise 2027 sinken könnten",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/oelpreis-prognose-2027-russland-schattenflotte-100.html"
+  },
+  {
+   "titel": "Freitag: Wero bald in mehr Online-Shops, Nvidia-Chef gesteht Fehler im US-Senat",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Freitag-Wero-bald-in-mehr-Online-Shops-Nvidia-Chef-gesteht-Fehler-im-US-Senat-11548760.html"
+  },
+  {
+   "titel": "Vorsicht, Kunde: Wenn die Glasfaser nicht im Haus ankommt",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Vorsicht-Kunde-Wenn-die-Glasfaser-nicht-im-Haus-ankommt-11548624.html"
+  },
+  {
+   "titel": "heise+ | Geh und sieh im 4K-Heimkinotest: Apocalypse 1943 in Belarus",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/tests/Geh-und-sieh-im-4K-Heimkinotest-Apocalypse-1943-in-Belarus-11536840.html"
+  },
+  {
+   "titel": "Wenn die Sonne stirbt: So berechnen Forscher das Ende unseres Sonnensystems",
+   "quelle": "t3n",
+   "datum": "2026-12-04",
+   "link": "https://t3n.de/news/sonnensystem-zerfall-caltech-simulation-1767662"
+  },
+  {
+   "titel": "Künstliche Intelligenz: Aufs Netz rast eine neue KI-Bedrohung zu",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-12-04",
+   "link": "https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-aufs-netz-rast-eine-neue-ki-bedrohung-zu-a-d0146252-4d5f-4da1-9234-f72bdb860f75"
+  },
+  {
+   "titel": "Sachsen-Anhalt: AfD übernimmt Vorsitz im Verfassungsschutz-Kontrollgremium",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-04",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/kontrollgremium-sachsenanhalt-afd-100.html"
+  },
+  {
+   "titel": "Nvidias Jensen Huang räumt bei Anhörung möglichen Chip-Schmuggel nach China ein",
+   "quelle": "heise",
+   "datum": "2026-12-04",
+   "link": "https://www.heise.de/news/Nvidias-Jensen-Huang-raeumt-bei-Anhoerung-moeglichen-Chip-Schmuggel-nach-China-ein-11548744.html"
+  },
+  {
+   "titel": "Zahlungsdienstleister Adyen bindet Wero ein",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Bezahldienst-Wero-haelt-Einzug-bei-Adyen-11548710.html"
+  },
+  {
+   "titel": "Jensen Huang: Nvidia-Chef wird vor US-Senat gegrillt – »Glauben Sie auch, Elvis lebt noch?«",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-03",
+   "link": "https://www.spiegel.de/wirtschaft/jensen-huang-der-ich-weiss-es-nicht-mehr-so-genau-ceo-von-nvidia-in-der-senatsanhoerung-a-d990a694-fa70-4a57-a44e-8cefab48a228"
+  },
+  {
+   "titel": "Geldwäsche für Conti und Liebesbetrüger: Verdächtige Russen in Serbien verhaftet",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/BKA-gelingt-schwerer-Schlag-gegen-Geldwaesche-mit-Kryptowaehrungen-11548686.html"
+  },
+  {
+   "titel": "Stummes Diktat für KI-Assistenten: Wie die Kopfhörer von Tacit Zunge und Kiefer abtasten",
+   "quelle": "t3n",
+   "datum": "2026-12-03",
+   "link": "https://t3n.de/news/tacit-kopfhoerer-lautlose-sprache-text-1776884"
+  },
+  {
+   "titel": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-03",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html"
+  },
+  {
+   "titel": "AOK zwingt Versicherte zu Smartphone-App für Portal-Login",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/AOK-zwingt-Versicherte-zu-Smartphone-App-fuer-Portal-Login-11548455.html"
+  },
+  {
+   "titel": "Die besten Saugroboter im Test: Aufzug für den Mopp, Greifarm für die Socke",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/bestenlisten/testsieger/die-besten-saugroboter-im-test-aufzug-fuer-den-mopp-greifarm-fuer-die-socke/2dxtvlp"
+  },
+  {
+   "titel": "Jensen Huang: Nvidia-Chef meldete Affäre mit Chinesin trotz Auflagen nicht",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-03",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48"
+  },
+  {
+   "titel": "Bundeswehr plant Milliarden-Programm für Weltraumwaffen",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Bundeswehr-plant-Milliarden-Programm-fuer-Weltraumwaffen-11548465.html"
+  },
+  {
+   "titel": "Holz statt Aluminium: ISS-Experiment testet Material für künftige Satelliten",
+   "quelle": "t3n",
+   "datum": "2026-12-03",
+   "link": "https://t3n.de/news/holz-aluminium-iss-experiment-testet-material-satelliten-1776848"
+  },
+  {
+   "titel": "„Europarechner“: Lautloser Mini-PC mit EU-Hardware",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Europarechner-Lautloser-Mini-PC-mit-EU-Hardware-11548479.html"
+  },
+  {
+   "titel": "So früh wie seit 15 Jahren nicht: Deutschlands Gasspeicher nur noch halb voll",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Gasspeicher-nur-noch-halb-voll-Keine-Krise-aber-der-Puffer-wird-jetzt-kleiner-11548339.html"
+  },
+  {
+   "titel": "Technik für Kinder: Makey & Friends geht in die zweite Runde",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Technik-fuer-Kinder-Makey-Friends-geht-in-die-zweite-Runde-11548295.html"
+  },
+  {
+   "titel": "ARD-DeutschlandTrend: Viele befürchten, im Alter nicht gut abgesichert zu sein",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-03",
+   "link": "https://www.tagesschau.de/inland/deutschlandtrend/deutschlandtrend-dezember-104.html"
+  },
+  {
+   "titel": "„Marvel’s Iron Man“: EA zeigt erstmals sein neues Superheldenspiel",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Marvel-s-Iron-Man-EA-zeigt-erstmals-sein-neues-Superheldenspiel-11548487.html"
+  },
+  {
+   "titel": "heise+ | Atombombe im All: Welche Kettenreaktion eine Explosion auslösen würde",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/hintergrund/Atombombe-im-All-Welche-Kettenreaktion-eine-Explosion-ausloesen-wuerde-11547603.html"
+  },
+  {
+   "titel": "Zahl der Milliardäre laut Großbank UBS weltweit auf Rekordhoch",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-03",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html"
+  },
+  {
+   "titel": "Verwaltungsdigitalisierung: Niedrige Hürden für Datenaustausch, hohe Hürden für Transparenz und Widerspruch",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-03",
+   "link": "https://netzpolitik.org/2026/verwaltungsdigitalisierung-niedrige-huerden-fuer-datenaustausch-hohe-huerden-fuer-transparenz-und-widerspruch"
+  },
+  {
+   "titel": "Wirtschaftsweise veröffentlichen von Gericht gekippten Verhaltenskodex",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-03",
+   "link": "https://www.spiegel.de/wirtschaft/soziales/wirtschaftsweise-veroeffentlichen-von-gericht-gekippten-verhaltenskodex-a-526850f3-4b8b-4958-890d-4786b611d69c"
+  },
+  {
+   "titel": "Brief an Rot-Grün-Rot: CCC, Amnesty und Co. fordern Kurswechsel in Berlins Sicherheitspolitik",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-03",
+   "link": "https://netzpolitik.org/2026/brief-an-rot-gruen-rot-ccc-amnesty-und-co-fordern-kurswechsel-in-berlins-sicherheitspolitik"
+  },
+  {
+   "titel": "Amazon entfernt gefährliche KI-Spielzeuge aus dem Sortiment",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Amazon-entfernt-gefaehrliche-KI-Spielzeuge-aus-dem-Sortiment-11548267.html"
+  },
+  {
+   "titel": "UniCredit will Misstrauensvotum gegen ganzen Commerzbank-Vorstand",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-03",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-hauptversammlung-100.html"
+  },
+  {
+   "titel": "Bärtierchen überleben auf dem Mars über 1000 Jahre, wenn man sie schützt",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Baertierchen-ueberleben-auf-dem-Mars-ueber-1000-Jahre-wenn-man-sie-schuetzt-11547440.html"
+  },
+  {
+   "titel": "Verschlüsselung und IT-Sicherheit: Wie sicher ist unser Internet noch?",
+   "quelle": "Zeit Digital",
+   "datum": "2026-12-03",
+   "link": "https://www.zeit.de/digital/datenschutz/2026-12/verschluesselung-it-sicherheit-jensen-huang-deepfakes-newsletter-kuenstliche-intelligenz"
+  },
+  {
+   "titel": "Greenpeace: Verheerendes Umweltzeugnis für KI-Rechenzentren",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-03",
+   "link": "https://www.tagesschau.de/wirtschaft/greenpeace-kritik-rechenzentren-100.html"
+  },
+  {
+   "titel": "Reolink OMVI 2i Ultra im Test: 4K-Überwachungskamera mit Akku & Home Assistant",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/bestenlisten/testbericht/reolink-omvi-2i-ultra-im-test-4k-ueberwachungskamera-mit-akku-und-home-assistant/e8ybk1g"
+  },
+  {
+   "titel": "Bafin genehmigt Vertrieb israelischer Staatsanleihen",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-03",
+   "link": "https://www.spiegel.de/wirtschaft/bafin-genehmigt-vertrieb-israelischer-staatsanleihen-a-aeb26f39-4741-4a8d-a535-754616768832"
+  },
+  {
+   "titel": "Microsoft erleichtert die Spieleentwicklung auf der Xbox",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Microsoft-erleichtert-die-Spieleentwicklung-auf-der-Xbox-11548097.html"
+  },
+  {
+   "titel": "Apple kürt beste Apps und Spiele 2026 – drei deutsche Sieger",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/App-Store-Awards-2026-Drei-Auszeichnungen-gehen-nach-Deutschland-11547846.html"
+  },
+  {
+   "titel": "Milliardenschaden durch Betrug: Brüssel nimmt Facebook und Instagram ins Visier",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Fake-Werbung-EU-Kommission-sieht-Instagram-und-Facebook-in-der-Pflicht-11547963.html"
+  },
+  {
+   "titel": "Im November mehr reine E-Autos als Hybride verkauft",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-03",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html"
+  },
+  {
+   "titel": "Primärversorgung: KV Hamburg will E-Überweisungen unabhängig von der ePA",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Primaerversorgung-KV-Hamburg-will-E-Ueberweisungen-unabhaengig-von-der-ePA-11538062.html"
+  },
+  {
+   "titel": "Bitcoin: Kurs bricht wegen Sorge um Verschlüsselungssysteme ein",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-03",
+   "link": "https://www.spiegel.de/wirtschaft/bitcoin-kurs-bricht-ein-weil-ki-die-verschluesselung-knacken-koennte-a-1eefff8c-17b2-47b7-95ba-a3720c149033"
+  },
+  {
+   "titel": "Neue Schutzfunktionen für Pixel- und weitere Android-Smartphones",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Android-17-QPR2-Google-baut-Sicherheitsfunktionen-aus-11547868.html"
+  },
+  {
+   "titel": "BMW und Mini bringen Apple Music ohne Smartphone ins Auto",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Apple-Music-kommt-direkt-in-die-Infotainmentsysteme-von-BMW-und-Mini-11547852.html"
+  },
+  {
+   "titel": "heise-Angebot: iX-Workshop: Microsoft 365 Copilot für IT-Administratoren",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/iX-Workshop-Microsoft-365-Copilot-fuer-IT-Administratoren-11533400.html"
+  },
+  {
+   "titel": "Heretic-Entwickler Philipp Emanuel Weidmann ist tot",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Heretic-Entwickler-Philipp-Emanuel-Weidmann-ist-tot-11547744.html"
+  },
+  {
+   "titel": "Tschüss, Jira Server: OpenProject 18 übernimmt Sprints, Labels und Zeiten",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/OpenProject-18-holt-Sprints-Labels-und-Zeiten-aus-Jira-Server-11547675.html"
+  },
+  {
+   "titel": "EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbeanzeigen",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-03",
+   "link": "https://www.tagesschau.de/wirtschaft/digitales/eu-strafandrohung-meta-100.html"
+  },
+  {
+   "titel": "Apples HomeView: Schwer zu kriegen – und mit neuer Software",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Apple-HomeView-bekommt-ein-Update-und-ist-erst-ab-Januar-wieder-erhaeltlich-11547049.html"
+  },
+  {
+   "titel": "Blinde Eltern: Die Welt mit den Augen ihrer Kinder sehen",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-03",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/blinde-eltern-100.html"
+  },
+  {
+   "titel": "Streit bei Grünen wegen neuer Satzung vor Parteitag am Wochenende",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-03",
+   "link": "https://www.tagesschau.de/inland/gruene-satzung-gerichtsurteil-100.html"
+  },
+  {
+   "titel": "Instagram und Facebook: Meta droht EU-Strafe wegen zu vieler betrügerischer Anzeigen",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-12-03",
+   "link": "https://www.spiegel.de/netzwelt/netzpolitik/instagram-und-facebook-meta-droht-eu-strafe-wegen-zu-vieler-betruegerischer-anzeigen-a-dcd580ce-7142-4b41-8eb4-faacf1193eaf"
+  },
+  {
+   "titel": "Strompreis steigt auf Rekordhoch",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-03",
+   "link": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html"
+  },
+  {
+   "titel": "heise-Angebot: Apple-MDM mit Microsoft Intune – von der Einrichtung bis zur Absicherung",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Apple-MDM-mit-Microsoft-Intune-von-der-Einrichtung-bis-zur-Absicherung-11543117.html"
+  },
+  {
+   "titel": "„Fortnite“ läuft jetzt unter Linux – aber nicht auf Steam Deck und Steam Machine",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Fortnite-laeuft-jetzt-unter-Linux-aber-nicht-auf-Steam-Deck-und-Steam-Machine-11547623.html"
+  },
+  {
+   "titel": "heise+ | Port ohne Lizenz: Wie Modder GTA 6 von der Xbox auf den PC holen wollen",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/hintergrund/Port-ohne-Lizenz-Wie-Modder-GTA-6-von-der-Xbox-auf-den-PC-holen-wollen-11542685.html"
+  },
+  {
+   "titel": "Siri AI: Apple plant offenbar (sehr) strenge Limits für Nichtzahler",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Siri-AI-Apple-plant-offenbar-sehr-strenge-Limits-fuer-Nichtzahler-11546937.html"
+  },
+  {
+   "titel": "Mastodon 5: Umfassendes Redesign des Webinterfaces",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Mastodon-5-0-Soziales-Netzwerk-mit-neuem-Design-und-vereinfachter-Bedienung-11547499.html"
+  },
+  {
+   "titel": "Kinder- und Jugendgipfel in Bonn: Der Politik selbst Anregungen geben",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-03",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/kinder-jugend-gipfel-bundesregierung-100.html"
+  },
+  {
+   "titel": "Rhetorik der AfD-Chefin: Wie Alice Weidel spricht",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-03",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/weidel-afd-wortwahl-100.html"
+  },
+  {
+   "titel": "heise+ | Autonomes Fahren ausprobiert: Waymo kommt nach Las Vegas",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/hintergrund/Autonomes-Fahren-ausprobiert-Waymo-kommt-nach-Las-Vegas-11539911.html"
+  },
+  {
+   "titel": "China hat kinetische Weltraumwaffe im Orbit getestet",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/China-hat-kinetische-Weltraumwaffe-im-Orbit-getestet-11547503.html"
+  },
+  {
+   "titel": "HPE setzt bei Nonstop auf Ethernet im Doppelpack",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/HPE-setzt-bei-Nonstop-auf-Ethernet-im-Doppelpack-11547394.html"
+  },
+  {
+   "titel": "Nvidia-Chefjurist bringt Konzernchef Huang unter Druck",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-03",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjurist-us-kongress-100.html"
+  },
+  {
+   "titel": "Windows: Probleme nach Update, alte USB- und FireWire-Treiber fliegen raus",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Windows-Probleme-nach-Update-alte-USB-und-FireWire-Treiber-fliegen-raus-11547304.html"
+  },
+  {
+   "titel": "Fahrradroboter des RAI meistert Trail-Abschnitte autonom",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/RAI-Autonomer-Fahrradroboter-bewaeltigt-Mountainbike-Trail-fast-11547238.html"
+  },
+  {
+   "titel": "Nikon Z70 schließt die Lücke der D500 – mit Abstrichen",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Nikon-Z70-41-Megapixel-DX-Kamera-vorgestellt-11547187.html"
+  },
+  {
+   "titel": "Bugfixes und eine Neuerung: Google verteilt Dezemberupdate für Pixel-Smartphones",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Bugfixes-und-eine-Neuerung-Google-verteilt-Dezemberupdate-fuer-Pixel-Smartphones-11547193.html"
+  },
+  {
+   "titel": "Gematik: „Fast eine Verdreifachung der Störungen innerhalb der letzten Jahre“",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Aerztin-ueber-neue-ePA-Funktionen-Wir-brauchen-Testregionen-vor-Rollout-11546973.html"
+  },
+  {
+   "titel": "Kampf gegen KI-Songflut: So wehren sich Spotify und Co.",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Kampf-gegen-KI-Songflut-So-wehren-sich-Spotify-und-Co-11547133.html"
+  },
+  {
+   "titel": "Pro & Contra: Sind Apples neue Geräte ein alter Hut?",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/meinung/Pro-Contra-Sind-Apples-neue-Geraete-ein-alter-Hut-11546278.html"
+  },
+  {
+   "titel": "„GTA 6“: Die Spiele im Spiel",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/hintergrund/GTA-6-Die-Spiele-im-Spiel-11547085.html"
+  },
+  {
+   "titel": "Rockstar-Gewerkschaft: Angst um Boni und Misstrauen gegenüber Organisatoren",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Rockstar-Gewerkschaft-wurde-aus-Sorge-um-GTA-6-Boni-abgelehnt-11547117.html"
+  },
+  {
+   "titel": "Fahrzeugschein auf dem Smartphone: EU schafft europaweite Regeln",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/EU-einigt-sich-auf-digitalen-Fahrzeugschein-fuer-alle-Mitgliedstaaten-11547125.html"
+  },
+  {
+   "titel": "KI-Boom: Greenpeace kritisiert Ausbau von Rechenzentren",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-12-03",
+   "link": "https://www.spiegel.de/netzwelt/netzpolitik/ki-boom-greenpeace-kritisiert-ausbau-von-rechenzentren-a-955f07c6-be1e-4fb3-9ab0-085b065225dd"
+  },
+  {
+   "titel": "heise-Angebot: Im neuen Outfit: Mac & i 1/2027 jetzt vorab im heise shop erhältlich",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Im-neuen-Outfit-Mac-i-1-2027-jetzt-vorab-im-heise-shop-erhaeltlich-11539485.html"
+  },
+  {
+   "titel": "Damit die Python-IDE nicht mehr hakt: Typprüfer ty 1.0 ist da",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Damit-die-Python-IDE-nicht-mehr-hakt-Typpruefer-ty-1-0-ist-da-11546813.html"
+  },
+  {
+   "titel": "ESA veröffentlicht 400 Terabyte Daten von Weltraumteleskop Gaia",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/ESA-veroeffentlicht-400-Terabyte-Daten-von-Weltraumteleskop-Gaia-11546917.html"
+  },
+  {
+   "titel": "#heiseshow: KI knackt Verschlüsselung, ePA-Kritik, Agenten im Betriebssystem",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/heiseshow-KI-knackt-Verschluesselung-ePA-Kritik-Agenten-im-Betriebssystem-11546719.html"
+  },
+  {
+   "titel": "»Rayman Legends Retold«: Hüpfen wie in den Neunzigern",
+   "quelle": "Zeit Digital",
+   "datum": "2026-12-03",
+   "link": "https://www.zeit.de/digital/games/2026-12/rayman-legends-retold-jump-n-run-videospiel"
+  },
+  {
+   "titel": "Musiktantiemen anders: Deezer will Rechteinhaber in einem Jahr überzeugt haben",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Musikstreaming-Deezer-will-Tantiemen-Ende-2027-fairer-verteilen-11547025.html"
+  },
+  {
+   "titel": "Google verkürzt Reaktionszeit der KI-Sprachausgabe deutlich mit Gemini 4 Live",
+   "quelle": "heise",
+   "datum": "2026-12-03",
+   "link": "https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html"
+  },
+  {
+   "titel": "US-Kongress stellt Nvidia-Chef Huang bloß",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/US-Kongress-stellt-Nvidia-Chef-Huang-bloss-11546977.html"
+  },
+  {
+   "titel": "OpenAI Dots: Diese KI will Ihnen Aufgaben abnehmen, jetzt wirklich",
+   "quelle": "Zeit Digital",
+   "datum": "2026-12-02",
+   "link": "https://www.zeit.de/digital/mobil/2026-12/openai-dots-ki-agent-alltag-aufgaben"
+  },
+  {
+   "titel": "Top 10: Das beste Gaming-Headset im Test – Wireless & Bluetooth für PC & PS5",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/bestenlisten/testsieger/top-10-das-beste-gaming-headset-im-test-wireless-und-bluetooth-fuer-pc-und-ps5/fxcd43c"
+  },
+  {
+   "titel": "Was Anleger von Warren Buffett lernen können",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-02",
+   "link": "https://www.tagesschau.de/wirtschaft/warren-buffet-anleger-lernen-100.html"
+  },
+  {
+   "titel": "Amazon Ergo: MoE-Modell mit 1 Million Tokens Kontext und offenen Gewichten",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/Amazon-Ergo-Open-Weights-Modell-mit-1-1-Billionen-Parametern-11536078.html"
+  },
+  {
+   "titel": "Frauenbild in »GTA VI«: Ein echter Gangster hält seiner Frau die Tür auf",
+   "quelle": "Zeit Digital",
+   "datum": "2026-12-02",
+   "link": "https://www.zeit.de/digital/games/2026-12/gta-6-frauenbild-weiblicher-charakter-fans-videospiel"
+  },
+  {
+   "titel": "Philips siegt vor Gericht: Anker-Ladegeräte aus dem Handel",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/Patentstreit-Anker-darf-diverse-kabellose-Ladegeraete-nicht-mehr-verkaufen-11546791.html"
+  },
+  {
+   "titel": "Krypto-kalypse abgewendet – aber Business as usual gibt es nicht mehr",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/meinung/Krypto-kalypse-abgewendet-aber-Business-as-usual-gibt-es-nicht-mehr-11546731.html"
+  },
+  {
+   "titel": "Intel bestätigt: Core Ultra 4000 „erscheint bald“",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/Intel-bestaetigt-Core-Ultra-4000-erscheint-bald-11546673.html"
+  },
+  {
+   "titel": "Signature 27: Motorolas günstigere Variante kommt mit deutlich kleinerem Akku",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/Signature-27-Motorolas-guenstigere-Variante-kommt-mit-deutlich-kleinerem-Akku-11546515.html"
+  },
+  {
+   "titel": "EU-Vorschlag: In welche Richtung die Digitalsteuer gehen kann",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-02",
+   "link": "https://netzpolitik.org/2026/eu-vorschlag-in-welche-richtung-die-digitalsteuer-gehen-kann"
+  },
+  {
+   "titel": "OLED-Monitore: Neue Displays im Jahr 2027",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/OLED-Monitore-Neue-Displays-im-Jahr-2027-11546519.html"
+  },
+  {
+   "titel": "Saugroboter Ecovacs T90S Pro Omni im Test: fährt leise, redet viel",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/bestenlisten/testbericht/saugroboter-ecovacs-t90s-pro-omni-im-test-faehrt-leise-redet-viel/g25tbsw"
+  },
+  {
+   "titel": "Berechnung von Wirtschaftsforschern: Spritpreisdeckel sorgt kaum für Entlastung",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-02",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html"
+  },
+  {
+   "titel": "Paket-Boom: DHL sortiert so viele Pakete am Tag wie noch nie",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-02",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/dhl-pakete-rekord-100.html"
+  },
+  {
+   "titel": "Steam Frame wird schärfer: Valve verbessert das PC-VR-Streaming",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/Steam-Frame-Valve-optimiert-Bildqualitaet-und-Streaming-Technik-der-VR-Brille-11546423.html"
+  },
+  {
+   "titel": "KI-Update kompakt: Kryptografie, Kanada, Siri AI, europäische KI-Chips",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/KI-Update-kompakt-Kryptografie-Kanada-Siri-AI-europaeische-KI-Chips-11544608.html"
+  },
+  {
+   "titel": "„Thief: The Dark Project“: Urvater von „BioShock“ und „Dishonored“ kehrt zurück",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/tests/Thief-The-Dark-Project-Urvater-von-BioShock-und-Dishonored-kehrt-zurueck-11544464.html"
+  },
+  {
+   "titel": "Kestra 2.1: Erst das Okay, dann das automatische Deployment",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/Kestra-2-1-Datenpipelines-automatisieren-und-per-KI-Agent-steuern-11546073.html"
+  },
+  {
+   "titel": "Tesla versechsfacht Zulassungen in Frankreich knapp, E-Autos bei 47 Prozent",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/Tesla-versechsfacht-Zulassungen-in-Frankreich-knapp-E-Autos-bei-47-Prozent-11546015.html"
+  },
+  {
+   "titel": "Banana Pi BPI-M2C: Einplatinenrechner mit integriertem 5G-Modem",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/Banana-Pi-BPI-M2C-Einplatinenrechner-mit-integriertem-5G-Modem-11546318.html"
+  },
+  {
+   "titel": "Thales Alenia Space und Cisco planen Rechenzentren im All",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/Thales-Alenia-Space-und-Cisco-planen-Rechenzentren-im-All-11546263.html"
+  },
+  {
+   "titel": "BSI: 60 Prozent der On-Premises-Exchange-Server in Deutschland unsicher",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/BSI-60-Prozent-der-On-Premises-Exchange-Server-in-Deutschland-unsicher-11546209.html"
+  },
+  {
+   "titel": "Nach vedischer Göttin der Morgenröte: Erster entdeckter Erd-Trojaner heißt Ushas",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/Nach-vedischer-Goettin-der-Morgenroete-Erster-entdeckter-Erd-Trojaner-heisst-Ushas-11545452.html"
+  },
+  {
+   "titel": "Fujifilm stellt X-T6 mit neuem 40-MP-APS-C-Sensor vor",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/Fujifilm-stellt-X-T6-mit-neuem-40-MP-APS-C-Sensor-vor-11545699.html"
+  },
+  {
+   "titel": "Wie Deutschlands Schulden andere Eurostaaten belasten",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-02",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/staatsschulden-deutschland-europa-zinsen-100.html"
+  },
+  {
+   "titel": "Neue VR-Spiele und Mods im Dezember 2026: Mit ChatGPT dem VR-Henker entkommen",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/Neue-VR-Spiele-und-Mods-im-Dezember-2026-KI-als-Spielleiter-und-Uncharted-VR-11546103.html"
+  },
+  {
+   "titel": "Innenminister wollen leichtere Abschiebung Obdachloser",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-02",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-abschiebung-auslaendischer-obdachloser-100.html"
+  },
+  {
+   "titel": "Siri AI kommt auf HomePod mini 2 – Betatest läuft",
+   "quelle": "heise",
+   "datum": "2026-12-02",
+   "link": "https://www.heise.de/news/Siri-AI-kommt-auf-HomePod-mini-2-Betatest-laeuft-11544530.html"
+  },
+  {
+   "titel": "Kabinett bringt verschärften Spritpreisdeckel auf den Weg",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-02",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/beschluss-spritpreisdeckel-100.html"
+  },
+  {
+   "titel": "Nvidia stellt Computer für Rechenzentren im Weltraum vor",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-12-02",
+   "link": "https://www.spiegel.de/netzwelt/gadgets/nvidia-stellt-computer-fuer-orbitale-rechenzentren-vor-a-d639c0cd-67d3-44fa-8c5f-831e3b6db6b8"
+  },
+  {
+   "titel": "YouTube-Überflieger 2026: Arda Saatçi sammelt in Deutschland die meisten Neuabos",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-12-02",
+   "link": "https://www.spiegel.de/netzwelt/youtube-ueberflieger-2026-arda-saatci-sammelt-in-deutschland-die-meisten-neuabos-a-f6cde9fd-8f3f-47a2-a83e-f10e6c935f80"
+  },
+  {
+   "titel": "KI: Etwa 40 Prozent der Deutschen nutzen generative künstliche Intelligenz",
+   "quelle": "Zeit Digital",
+   "datum": "2026-12-02",
+   "link": "https://www.zeit.de/digital/2026-12/generative-kuenstliche-intelligenz-ki-nutzung-deutschland-gxe"
+  },
+  {
+   "titel": "Haushalte haben 2025 mehr Heizenergie verbraucht",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-02",
+   "link": "https://www.tagesschau.de/wirtschaft/energie/heizen-heizkosten-waermemonitor-100.html"
+  },
+  {
+   "titel": "Wie sich die Länder auf eine AfD-Landesregierung vorbereiten",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-02",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-vorbereitung-auf-afd-regierung-100.html"
+  },
+  {
+   "titel": "Data Workers United: Datenarbeiter:innen hinter KI vereinen ihre Kräfte",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-02",
+   "link": "https://netzpolitik.org/2026/data-workers-united-datenarbeiterinnen-hinter-ki-vereinen-ihre-kraefte"
+  },
+  {
+   "titel": "Bundeskabinett berät über Spritpreisdeckel - wohl Einigung gefunden",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-02",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/bundeskabinett-spritpreisdeckel-102.html"
+  },
+  {
+   "titel": "US-Investor Buffett ist tot: Bodenständig - und sehr, sehr reich",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-02",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html"
+  },
+  {
+   "titel": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-02",
+   "link": "https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html"
+  },
+  {
+   "titel": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\"",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-01",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/ford-aus-reaktionen-100.html"
+  },
+  {
+   "titel": "Partei legt Papier mit 111 Thesen vor: Rückt die SPD nach links?",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-01",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/spd-111-thesen-100.html"
+  },
+  {
+   "titel": "Jensen Huang: Wir erzählen uns die falsche Geschichte über diesen Mann",
+   "quelle": "Zeit Digital",
+   "datum": "2026-12-01",
+   "link": "https://www.zeit.de/politik/2026-12/jensen-huang-nvidia-rueckkehr-politische-verantwortung-usa"
+  },
+  {
+   "titel": "Verfassungsbeschwerden: Wer verteidigt unsere Grundrechte?",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-01",
+   "link": "https://netzpolitik.org/2026/verfassungsbeschwerden-wer-verteidigt-unsere-grundrechte"
+  },
+  {
+   "titel": "Sicherheit im Internet: »Das ist wie ›Mensch ärgere Dich nicht‹: Wir wurden rausgeschmissen«",
+   "quelle": "Zeit Digital",
+   "datum": "2026-12-01",
+   "link": "https://www.zeit.de/digital/datenschutz/2026-12/sicherheit-internet-verschluesselung-tibor-jager"
+  },
+  {
+   "titel": "Wahl des Regierungschefs: Überparteiliche Kandidaten in Sachsen-Anhalt gesucht",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-01",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html"
+  },
+  {
+   "titel": "Xerox in Großbritannien: QR-Codes auf Druckern führen zu Pornoseite",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-12-01",
+   "link": "https://www.spiegel.de/netzwelt/web/xerox-in-grossbritannien-qr-codes-auf-druckern-fuehren-zu-pornoseite-a-b045c0ac-acdc-4a96-8615-faf34eff5321"
+  },
+  {
+   "titel": "Welt-Aids-Tag: Tabu trotz guter Therapie-Möglichkeiten",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-01",
+   "link": "https://www.tagesschau.de/inland/aids-deutschland-100.html"
+  },
+  {
+   "titel": "Geplante Obsoleszenz: Wenn dein Auto keine Updates mehr bekommt",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-01",
+   "link": "https://netzpolitik.org/2026/geplante-obsoleszenz-wenn-dein-auto-keine-updates-mehr-bekommt"
+  },
+  {
+   "titel": "Terrorverdacht in Trier: Vorbildlich reagiert, wenig gefunden",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-01",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/terrorwarnung-trier-100.html"
+  },
+  {
+   "titel": "Wikipedia: Curaçao, Epstein, Siegmund – diese Artikel haben 2026 besonders viele Klicks gesammelt",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-12-01",
+   "link": "https://www.spiegel.de/netzwelt/web/wikipedia-curacao-epstein-siegmund-diese-artikel-haben-2026-besonders-viele-klicks-gesammelt-a-e1f1409b-2fe0-45f9-9aa5-b91ba2299891"
+  },
+  {
+   "titel": "Fast jeder dritte Personaler stellt keine Berufseinsteiger ein",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-01",
+   "link": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html"
+  },
+  {
+   "titel": "US-Autohersteller Ford beendet 2028 Autoproduktion in Köln",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-01",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html"
+  },
+  {
+   "titel": "Forscher legt Finger in die Wunde: Vier unbequeme Fragen an den Kids Act",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-01",
+   "link": "https://netzpolitik.org/2026/forscher-legt-finger-in-die-wunde-vier-unbequeme-fragen-an-den-kids-act"
+  },
+  {
+   "titel": "Der Fall Autistici/Inventati: Europa ist schutzlos gegen willkürliche US-Sanktionen",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-01",
+   "link": "https://netzpolitik.org/2026/der-fall-autistici-inventati-europa-ist-schutzlos-gegen-willkuerliche-us-sanktionen"
+  },
+  {
+   "titel": "Schokolade, Kekse und Nüsse vor Nikolaustag günstiger",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-01",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-suessigkeiten-preise-schokolade-kekse-100.html"
+  },
+  {
+   "titel": "Travel Tuesday: Was hinter dem Rabatt-Tag der Reisebranche steckt",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-01",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/travel-tuesday-rabatte-urlaubsreisen-100.html"
+  },
+  {
+   "titel": "Warum sich KI nur schwer kontrollieren lässt",
+   "quelle": "tagesschau Wirtschaft",
+   "datum": "2026-12-01",
+   "link": "https://www.tagesschau.de/wirtschaft/digitales/ki-regulierung-grenzen-100.html"
+  },
+  {
+   "titel": "Wir machen Menschen sichtbar: Hand in Hand für eine solidarische Gesellschaft",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-01",
+   "link": "https://netzpolitik.org/2026/wir-machen-menschen-sichtbar-hand-in-hand-fuer-eine-solidarische-gesellschaft"
+  },
+  {
+   "titel": "Schweigen nach Rentengesprächen im Kanzleramt",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-01",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html"
+  },
+  {
+   "titel": "Die Rente wird zu einer Frage des Vertrauens",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-01",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html"
+  },
+  {
+   "titel": "Mit Motivation zu guten Leistungen",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-11-30",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/lehrkraefte-preis-schule-motivation-100.html"
+  },
+  {
+   "titel": "Lehrkräftepreis: Diese Projekte und Lehrkräfte wurden ausgezeichnet",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-11-30",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/lehrkraeftepreis-ehrung-100.html"
+  },
+  {
+   "titel": "Instagram und Facebook beugen sich EU-Druck",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-11-30",
+   "link": "https://www.spiegel.de/netzwelt/eu-kommission-instagram-und-facebook-erleichtern-meldung-illegaler-inhalte-a-de148b6d-8f8b-4e56-a45f-16b0b91cc296"
+  },
+  {
+   "titel": "SocialCard for asylum seekers: „It feels like a collective punishment“",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-11-30",
+   "link": "https://netzpolitik.org/2026/socialcard-for-asylum-seekers-it-feels-like-a-collective-punishment"
+  },
+  {
+   "titel": "Bezahlkarte für Geflüchtete: „Es fühlt sich an wie eine Kollektivstrafe“",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-11-30",
+   "link": "https://netzpolitik.org/2026/bezahlkarte-fuer-gefluechtete-es-fuehlt-sich-an-wie-eine-kollektivstrafe"
+  },
+  {
+   "titel": "Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-11-30",
+   "link": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html"
+  },
+  {
+   "titel": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-11-30",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html"
+  },
+  {
+   "titel": "FDP-Vorstand kippt Brandmauer zur AfD bei Abstimmungen",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-11-30",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html"
+  },
+  {
+   "titel": "Schuster bleibt Präsident des Zentralrats der Juden",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-11-29",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html"
+  },
+  {
+   "titel": "Kirchliche Hilfswerke starten mit Weihnachtsaktionen",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-11-29",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/kirchen-adventszeit-spenden-100.html"
+  },
+  {
+   "titel": "Wie der geplante Spritpreisdeckel aussehen soll",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-11-29",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/faq-spritpreisdeckel-100.html"
+  },
+  {
+   "titel": "WhatsApp-Kinderkonto: Diese neue Funktion sollten Eltern kennen",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-11-29",
+   "link": "https://www.spiegel.de/netzwelt/apps/whatsapp-kinderkonto-diese-neue-whatsapp-funktion-sollten-eltern-kennen-a-38b84aae-dcf2-4716-a730-23abd8334d54"
+  },
+  {
+   "titel": "Breakpoint: Creepy Functions",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-11-29",
+   "link": "https://netzpolitik.org/2026/breakpoint-creepy-functions"
+  },
+  {
+   "titel": "»GTA 6« im Test: An der erzählerisch interessantesten Stelle verlässt das Spiel der Mut",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-11-28",
+   "link": "https://www.spiegel.de/netzwelt/games/gta-6-im-test-an-der-erzaehlerisch-interessantesten-stelle-verlaesst-das-spiel-der-mut-a-a12e639b-dfe0-4a40-9c1b-23be246b4261"
+  },
+  {
+   "titel": "KW 48: Die Woche, in der zivilgesellschaftliche Projekte um ihre Existenz ringen",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-11-28",
+   "link": "https://netzpolitik.org/2026/kw-48-die-woche-in-der-zivilgesellschaftliche-projekte-um-ihre-existenz-ringen"
+  },
+  {
+   "titel": "KI-Kritik für Imbiss-Flyer: Im Auge des Betrachters",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-11-28",
+   "link": "https://netzpolitik.org/2026/ki-kritik-imbissbude-im-auge-des-betrachters"
+  },
+  {
+   "titel": "OpenAI: KI-Entwickler wirft Apple Diebstahl von Geschäftsgeheimnissen vor",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-11-27",
+   "link": "https://www.spiegel.de/netzwelt/openai-ki-entwickler-wirft-apple-diebstahl-von-geschaeftsgeheimnissen-vor-a-97039215-746c-4cfc-9dc9-fa9c9adff1ef"
+  },
+  {
+   "titel": "Pariser Manifest: Promi-Wissenschaftler schlagen Alarm gegen die Oligarchie",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-11-27",
+   "link": "https://netzpolitik.org/2026/pariser-manifest-promi-wissenschaftler-schlagen-alarm-gegen-die-oligarchie"
+  },
+  {
+   "titel": "SAP: Was wir über den IT-Vorfall beim Softwarekonzern wissen – und was nicht",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-11-27",
+   "link": "https://www.spiegel.de/netzwelt/sap-was-wir-ueber-den-it-sicherheitsvorfall-bei-dem-softwarekonzern-wissen-und-was-nicht-a-c2a93fc5-a2b2-439e-954f-d9c6264468fe"
+  },
+  {
+   "titel": "Hilfe für Kranke ohne Papiere: „Da hängt vielleicht das Leben einer schwangeren Frau dran“",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-11-27",
+   "link": "https://netzpolitik.org/2026/hilfe-fuer-kranke-ohne-papiere-da-haengt-vielleicht-das-leben-einer-schwangeren-frau-dran"
+  },
+  {
+   "titel": "Temu: Mehr Verbraucherschutz, weniger Klimbim",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-11-26",
+   "link": "https://www.spiegel.de/netzwelt/apps/temu-mehr-verbraucherschutz-weniger-klimbim-a-2c668393-312e-4ba3-94c9-0d44c8039177"
+  },
+  {
+   "titel": "Microsoft ruft nach weltweiter IT-Störung »Code Red« aus",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-11-25",
+   "link": "https://www.spiegel.de/netzwelt/microsoft-konzern-reagiert-mit-code-red-auf-globale-it-stoerung-a-fc06304f-0754-4c93-a44b-c931f775a79c"
+  },
+  {
+   "titel": "Social Media: Menschen können kaum erkennen, wann politische Posts KI-generiert sind",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-11-24",
+   "link": "https://www.spiegel.de/netzwelt/us-studie-menschen-koennen-kaum-erkennen-wann-politische-posts-ki-generiert-sind-a-333f030c-79cc-48f9-8a72-f18e44d535ad"
+  },
+  {
+   "titel": "Nvidia: Was Huangs Rückkehr über die US-Demokratie verrät",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-11-24",
+   "link": "https://www.spiegel.de/netzwelt/nvidia-was-huangs-rueckkehr-ueber-die-us-demokratie-verraet-a-1eb4c718-6cd5-45a5-8be4-123057639aa1"
+  },
+  {
+   "titel": "tagesthemen mittendrin Reportagen",
+   "quelle": "tagesschau Inland",
+   "datum": "2025-04-23",
+   "link": "https://www.tagesschau.de/inland/mittendrin"
+  }
+ ]
+}
