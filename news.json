@@ -1,0 +1,25 @@
+{
+  "_hinweis": "Quellen und Ausloeser fuer den Ursache-Wirkungs-Agenten. scripts/news.py holt taeglich die Feeds, sammelt neue Meldungen in data/news.jsonl (rollierendes Fenster) und schreibt die Meldungen der letzten Tage nach data/news_week.json. Ausloeser sind Wortstaemme, die klein geschrieben als Teilstring in Titel oder Anriss gesucht werden; so trifft 'pflicht' auch 'Meldepflicht' und 'Nachweispflichten'. Meldungen mit Ausloeser stehen in news_week.json zuerst und mit Anriss, alle anderen nur mit Titel.",
+  "fenster_tage": 35,
+  "woche_tage": 8,
+  "max_anriss": 220,
+  "feeds": [
+    {"name": "heise", "url": "https://www.heise.de/rss/heise-atom.xml"},
+    {"name": "Golem", "url": "https://rss.golem.de/rss.php?feed=RSS2.0"},
+    {"name": "t3n", "url": "https://t3n.de/rss.xml"},
+    {"name": "netzpolitik.org", "url": "https://netzpolitik.org/feed/"},
+    {"name": "Spiegel Netzwelt", "url": "https://www.spiegel.de/netzwelt/index.rss"},
+    {"name": "Spiegel Wirtschaft", "url": "https://www.spiegel.de/wirtschaft/index.rss"},
+    {"name": "Zeit Digital", "url": "https://newsfeed.zeit.de/digital/index"},
+    {"name": "tagesschau Wirtschaft", "url": "https://www.tagesschau.de/wirtschaft/index~rss2.xml"},
+    {"name": "tagesschau Inland", "url": "https://www.tagesschau.de/inland/index~rss2.xml"}
+  ],
+  "ausloeser": {
+    "Regulierung": ["pflicht", "frist", "stichtag", "gesetz", "verordnung", "richtlinie", "novelle", "inkrafttreten", "tritt in kraft", "übergangsfrist", "nachweis", "zertifizier"],
+    "Recht": ["urteil", "bgh", "eugh", "bverfg", "abmahn", "bußgeld", "klage", "verbot"],
+    "Geld": ["förder", "zuschuss", "subvention", "steuererhöh", "abgabe","preisanstieg", "teurer", "kosten steigen"],
+    "Sicherheit": ["sicherheitslücke", "schwachstelle", "angriff", "ransomware", "datenleck", "hacker", "phishing", "warnt", "warnung"],
+    "Knappheit": ["engpass", "mangel", "fachkräfte", "lieferprobleme", "wartezeit", "überlastet"],
+    "Umbruch": ["reform", "umstellung", "abschaltung", "support-ende", "end of life", "auslauf", "insolvenz", "streik", "ki-agent", "automatisier"]
+  }
+}

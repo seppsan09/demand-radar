@@ -82,6 +82,18 @@ Verwandte Suchanfragen sind über SerpApi eine **zweite** Abfrage je Begriff und
 gh variable set SERPAPI_RELATED --body 1
 ```
 
+## Nachrichten für den Ursache-Wirkungs-Agenten
+
+Ein zweiter Workflow holt jeden Morgen (05:17 UTC) die Feeds aus `news.json` – heise, Golem, t3n, netzpolitik.org, Spiegel, Zeit Digital, tagesschau. Neue Meldungen landen in `data/news.jsonl`, einem rollierenden Fenster von 35 Tagen; dieselbe Meldung bei zwei Quellen wird einmal gespeichert und unter `auch` vermerkt.
+
+`data/news_week.json` enthält die Meldungen der letzten acht Tage für den Montagslauf. Meldungen, deren Titel oder Anriss einen **Auslöser** trifft (Pflicht, Frist, Urteil, Förderung, Sicherheitslücke, Engpass, Reform …, siehe `ausloeser` in `news.json`), stehen vorn und haben einen Anriss; alle anderen nur den Titel, damit die Datei für die Auswertung klein bleibt. Die Auslöser sind Wortstämme und als Vorsortierung gedacht, nicht als Filter: Die Auswertung sieht alle Titel.
+
+Die Auswertung selbst steht in `prompts/ursache-wirkung.md`: pro Ereignis Folgen, wer handeln muss, was fehlt und welche Idee passt, mit Gegenprobe gegen `data/latest.json`. Ideen ohne Echo in den Bedarfsdaten bleiben Hypothesen und bringen Vorschläge für neue Begriffe in `config.json` mit.
+
+Die Feed-Adressen sind beim Anlegen nicht gegen die Quellen geprüft worden. Was nicht lädt, steht nach dem ersten Lauf unter `fehler` in `news_week.json`; der Lauf geht dann mit den übrigen Quellen weiter und wird nur rot, wenn keine einzige geliefert hat. Weitere Quellen: Eintrag in `feeds` ergänzen.
+
+Lokal ohne Netz testen: `python -m unittest discover tests`, oder eine gespeicherte Feed-Datei mit `python scripts/news.py --datei feed.xml` durchsehen.
+
 ## Dateien
 
 - `config.json`: Begriffe pro Nische, frei änderbar (`jobs`, `fm`, `bk`, `trends`)
@@ -89,6 +101,10 @@ gh variable set SERPAPI_RELATED --body 1
 - `.github/workflows/collect.yml`: Zeitplan (Sonntag 18:00 UTC) und manueller Start
 - `data/jobs_history.csv`, `data/fm_history.csv`, `data/bk_history.csv`, `data/trends_history.csv`, `data/related_history.csv`: Verlauf
 - `data/latest.json`: letzter Lauf mit Veränderung gegenüber der Vorwoche und einer Fehlerliste
+- `news.json`, `scripts/news.py`, `.github/workflows/news.yml`: tägliche Nachrichtensammlung
+- `data/news.jsonl`, `data/news_week.json`: Meldungen der letzten 35 bzw. 8 Tage
+- `prompts/ursache-wirkung.md`: Anleitung für die wöchentliche Auswertung
+- `tests/test_news.py`: Tests der Nachrichtensammlung
 
 ## Manuell starten
 

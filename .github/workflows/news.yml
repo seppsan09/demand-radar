@@ -1,0 +1,48 @@
+name: Tägliche Nachrichtensammlung
+
+on:
+  schedule:
+    # Täglich 05:17 UTC; der Wochenlauf liest data/news_week.json am Montag
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  # Dieselbe Gruppe wie die Wochensammlung, damit nie zwei Läufe gleichzeitig pushen
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten installieren
+        run: pip install requests
+
+      - name: Tests
+        run: python -m unittest discover tests
+
+      - name: Nachrichten sammeln
+        run: python scripts/news.py
+
+      - name: Ergebnisse speichern
+        run: |
+          git config user.name "demand-radar-bot"
+          git config user.email "demand-radar-bot@users.noreply.github.com"
+          git add data/news.jsonl data/news_week.json
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+          else
+            git commit -m "Nachrichten $(date -u +%F)"
+            git pull --rebase
+            git push
+          fi
