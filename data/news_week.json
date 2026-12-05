@@ -1,14 +1,14 @@
 {
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "zeitraum": [
-  "2026-11-27",
-  "2026-12-04"
+  "2026-11-28",
+  "2026-12-05"
  ],
- "anzahl": 366,
- "mit_ausloeser": 95,
+ "anzahl": 426,
+ "mit_ausloeser": 103,
  "quellen": {
   "heise": 150,
-  "Golem": 39,
+  "Golem": 40,
   "t3n": 20,
   "netzpolitik.org": 25,
   "Spiegel Netzwelt": 20,
@@ -19,6 +19,86 @@
  },
  "fehler": [],
  "meldungen": [
+  {
+   "titel": "Bundeswirtschaftsministerin: SPD greift Reiche wegen Energiereformen an",
+   "quelle": "Golem",
+   "datum": "2026-12-05",
+   "link": "https://www.golem.de/news/bundeswirtschaftsministerin-spd-greift-reiche-wegen-energiereformen-an-2612-216050.html",
+   "ausloeser": [
+    "Umbruch"
+   ],
+   "anriss": "Geplante Energiereformen hätten eigentlich in der kommenden Woche auf der Tagesordnung des Bundestags stehen sollen. Der Zeitplan wackelt. ( Energiewende , Bundesregierung )"
+  },
+  {
+   "titel": "MIT-Experiment: KI-Agenten vertreiben sich auf einer Insel die Zeit mit selbst erfundenen Spielen",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/mit-experiment-ki-agenten-insel-1769624",
+   "ausloeser": [
+    "Umbruch"
+   ],
+   "anriss": "Im Experiment wurden die KI-Agenten 30 Stunden sich selbst überlassen. Um sich die Zeit zu vertreiben, fingen sie an, sich Spiele auszudenken. Laut der Forschungsgruppe gibt das auch einen Einblick in ihr Lernverhalten. …"
+  },
+  {
+   "titel": "E195-E2: Embraer-Jet darf autonom starten",
+   "quelle": "Golem",
+   "datum": "2026-12-05",
+   "link": "https://www.golem.de/news/e195-e2-embraer-jet-darf-autonom-starten-2612-216046.html",
+   "ausloeser": [
+    "Regulierung"
+   ],
+   "anriss": "Brasilien zertifiziert ein automatisches Startsystem für das Flugzeug Embraer E195-E2. Das könnte Crews im Alltag spürbar entlastet. ( Flugzeug , Luftfahrt )"
+  },
+  {
+   "titel": "Kurs unter 45.000 US-Dollar: Bitcoin-Absturz geht ungebremst weiter",
+   "quelle": "Golem",
+   "datum": "2026-12-05",
+   "link": "https://www.golem.de/news/kurs-unter-45-000-us-dollar-bitcoin-absturz-geht-ungebremst-weiter-2612-216041.html",
+   "ausloeser": [
+    "Umbruch"
+   ],
+   "anriss": "Die Kryptowährung Bitcoin fällt auf den niedrigsten Wert seit fast drei Jahren. Experten fordern eine schnellere Umstellung des Codes. ( Bitcoin , Wirtschaft )"
+  },
+  {
+   "titel": "Klingbeil erhöht bei der Einkommensteuerreform den Druck",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-05",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/klingbeil-einkommensteuerreform-100.html",
+   "ausloeser": [
+    "Umbruch"
+   ],
+   "anriss": "Kurz vor der parlamentarischen Winterpause droht der Zeitplan bei der Einkommensteuerreform zu scheitern. Jetzt appelliert Finanzminister Klingbeil an die Union, den Widerstand aufzugeben."
+  },
+  {
+   "titel": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
+   "quelle": "heise",
+   "datum": "2026-12-05",
+   "link": "https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html",
+   "ausloeser": [
+    "Recht"
+   ],
+   "anriss": "Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln."
+  },
+  {
+   "titel": "MINT spielend lernen: Diese Roboter-Baukästen machen Kinder fit für die Zukunft",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/robotik-baukaesten-kinder-mint-lernen-1776509",
+   "ausloeser": [
+    "Geld"
+   ],
+   "anriss": "Die Sets sollen nicht nur Spielspaß beim Bauen eines eigenen kleinen Roboters liefern, sondern auch Konzentration und lösungsorientiertes Denken fördern. Je nach Alter variiert der Schwierigkeitsgrad. weiterlesen auf …"
+  },
+  {
+   "titel": "FBI und CIA: Hacker sollen mit KI in Systeme von US-Behörden eingedrungen sein",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-12-05",
+   "link": "https://www.spiegel.de/netzwelt/tool-artex-hacker-sollen-mit-ki-in-systeme-von-us-behoerden-eingedrungen-sein-a-2c5cfa94-c8e1-4072-87de-83d479de4473",
+   "ausloeser": [
+    "Sicherheit"
+   ],
+   "anriss": "Netzwerke von CIA und FBI sind offenbar mit dem frei verfügbaren KI-Werkzeug Artex angegriffen worden. Laut einem US-Medienbericht sollen die Hacker einen China-Bezug haben."
+  },
   {
    "titel": "Dieser Mann steuert seinen Jeep aus den 90er-Jahren per ChatGPT – so ging er dabei vor",
    "quelle": "t3n",
@@ -978,6 +1058,318 @@
     "Sicherheit"
    ],
    "anriss": "Der Schuhhändler Deichmann ist Ziel eines Hackerangriffs geworden. Die Angreifer erlangten Zugriff auf persönliche Daten von Kunden. Betroffene will das Unternehmen per Mail informieren."
+  },
+  {
+   "titel": "Sachsen-Anhalt: Sepp Müller neuer CDU-Landeschef",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-05",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html"
+  },
+  {
+   "titel": "YouTube: Plattform führt Stimmenabgleich gegen KI-Musik ein",
+   "quelle": "Spiegel Netzwelt",
+   "datum": "2026-12-05",
+   "link": "https://www.spiegel.de/netzwelt/youtube-plattform-fuehrt-stimmenabgleich-gegen-ki-musik-ein-a-48447fee-c26c-4288-80a6-6d15d3a30a25"
+  },
+  {
+   "titel": "Nachbau: Oldtimer Bentley Blower als E-Auto",
+   "quelle": "Golem",
+   "datum": "2026-12-05",
+   "link": "https://www.golem.de/news/nachbau-oldtimer-bentley-blower-als-e-auto-2612-216049.html"
+  },
+  {
+   "titel": "Datenschutz statt Big Tech: 5 E-Mail-Anbieter aus Europa im Check",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/5-mail-anbieter-eu-1738872"
+  },
+  {
+   "titel": "Nvidia verschiebt Quartalsbericht, Trump distanziert sich",
+   "quelle": "heise",
+   "datum": "2026-12-05",
+   "link": "https://www.heise.de/news/Nvidia-verschiebt-Quartalsbericht-Trump-distanziert-sich-11550708.html"
+  },
+  {
+   "titel": "40C3: Veranstalter verkaufen weitere Tickets",
+   "quelle": "heise",
+   "datum": "2026-12-05",
+   "link": "https://www.heise.de/news/40C3-Weitere-Ticket-Verkaufsrunde-angekuendigt-11550696.html"
+  },
+  {
+   "titel": "Stummes Diktieren: Kopfhörer lesen die Lippen",
+   "quelle": "Golem",
+   "datum": "2026-12-05",
+   "link": "https://www.golem.de/news/stummes-diktieren-kopfhoerer-lesen-die-lippen-2612-216045.html"
+  },
+  {
+   "titel": "heise-Angebot: c’t-Webinar –Wärmepumpen-Grundlagen",
+   "quelle": "heise",
+   "datum": "2026-12-05",
+   "link": "https://www.heise.de/news/c-t-Webinar-Waermepumpen-Grundlagen-11547772.html"
+  },
+  {
+   "titel": "\"Habit Hugging\": Warum 42 Prozent der Beschäftigten heimlich bei alten Tools bleiben",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/habit-hugging-ki-tools-1775867"
+  },
+  {
+   "titel": "»GTA VI«: Toll, jetzt kann ich auch in »GTA« im Stau stehen",
+   "quelle": "Zeit Digital",
+   "datum": "2026-12-05",
+   "link": "https://www.zeit.de/digital/games/2026-12/gta-6-gaming-videospiel-realismus-gameplay"
+  },
+  {
+   "titel": "Android 18: Google veröffentlicht überraschend erste Beta",
+   "quelle": "heise",
+   "datum": "2026-12-05",
+   "link": "https://www.heise.de/news/Android-18-Google-veroeffentlicht-ueberraschend-erste-Beta-11550670.html"
+  },
+  {
+   "titel": "Atomforschungszentrum: Was zur Explosion bekannt ist, und was nicht",
+   "quelle": "Golem",
+   "datum": "2026-12-05",
+   "link": "https://www.golem.de/news/atomforschungszentrum-was-zur-explosion-bekannt-ist-und-was-nicht-2612-216051.html"
+  },
+  {
+   "titel": "Zeit für ein neues iPhone? Whatsapp lässt die ältesten Modelle jetzt fallen",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/whatsapp-alte-iphones-1775940"
+  },
+  {
+   "titel": "Rockstar: Nationalbibliothek archiviert geheime Entwicklerunterlagen von GTA 6",
+   "quelle": "Golem",
+   "datum": "2026-12-05",
+   "link": "https://www.golem.de/news/rockstar-nationalbibliothek-archiviert-geheime-entwicklerunterlagen-von-gta-6-2612-216044.html"
+  },
+  {
+   "titel": "IT-Sicherheit: 600 Millionen falsche Datensätze sollen Cyberkriminelle ausbremsen",
+   "quelle": "Golem",
+   "datum": "2026-12-05",
+   "link": "https://www.golem.de/news/it-sicherheit-600-millionen-falsche-datensaetze-sollen-cyberkriminelle-ausbremsen-2612-216043.html"
+  },
+  {
+   "titel": "Wegen KI-Verdacht: Fast neun von zehn Arbeitgeber haben deshalb schon Bewerbungen abgelehnt",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/wegen-ki-verdacht-fast-neun-von-zehn-arbeitgeber-haben-deshalb-schon-bewerbungen-abgelehnt-1777132"
+  },
+  {
+   "titel": "„Absolute Ausverkaufsstimmung“: Bitcoin verliert weiter deutlich an Wert",
+   "quelle": "heise",
+   "datum": "2026-12-05",
+   "link": "https://www.heise.de/news/Bitcoin-faellt-auf-tiefsten-Stand-seit-Januar-2024-11550678.html"
+  },
+  {
+   "titel": "Autonomes Fahren: Musk räumt Chipfehler in Millionen Tesla-Autos ein",
+   "quelle": "Golem",
+   "datum": "2026-12-05",
+   "link": "https://www.golem.de/news/autonomes-fahren-musk-raeumt-chipfehler-in-millionen-tesla-autos-ein-2612-216042.html"
+  },
+  {
+   "titel": "Fliegende Toaster auf dem Mac: Kostenlose App holt Bildschirmschoner der Neunziger zurück",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/after-dark-bildschirmschoner-mac-afterglow-1777127"
+  },
+  {
+   "titel": "Apple Watch, Fitbit, Oura-Ring & Co.: Wann Wearables wirklich hilfreiche Einblicke in die Schlafqualität liefern",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/apple-watch-fitbit-oura-ring-wearables-1776550"
+  },
+  {
+   "titel": "Bitcoin-Kurs rauscht noch weiter in die Tiefe",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-05",
+   "link": "https://www.spiegel.de/wirtschaft/bitcoin-kurs-rauscht-noch-weiter-in-die-tiefe-a-e17252b0-2979-4ea0-b979-ff6ef84b47f2"
+  },
+  {
+   "titel": "Kryptowährungen: Kryptobörse Binance betont Sicherheit von Bitcoin und Ethereum",
+   "quelle": "Zeit Digital",
+   "datum": "2026-12-05",
+   "link": "https://www.zeit.de/digital/2026-12/binance-verschluesselung-ki-kryptographie-bitcoin-gxe"
+  },
+  {
+   "titel": "Großspender treten nach Annäherung an AfD aus dem BSW aus",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-05",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html"
+  },
+  {
+   "titel": "Anzeige: Bose QuietComfort 2 günstig wie nie bei Amazon",
+   "quelle": "Golem",
+   "datum": "2026-12-05",
+   "link": "https://www.golem.de/news/anzeige-bose-quietcomfort-2-guenstig-wie-nie-bei-amazon-2612-216028.html"
+  },
+  {
+   "titel": "Neuer Tracker zeigt: Diese KI-Modelle halten sich an die Regeln – und diese nicht",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/tracker-ki-modelle-regeln-1776423"
+  },
+  {
+   "titel": "Sicherheitsprüfung bei OpenAI: Verwehrt das KI-Labor externen Gutachtern den Zugriff?",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/sicherheitspruefung-bei-openai-verwehrt-das-ki-labor-externen-gutachtern-den-zugriff-1777120"
+  },
+  {
+   "titel": "Google-Konto zu Unrecht gesperrt: Nach viralem X-Post weitet Google die SMS-Verifizierung aus",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/google-konto-gesperrt-sms-verifizierung-1776190"
+  },
+  {
+   "titel": "Künstliche Intelligenz: Wo die riesigen Datenzentren für die KI stehen sollen? Genau hier",
+   "quelle": "Zeit Digital",
+   "datum": "2026-12-05",
+   "link": "https://www.zeit.de/digital/2026-12/kuenstliche-intelligenz-rechenzentren-europa-daten-karte"
+  },
+  {
+   "titel": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
+   "quelle": "heise",
+   "datum": "2026-12-05",
+   "link": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html"
+  },
+  {
+   "titel": "(g+) Container statt Cron-Jobs: Wie Argo Workflows Kubernetes zur Workflow-Engine macht",
+   "quelle": "Golem",
+   "datum": "2026-12-05",
+   "link": "https://www.golem.de/news/container-statt-cron-jobs-wie-argo-workflows-kubernetes-zur-workflow-engine-macht-2612-216008.html"
+  },
+  {
+   "titel": "Wenn Ehrenamtler immer mehr Aufgaben schultern",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-05",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/ehrenamt-nachbarschaftshilfe-rheinland-pfalz-100.html"
+  },
+  {
+   "titel": "Nvidia verzögert Quartalsbericht nach Affären von Jensen Huang",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-05",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-verzoegert-quartalsbericht-nach-affaeren-des-konzernchefs-a-3622e7dd-39b4-4e29-baf4-da284387e435"
+  },
+  {
+   "titel": "„Ich bin objektiv besser“: Klavier-Roboter mit 53 Fingern spricht dank Gemini-KI",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/klavier-roboter-teotronico-gemini-ki-1775980"
+  },
+  {
+   "titel": "Wie die AfD gegen NGOs vorgeht",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-05",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-ngos-strategie-100.html"
+  },
+  {
+   "titel": "KW 49: Die Woche, in der Solidarität noch wichtiger wird",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-05",
+   "link": "https://netzpolitik.org/2026/kw-49-die-woche-in-der-solidaritaet-noch-wichtiger-wird"
+  },
+  {
+   "titel": "Winterschlaf für Astronauten: Warum Esa und Nasa den Torpor beim Menschen erforschen",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/winterschlaf-astronauten-torpor-forschung-1775951"
+  },
+  {
+   "titel": "#315 Off The Record: „Hey Leute, wie brauchen übrigens noch fast 500.000 Euro“",
+   "quelle": "netzpolitik.org",
+   "datum": "2026-12-05",
+   "link": "https://netzpolitik.org/podcast/315-off-the-record-hey-leute-wie-brauchen-uebrigens-noch-fast-500-000-euro"
+  },
+  {
+   "titel": "CrowdGPT: 17-Jähriger trainiert KI-Modell mit privaten GPUs",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/crowdgpt-ki-training-private-gpus-1776439"
+  },
+  {
+   "titel": "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
+   "quelle": "heise",
+   "datum": "2026-12-05",
+   "link": "https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html"
+  },
+  {
+   "titel": "Bayer erwartet Ausnahme bei US-Zöllen",
+   "quelle": "Spiegel Wirtschaft",
+   "datum": "2026-12-05",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/pharmakonzern-bayer-erwartet-ausnahme-bei-us-zoellen-a-4ee4880d-1a46-4a35-9088-7643bcff229f"
+  },
+  {
+   "titel": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
+   "quelle": "heise",
+   "datum": "2026-12-05",
+   "link": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html"
+  },
+  {
+   "titel": "Dunst und Strukturen: Die Bilder der Woche 49",
+   "quelle": "heise",
+   "datum": "2026-12-05",
+   "link": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html"
+  },
+  {
+   "titel": "CDs, Vinyl und Kassetten: 14 Geräte und Gadgets für alle, die wieder physische Tonträger hören wollen",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/cd-vinyl-kassette-gadgets-1776782"
+  },
+  {
+   "titel": "Sparkasse bei Google Pay: So zahlst du jetzt mit Android",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/sparkasse-google-pay-android-einrichten-1776470"
+  },
+  {
+   "titel": "Atomwaffentests: Plutoniumspuren in Gewässern als Datierungshilfe",
+   "quelle": "Golem",
+   "datum": "2026-12-05",
+   "link": "https://www.golem.de/news/atomwaffentests-plutoniumspuren-in-gewaessern-als-datierungshilfe-2612-216005.html"
+  },
+  {
+   "titel": "Zu dunkel, zu pixelig, zu unbequem: Technik zum Abgewöhnen",
+   "quelle": "Golem",
+   "datum": "2026-12-05",
+   "link": "https://www.golem.de/news/zu-dunkel-zu-pixelig-zu-unergonomisch-technik-zum-abgewoehnen-2612-215982.html"
+  },
+  {
+   "titel": "Mars-Nordpol: Warum das Eis dort viel reiner ist als gedacht",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/mars-nordpol-eis-sauberkeit-studie-1775892"
+  },
+  {
+   "titel": "Vier DSPs, kein Überblick? So bündeln Agenturen ihr Media Buying",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/dsp-agenturen-media-buying-buendeln-1763444"
+  },
+  {
+   "titel": "Bundesparteitag: Grüne wählen Parteivorsitz neu",
+   "quelle": "tagesschau Inland",
+   "datum": "2026-12-05",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html"
+  },
+  {
+   "titel": "Smart-TVs: So sammeln die Geräte Daten, so verhindern Sie es | c’t uplink",
+   "quelle": "heise",
+   "datum": "2026-12-05",
+   "link": "https://www.heise.de/news/Smart-TVs-So-sammeln-die-Geraete-Daten-so-verhindern-Sie-es-c-t-uplink-11549198.html"
+  },
+  {
+   "titel": "24/7-Erreichbarkeit im Job: CEO fordert Notfall-Modus von Führungskräften",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/dauererreichbarkeit-fuehrungskraefte-ceo-forderung-1776152"
+  },
+  {
+   "titel": "Whatsapp: Diese 4 Funktionen machen den Messenger jetzt deutlich besser",
+   "quelle": "t3n",
+   "datum": "2026-12-05",
+   "link": "https://t3n.de/news/whatsapp-neue-funktionen-tipps-1775775"
   },
   {
    "titel": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben",
